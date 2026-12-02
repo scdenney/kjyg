@@ -1,0 +1,27 @@
+item,value,used_in
+Kim Jong-il window without the July 2002 measures: beta_3,-0.182,SI S6.1
+Kim Jong-il window without the July 2002 measures: Newey-West p,0.185,SI S6.1
+Window from 2003: HC3 p,0.166,SI S6.1
+Opening vocabulary at h=3 (check against policy_arms.csv),-0.165,SI S5
+Opening vocabulary with 특수경제지대 added: beta_3,-0.152,SI S5
+Quarters in which net density is above zero,123,SI S2.1
+"Reform anchors per article, mean of quarterly values (Kim Il-sung / Kim Jong-il / Kim Jong-un)",0.74 / 0.87 / 0.80,main 5.1; SI S2.1
+"Retrenchment markers per article, mean of quarterly values (Kim Il-sung / Kim Jong-il / Kim Jong-un)",0.60 / 0.33 / 0.17,main 5.1; SI S2.1
+"Net density, mean of quarterly values (Kim Il-sung / Kim Jong-il / Kim Jong-un)",0.14 / 0.54 / 0.63,main 5.1; SI S2.1
+"Reform anchors per article, Kim Jong-un mean over the mean to 2002",0.98,SI Table S14 note
+Mean article length in characters without whitespace (Kim Il-sung / Kim Jong-un),6222 / 2805,SI S2.1
+"Correlation of the count with mean article length, quarterly",-0.499,SI S2.1
+The same with both series linearly detrended,-0.054,SI S2.1
+"Articles per issue, 1987-1994 (min to max)",8 to 17,main 3
+"Articles per issue, 2010-2019 (mean)",36.3,main 3
+Anchors that occur in at least one article (of 40),38,main 4.1
+Retrenchment markers that occur (of 10),6,main 4.1; SI S2.1
+Issues with earned income (번수입) up to 2002-4,"1989-1, 1992-3, 1995-1, 1998-1, 1999-4, 2002-4","main 3, 5.6"
+"Articles with the our-style slogan, 2014-4 to 2020 (with or without 의)",50,main 5.6; SI S8
+"Correlation of the classifier's reform share with the count, quarterly",0.12,SI S4.8
+Share of articles the classifier labels reform (Kim Il-sung / Kim Jong-il / Kim Jong-un),0.17 / 0.11 / 0.16,"SI S4, the classifier series"
+"beta_3 and Newey-West p, classifier net series","+0.043, 0.350",SI S4.8
+"beta_3 and Newey-West p, classifier reform share","+0.033, 0.714",SI S4.8
+"Mean probability of prescribing over articles, agree (under Kim Jong-un / earlier)",0.44 / 0.31,SI S9
+"Mean probability of prescribing over articles, jev (under Kim Jong-un / earlier)",0.42 / 0.31,SI S9
+"Mean probability of prescribing over articles, vllm (under Kim Jong-un / earlier)",0.49 / 0.35,SI S9

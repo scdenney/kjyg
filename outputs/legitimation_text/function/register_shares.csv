@@ -1,0 +1,13 @@
+﻿scope,register,hits,share,rate_per_10k,ref_rate_per_10k,lift
+caseA,ideological_legitimating,1054,0.4842,108.52,79.32,1.368
+caseA,technical_informational,714,0.328,73.51,102.21,0.719
+caseA,mobilizational_exhortational,409,0.1879,42.11,29.63,1.421
+caseB,ideological_legitimating,841,0.2872,66.82,79.32,0.842
+caseB,technical_informational,1599,0.5461,127.04,102.21,1.243
+caseB,mobilizational_exhortational,488,0.1667,38.77,29.63,1.309
+caseC,ideological_legitimating,979,0.4585,102.2,79.32,1.289
+caseC,technical_informational,817,0.3827,85.29,102.21,0.834
+caseC,mobilizational_exhortational,339,0.1588,35.39,29.63,1.195
+aggregate,ideological_legitimating,4484,0.3993,77.83,79.32,0.981
+aggregate,technical_informational,5023,0.4472,87.19,102.21,0.853
+aggregate,mobilizational_exhortational,1724,0.1535,29.92,29.63,1.01

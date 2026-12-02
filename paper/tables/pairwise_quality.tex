@@ -1,0 +1,19 @@
+\begin{tabular}{lcc}
+\toprule
+ & Jev & Qwen3.6 \\
+\midrule
+Held-out pairs predicted (accuracy) & 95.5\% [94.6\%, 96.3\%] & 85.2\% [83.8\%, 86.6\%] \\
+\quad calibration (ICI, graded judgment) & 0.048 & 0.112 \\
+\quad test pairs & 2,491 & 2,478 \\
+Other coder's held-out judgments predicted & 78.1\% & 79.0\% \\
+Position bias $b$ (first slot) & $-$0.019 & 0.000 \\
+Winner changes with order & 5.3\% & 30.3\% \\
+Transitive triangles & 100.0\% of 610 & 92.2\% of 562 \\
+Same winner on re-asking (500 pairs) & 98.2\% & -- \\
+Quarterly $r$ with a fit on half the pairs & 0.994 & 0.967 \\
+Length coefficient $\gamma$ (per log-length unit) & 0.11 [$-$0.09, 0.30] & $-$0.20 [$-$0.26, $-$0.14] \\
+Critique-of-capitalism articles: median percentile & 6 (vs 53) & 11 (vs 53) \\
+Ridge penalty $\lambda$ & 0.125 & 2 \\
+Judgments in the fit & 50,076 & 27,542 \\
+\bottomrule
+\end{tabular}

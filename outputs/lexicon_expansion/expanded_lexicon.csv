@@ -1,0 +1,1458 @@
+term,term_despaced,n_models,models,corpus_docs,reform_docs,reform_lift,already_seeded,example_id,gate1_attest,gate2_discrim,gate3_consensus,decision
+영농설비,영농설비,2,exaone3.5|exaone3.5,8,7,2.72,False,c8608c29aaa48cd3,True,True,True,accept
+로동보수,로동보수,2,exaone3.5|exaone3.5,152,116,2.37,False,02945670208c8629,True,True,True,accept
+지방예산제,지방예산제,2,exaone3.5|exaone3.5,17,13,2.37,False,6fdb2bc67785db30,True,True,True,accept
+순소득,순소득,2,exaone3.5|exaone3.5,232,172,2.3,False,c84bd1e4c3a9c8ab,True,True,True,accept
+가치형태,가치형태,2,exaone3.5|exaone3.5,104,73,2.18,False,78aa308aa1fe6131,True,True,True,accept
+생활비,생활비,2,exaone3.5|exaone3.5,179,125,2.17,False,d41187ed57588835,True,True,True,accept
+화페의 안정성,화페의안정성,2,exaone3.5|exaone3.5,16,11,2.13,False,64d7673f85c4d6a7,True,True,True,accept
+로력일,로력일,2,exaone3.5|exaone3.5,37,25,2.1,False,c885e59883ee8531,True,True,True,accept
+소비품류통,소비품류통,2,exaone3.5|exaone3.5,6,4,2.07,False,02945670208c8629,True,True,True,accept
+대보수,대보수,2,exaone3.5|exaone3.5,50,32,1.99,False,2631d5fc7103d66d,True,True,True,accept
+사회주의경쟁,사회주의경쟁,2,exaone3.5|exaone3.5,25,16,1.99,False,e713bde4255c5846,True,True,True,accept
+사회적분업체계,사회적분업체계,2,exaone3.5|exaone3.5,11,7,1.97,False,8ca7be079c7687f2,True,True,True,accept
+로력조직,로력조직,2,exaone3.5|exaone3.5,61,38,1.93,False,d58ee11826ea0e6d,True,True,True,accept
+정보당수확고,정보당수확고,2,exaone3.5|exaone3.5,28,17,1.88,False,e713bde4255c5846,True,True,True,accept
+작업반,작업반,2,exaone3.5|exaone3.5,155,91,1.82,False,d58ee11826ea0e6d,True,True,True,accept
+로동에 의한 분배,로동에의한분배,2,exaone3.5|exaone3.5,97,57,1.82,False,c9f98f790ba639f8,True,True,True,accept
+전인민적소유,전인민적소유,2,exaone3.5|exaone3.5,123,70,1.77,False,f349a5c627243d35,True,True,True,accept
+과학연구단위,과학연구단위,2,exaone3.5|exaone3.5,14,8,1.77,False,1dbd387ea6ba8569,True,True,True,accept
+수요에 의한 분배,수요에의한분배,2,exaone3.5|exaone3.5,30,17,1.76,False,c9f98f790ba639f8,True,True,True,accept
+협동적소유,협동적소유,2,exaone3.5|exaone3.5,133,75,1.75,False,f349a5c627243d35,True,True,True,accept
+생산계획,생산계획,2,exaone3.5|exaone3.5,200,112,1.74,False,27fbf4dc6f0ed4bc,True,True,True,accept
+협동경리,협동경리,2,exaone3.5|exaone3.5,95,52,1.7,False,6e2835ae443597fc,True,True,True,accept
+창조적적극성,창조적적극성,2,exaone3.5|exaone3.5,195,106,1.69,False,81a434835bc05fed,True,True,True,accept
+경제계산,경제계산,2,exaone3.5|exaone3.5,129,70,1.68,False,d22f32ba4d204dac,True,True,True,accept
+자재보장,자재보장,2,exaone3.5|exaone3.5,102,55,1.67,False,767281db015c417a,True,True,True,accept
+정치적자각,정치적자각,2,exaone3.5|exaone3.5,26,14,1.67,False,81a434835bc05fed,True,True,True,accept
+대중소비품,대중소비품,2,exaone3.5|exaone3.5,26,14,1.67,False,64d7673f85c4d6a7,True,True,True,accept
+축산업,축산업,2,exaone3.5|exaone3.5,53,28,1.64,False,849dc1598427e710,True,True,True,accept
+잠업,잠업,2,exaone3.5|exaone3.5,19,10,1.63,False,849dc1598427e710,True,True,True,accept
+경영전략,경영전략,2,exaone3.5|exaone3.5,123,62,1.56,False,7322fb2825ef1345,True,True,True,accept
+생산단위,생산단위,2,exaone3.5|exaone3.5,346,172,1.54,False,3d630547f0e44026,True,True,True,accept
+영농방법,영농방법,2,exaone3.5|exaone3.5,59,29,1.53,False,e713bde4255c5846,True,True,True,accept
+가치법칙,가치법칙,2,exaone3.5|exaone3.5,141,141,3.1,True,4d506cfacb99edaa,True,True,True,reject
+번수입,번수입,2,exaone3.5|exaone3.5,15,15,3.1,True,4d506cfacb99edaa,True,True,True,reject
+수리체계,수리체계,1,exaone3.5,3,3,3.1,False,c8608c29aaa48cd3,False,True,False,reject
+지방예산수입,지방예산수입,1,exaone3.5,14,13,2.88,False,6fdb2bc67785db30,True,True,False,reject
+독립채산제,독립채산제,2,exaone3.5|exaone3.5,192,177,2.86,True,4d506cfacb99edaa,True,True,True,reject
+물질적 자극,물질적자극,2,exaone3.5|exaone3.5,130,116,2.77,True,4d506cfacb99edaa,True,True,True,reject
+사회주의기업책임관리제,사회주의기업책임관리제,2,exaone3.5|exaone3.5,83,74,2.77,True,4d506cfacb99edaa,True,True,True,reject
+보수자금,보수자금,1,exaone3.5,37,32,2.68,False,06a7829347062b21,True,True,False,reject
+경영권,경영권,2,exaone3.5|exaone3.5,84,71,2.62,True,4d506cfacb99edaa,True,True,True,reject
+재정적조건,재정적조건,1,exaone3.5,6,5,2.59,False,5776b696498ae56a,True,True,False,reject
+계획수행정도,계획수행정도,1,exaone3.5,35,29,2.57,False,767281db015c417a,True,True,False,reject
+기업관리운영,기업관리운영,1,exaone3.5,72,58,2.5,False,981e3843f2020ee4,True,True,False,reject
+자체자금,자체자금,1,exaone3.5,41,33,2.5,False,2dadbd8590e76ab4,True,True,False,reject
+생산확대기금,생산확대기금,1,exaone3.5,5,4,2.48,False,bc6bf62755901566,True,True,False,reject
+사회순소득,사회순소득,2,exaone3.5|exaone3.5,138,110,2.47,True,4d506cfacb99edaa,True,True,True,reject
+사회주의기업체,사회주의기업체,1,exaone3.5,40,31,2.41,False,8ca7be079c7687f2,True,True,False,reject
+순환기간,순환기간,1,exaone3.5,13,10,2.39,False,6baabd0e09a226a7,True,True,False,reject
+공동축적,공동축적,2,exaone3.5|exaone3.5,4,3,2.33,False,c885e59883ee8531,False,True,True,reject
+가격의 체계적인 인하,가격의체계적인인하,1,exaone3.5,4,3,2.33,False,64d7673f85c4d6a7,False,True,False,reject
+국가기업소,국가기업소,1,exaone3.5,46,34,2.29,False,c885e59883ee8531,True,True,False,reject
+기업관리방법,기업관리방법,1,exaone3.5,64,47,2.28,False,45b20ae2802ec77a,True,True,False,reject
+계획수행률,계획수행률,1,exaone3.5,35,25,2.22,False,c7c13442f46e5d6a,True,True,False,reject
+번 로력일,번로력일,1,exaone3.5,7,5,2.22,False,ccd0d10c9731c633,True,True,False,reject
+계획과제수행,계획과제수행,1,exaone3.5,23,16,2.16,False,bc6bf62755901566,True,True,False,reject
+사회적필요로동지출,사회적필요로동지출,1,exaone3.5,29,20,2.14,False,e7085b0834dcb91a,True,True,False,reject
+지방적수요,지방적수요,1,exaone3.5,19,13,2.12,False,f54bf655f908f31f,True,True,False,reject
+계획실행,계획실행,1,exaone3.5,53,36,2.11,False,6baabd0e09a226a7,True,True,False,reject
+물류,물류,1,exaone3.5,34,23,2.1,False,0de1087a1b0d9c5a,True,True,False,reject
+계산체계,계산체계,1,exaone3.5,73,49,2.08,False,ac78983740e2cb2e,True,True,False,reject
+공급대상,공급대상,1,exaone3.5,9,6,2.07,False,f54bf655f908f31f,True,True,False,reject
+사회주의경제관계,사회주의경제관계,1,exaone3.5,9,6,2.07,False,9e2301910d0b6ded,True,True,False,reject
+마그네사이트,마그네사이트,1,exaone3.5,9,6,2.07,False,59ecbc009360a84f,True,True,False,reject
+개별원가,개별원가,1,exaone3.5,6,4,2.07,False,e7085b0834dcb91a,True,True,False,reject
+자체 보장,자체보장,1,exaone3.5,3,2,2.07,False,f54bf655f908f31f,False,True,False,reject
+국가경제지도단위,국가경제지도단위,2,exaone3.5|exaone3.5,3,2,2.07,False,1dbd387ea6ba8569,False,True,True,reject
+절약형기업,절약형기업,1,exaone3.5,3,2,2.07,False,50df30e2dcb8e4c5,False,True,False,reject
+배수체계,배수체계,1,exaone3.5,3,2,2.07,False,2e0febbcfe28a476,False,True,False,reject
+합리성정도,합리성정도,1,exaone3.5,3,2,2.07,False,13277000b77534d1,False,True,False,reject
+미학적특성,미학적특성,1,exaone3.5,3,2,2.07,False,cf6d6c1c33bf516e,False,True,False,reject
+토지의 매매,토지의매매,1,exaone3.5,3,2,2.07,False,0b4c6d16de5cb497,False,True,False,reject
+공업용기름,공업용기름,1,exaone3.5,3,2,2.07,False,619951738b0e9ee5,False,True,False,reject
+희토류광물,희토류광물,1,exaone3.5,3,2,2.07,False,59ecbc009360a84f,False,True,False,reject
+절약투쟁,절약투쟁,1,exaone3.5,91,60,2.05,False,5776b696498ae56a,True,True,False,reject
+계획성,계획성,1,exaone3.5,88,58,2.05,False,57f656f1a1016167,True,True,False,reject
+지출의 효과성,지출의효과성,1,exaone3.5,35,23,2.04,False,164977a2c3299c74,True,True,False,reject
+과학기술강국건설,과학기술강국건설,1,exaone3.5,14,9,1.99,False,a0599eafd95723df,True,True,False,reject
+사회주의적축적,사회주의적축적,1,exaone3.5,22,14,1.97,False,bc6bf62755901566,True,True,False,reject
+책임성,책임성,1,exaone3.5,259,162,1.94,False,38e92fbd3ffbf2d8,True,True,False,reject
+제품질,제품질,1,exaone3.5,8,5,1.94,False,c84bd1e4c3a9c8ab,True,True,False,reject
+수익성,수익성,1,exaone3.5,169,105,1.93,False,c84bd1e4c3a9c8ab,True,True,False,reject
+집단주의원칙,집단주의원칙,1,exaone3.5,79,49,1.92,False,68e6af2149a9b2b2,True,True,False,reject
+인민경제의 계획적균형적발전법칙,인민경제의계획적균형적발전법칙,1,exaone3.5,49,30,1.9,False,57f656f1a1016167,True,True,False,reject
+재정총화,재정총화,1,exaone3.5,31,19,1.9,False,c7c13442f46e5d6a,True,True,False,reject
+원가계산,원가계산,1,exaone3.5,46,28,1.89,False,ac78983740e2cb2e,True,True,False,reject
+화페형태,화페형태,1,exaone3.5,66,40,1.88,False,02945670208c8629,True,True,False,reject
+농업과학기술,농업과학기술,1,exaone3.5,43,26,1.88,False,e713bde4255c5846,True,True,False,reject
+유휴자재,유휴자재,1,exaone3.5,33,20,1.88,False,3d630547f0e44026,True,True,False,reject
+기업관리,기업관리,2,exaone3.5|exaone3.5,440,264,1.86,False,0b281ad690d15f1e,False,True,True,reject
+종국적해결,종국적해결,1,exaone3.5,30,18,1.86,False,c8608c29aaa48cd3,True,True,False,reject
+기술무역,기술무역,1,exaone3.5,25,15,1.86,False,5a76c6363351b7bb,True,True,False,reject
+개건현대화,개건현대화,1,exaone3.5,20,12,1.86,False,fca65caa7da0b699,True,True,False,reject
+소비품가격,소비품가격,1,exaone3.5,15,9,1.86,False,02945670208c8629,True,True,False,reject
+경제기술적지표,경제기술적지표,1,exaone3.5,5,3,1.86,False,3d630547f0e44026,True,True,False,reject
+효과성 보장,효과성보장,1,exaone3.5,5,3,1.86,False,75c084717986a41c,True,True,False,reject
+편의봉사료금,편의봉사료금,1,exaone3.5,5,3,1.86,False,02945670208c8629,True,True,False,reject
+기본생산지표,기본생산지표,1,exaone3.5,5,3,1.86,False,8ca7be079c7687f2,True,True,False,reject
+일시적예비,일시적예비,1,exaone3.5,5,3,1.86,False,cbeb493ef29a7ac3,True,True,False,reject
+지방경제,지방경제,1,exaone3.5,87,52,1.85,False,96dfb938a86dc8c4,True,True,False,reject
+소비상품,소비상품,1,exaone3.5,52,31,1.85,False,02945670208c8629,True,True,False,reject
+감가상각금,감가상각금,1,exaone3.5,86,51,1.84,False,3256dfd109f80fed,True,True,False,reject
+기초식품,기초식품,1,exaone3.5,32,19,1.84,False,a89e59b1375c2dd9,True,True,False,reject
+협동농장,협동농장,1,exaone3.5,181,107,1.83,False,ccd0d10c9731c633,True,True,False,reject
+경영조직,경영조직,1,exaone3.5,17,10,1.83,False,650f85351e6e9f46,True,True,False,reject
+생산에 대한 기술적지도,생산에대한기술적지도,1,exaone3.5,17,10,1.83,False,ee2b6da174685f18,True,True,False,reject
+경제관리,경제관리,2,exaone3.5|exaone3.5,702,411,1.82,False,81a434835bc05fed,False,True,True,reject
+생산경영활동,생산경영활동,1,exaone3.5,198,116,1.82,False,1dbd387ea6ba8569,True,True,False,reject
+균형적발전,균형적발전,1,exaone3.5,176,103,1.82,False,f10c7499bb44f64d,True,True,False,reject
+사회주의적소유,사회주의적소유,1,exaone3.5,209,122,1.81,True,d2b027a6a4cebf94,True,True,False,reject
+생산활성화,생산활성화,1,exaone3.5,12,7,1.81,False,0de1087a1b0d9c5a,True,True,False,reject
+종합평가,종합평가,1,exaone3.5,12,7,1.81,False,a1f6103d7b8b48d6,True,True,False,reject
+군경제발전,군경제발전,1,exaone3.5,12,7,1.81,False,6fdb2bc67785db30,True,True,False,reject
+집체적지도,집체적지도,1,exaone3.5,57,33,1.8,False,68e6af2149a9b2b2,True,True,False,reject
+계획적발전,계획적발전,1,exaone3.5,61,35,1.78,False,591f8c8be72d70b2,True,True,False,reject
+생산확대,생산확대,1,exaone3.5,91,52,1.77,False,bc6bf62755901566,True,True,False,reject
+경제관리의 실제적인 주인,경제관리의실제적인주인,1,exaone3.5,35,20,1.77,False,81a434835bc05fed,True,True,False,reject
+생산집단,생산집단,1,exaone3.5,14,8,1.77,False,ee90d9c174704438,True,True,False,reject
+집단주의,집단주의,1,exaone3.5,370,209,1.75,False,d2b027a6a4cebf94,True,True,False,reject
+계획경제,계획경제,1,exaone3.5,264,149,1.75,False,57f656f1a1016167,True,True,False,reject
+상품가격,상품가격,1,exaone3.5,124,70,1.75,False,64d7673f85c4d6a7,True,True,False,reject
+경제적내용,경제적내용,1,exaone3.5,117,66,1.75,False,06a7829347062b21,True,True,False,reject
+지역적거점,지역적거점,1,exaone3.5,32,18,1.75,False,f11b10d0939454b7,True,True,False,reject
+사회주의적 분배,사회주의적분배,1,exaone3.5,23,13,1.75,False,c9f98f790ba639f8,True,True,False,reject
+일생산,일생산,1,exaone3.5,66,37,1.74,False,c7c13442f46e5d6a,True,True,False,reject
+정치사업,정치사업,1,exaone3.5,156,87,1.73,False,d22f32ba4d204dac,True,True,False,reject
+경제관리체계,경제관리체계,1,exaone3.5,128,71,1.72,False,68e6af2149a9b2b2,True,True,False,reject
+기술적지도,기술적지도,1,exaone3.5,85,47,1.72,False,ee2b6da174685f18,True,True,False,reject
+자재예비,자재예비,1,exaone3.5,9,5,1.72,False,3d630547f0e44026,True,True,False,reject
+기술집약형기업,기술집약형기업,1,exaone3.5,9,5,1.72,False,50df30e2dcb8e4c5,True,True,False,reject
+객관적경제법칙,객관적경제법칙,1,exaone3.5,102,56,1.7,False,eefc81520acf79b9,True,True,False,reject
+내용년한,내용년한,1,exaone3.5,22,12,1.69,False,3256dfd109f80fed,True,True,False,reject
+주민소비,주민소비,1,exaone3.5,11,6,1.69,False,d9a573201750e864,True,True,False,reject
+흑연,흑연,1,exaone3.5,11,6,1.69,False,59ecbc009360a84f,True,True,False,reject
+사회주의경제제도,사회주의경제제도,1,exaone3.5,258,140,1.68,False,9e2301910d0b6ded,True,True,False,reject
+내부예비,내부예비,1,exaone3.5,157,85,1.68,False,3d630547f0e44026,True,True,False,reject
+물자소비기준,물자소비기준,1,exaone3.5,37,20,1.68,False,bc6bf62755901566,True,True,False,reject
+설비관리,설비관리,1,exaone3.5,78,42,1.67,False,767281db015c417a,True,True,False,reject
+다각적발전,다각적발전,1,exaone3.5,13,7,1.67,False,849dc1598427e710,True,True,False,reject
+상품류통과정,상품류통과정,1,exaone3.5,13,7,1.67,False,bba64c02f58390aa,True,True,False,reject
+도시경영사업,도시경영사업,1,exaone3.5,13,7,1.67,False,27359c10e273630e,True,True,False,reject
+불일치,불일치,1,exaone3.5,84,45,1.66,False,591f8c8be72d70b2,True,True,False,reject
+과학적인 계획,과학적인계획,1,exaone3.5,30,16,1.66,False,857d73dbf7fc383f,True,True,False,reject
+경제법칙,경제법칙,1,exaone3.5,309,164,1.65,False,1e876b953f0d2597,True,True,False,reject
+감가상각,감가상각,1,exaone3.5,126,67,1.65,False,0ffc8fc31aeee717,True,True,False,reject
+자연경제적조건,자연경제적조건,1,exaone3.5,64,34,1.65,False,6fdb2bc67785db30,True,True,False,reject
+집단주의정신,집단주의정신,1,exaone3.5,47,25,1.65,False,6c8b6bac5d8b06f7,True,True,False,reject
+협동,협동,1,exaone3.5,480,253,1.64,False,6c8b6bac5d8b06f7,False,True,False,reject
+계획화,계획화,1,exaone3.5,428,225,1.63,False,f8c3a7398e156db5,False,True,False,reject
+사회적소유,사회적소유,1,exaone3.5,187,98,1.63,False,13277000b77534d1,True,True,False,reject
+농목장,농목장,1,exaone3.5,19,10,1.63,False,1dbd387ea6ba8569,True,True,False,reject
+기업전략,기업전략,2,exaone3.5|exaone3.5,109,57,1.62,True,7322fb2825ef1345,True,True,True,reject
+경영방법,경영방법,1,exaone3.5,44,23,1.62,False,41dcd4c77b7bed6a,True,True,False,reject
+책임과 역할,책임과역할,1,exaone3.5,208,108,1.61,False,81a434835bc05fed,True,True,False,reject
+내각,내각,1,exaone3.5,108,56,1.61,False,1dbd387ea6ba8569,True,True,False,reject
+계획의 일원화,계획의일원화,1,exaone3.5,50,26,1.61,False,27fbf4dc6f0ed4bc,True,True,False,reject
+생산의 정상화,생산의정상화,1,exaone3.5,62,32,1.6,False,ee90d9c174704438,True,True,False,reject
+증산절약,증산절약,1,exaone3.5,35,18,1.6,False,c3b6cfdac2abd7a7,True,True,False,reject
+사회보험,사회보험,1,exaone3.5,33,17,1.6,False,02945670208c8629,True,True,False,reject
+분배,분배,1,exaone3.5,744,380,1.59,False,81a434835bc05fed,False,True,False,reject
+원가,원가,2,exaone3.5|exaone3.5,570,284,1.55,False,ee90d9c174704438,False,True,True,reject
+현실적조건,현실적조건,1,exaone3.5,306,153,1.55,False,1e876b953f0d2597,True,True,False,reject
+확대재생산,확대재생산,1,exaone3.5,266,133,1.55,False,f8c3a7398e156db5,True,True,False,reject
+원료기지,원료기지,1,exaone3.5,62,31,1.55,False,f5c7a67c8f4b057e,True,True,False,reject
+소비품의 질,소비품의질,1,exaone3.5,30,15,1.55,False,82800b5ee18b6a63,True,True,False,reject
+농산물생산,농산물생산,1,exaone3.5,26,13,1.55,False,06a7829347062b21,True,True,False,reject
+수림화,수림화,1,exaone3.5,22,11,1.55,False,5c8be97b1879bb13,True,True,False,reject
+세부화방침,세부화방침,1,exaone3.5,12,6,1.55,False,27fbf4dc6f0ed4bc,True,True,False,reject
+영양원소,영양원소,1,exaone3.5,12,6,1.55,False,06a7829347062b21,True,True,False,reject
+보조부문,보조부문,1,exaone3.5,12,6,1.55,False,849dc1598427e710,True,True,False,reject
+국가과학원,국가과학원,1,exaone3.5,12,6,1.55,False,1dbd387ea6ba8569,True,True,False,reject
+상업설비,상업설비,1,exaone3.5,8,4,1.55,False,bba64c02f58390aa,True,True,False,reject
+종합적관리,종합적관리,1,exaone3.5,8,4,1.55,False,16c919a26e1d6a11,True,True,False,reject
+생산물단위당 원가,생산물단위당원가,1,exaone3.5,8,4,1.55,False,3256dfd109f80fed,True,True,False,reject
+교대조직,교대조직,1,exaone3.5,6,3,1.55,False,d58ee11826ea0e6d,True,True,False,reject
+교과서,교과서,1,exaone3.5,6,3,1.55,False,0a46f5817f2cbece,True,True,False,reject
+운영질서,운영질서,1,exaone3.5,6,3,1.55,False,f11b10d0939454b7,True,True,False,reject
+특산물생산,특산물생산,1,exaone3.5,6,3,1.55,False,821cc06404ac49c4,True,True,False,reject
+항구적예비,항구적예비,1,exaone3.5,6,3,1.55,False,cbeb493ef29a7ac3,True,True,False,reject
+생산의 합리적조직,생산의합리적조직,1,exaone3.5,4,2,1.55,False,767281db015c417a,False,True,False,reject
+자원지출의 절약,자원지출의절약,1,exaone3.5,4,2,1.55,False,c3b6cfdac2abd7a7,False,True,False,reject
+균형표적방법,균형표적방법,1,exaone3.5,4,2,1.55,False,511ffc02332f8dc9,False,True,False,reject
+기업소수익성,기업소수익성,1,exaone3.5,4,2,1.55,False,3256dfd109f80fed,False,True,False,reject
+협동연구,협동연구,1,exaone3.5,4,2,1.55,False,2dadbd8590e76ab4,False,True,False,reject
+화학공업의 주체화,화학공업의주체화,1,exaone3.5,4,2,1.55,False,99852837a82352a2,False,True,False,reject
+공급문제,공급문제,1,exaone3.5,2,1,1.55,False,591f8c8be72d70b2,False,True,False,reject
+경제기술적방안,경제기술적방안,1,exaone3.5,2,1,1.55,False,1e876b953f0d2597,False,True,False,reject
+설비예비,설비예비,1,exaone3.5,2,1,1.55,False,3d630547f0e44026,False,True,False,reject
+공업부문예비,공업부문예비,1,exaone3.5,2,1,1.55,False,3d630547f0e44026,False,True,False,reject
+로력구조,로력구조,2,exaone3.5|exaone3.5,2,1,1.55,False,ee90d9c174704438,False,True,True,reject
+사회적봉사단위,사회적봉사단위,2,exaone3.5|exaone3.5,2,1,1.55,False,64d7673f85c4d6a7,False,True,True,reject
+로력동원리용,로력동원리용,1,exaone3.5,2,1,1.55,False,12054c1b0a3b7b7c,False,True,False,reject
+사회주의적로동규범,사회주의적로동규범,1,exaone3.5,2,1,1.55,False,12054c1b0a3b7b7c,False,True,False,reject
+소비재생산분야,소비재생산분야,1,exaone3.5,2,1,1.55,False,02945670208c8629,False,True,False,reject
+원가계산방법론,원가계산방법론,1,exaone3.5,2,1,1.55,False,ac78983740e2cb2e,False,True,False,reject
+수송원가계산지표,수송원가계산지표,1,exaone3.5,2,1,1.55,False,ac78983740e2cb2e,False,True,False,reject
+경제강국의 토대,경제강국의토대,1,exaone3.5,2,1,1.55,False,edf0516cac3bc177,False,True,False,reject
+정액상각방법,정액상각방법,2,exaone3.5|exaone3.5,2,1,1.55,False,3256dfd109f80fed,False,True,True,reject
+지질탐사비,지질탐사비,2,exaone3.5|exaone3.5,2,1,1.55,False,e7085b0834dcb91a,False,True,True,reject
+법적제도,법적제도,1,exaone3.5,2,1,1.55,False,f11b10d0939454b7,False,True,False,reject
+점수평가속산표,점수평가속산표,2,exaone3.5|exaone3.5,2,1,1.55,False,c7c13442f46e5d6a,False,True,True,reject
+일생활비,일생활비,1,exaone3.5,2,1,1.55,False,c7c13442f46e5d6a,False,True,False,reject
+품질개선대상,품질개선대상,2,exaone3.5|exaone3.5,2,1,1.55,False,164977a2c3299c74,False,True,True,reject
+자체기술,자체기술,1,exaone3.5,2,1,1.55,False,3eb6526552312f80,False,True,False,reject
+수리화체계,수리화체계,1,exaone3.5,2,1,1.55,False,2e0febbcfe28a476,False,True,False,reject
+관수체계,관수체계,1,exaone3.5,2,1,1.55,False,2e0febbcfe28a476,False,True,False,reject
+인민생활부문,인민생활부문,1,exaone3.5,2,1,1.55,False,473d00150a894f9f,False,True,False,reject
+시장기능,시장기능,1,exaone3.5,2,1,1.55,False,473d00150a894f9f,False,True,False,reject
+봉사의 편리성,봉사의편리성,1,exaone3.5,2,1,1.55,False,64d7673f85c4d6a7,False,True,False,reject
+새로운 기술의 개발,새로운기술의개발,1,exaone3.5,2,1,1.55,False,82800b5ee18b6a63,False,True,False,reject
+설비의 내용년한,설비의내용년한,1,exaone3.5,2,1,1.55,False,3256dfd109f80fed,False,True,False,reject
+기업소의 무인화,기업소의무인화,1,exaone3.5,2,1,1.55,False,2fff15c5a62b5949,False,True,False,reject
+무인화단계,무인화단계,1,exaone3.5,2,1,1.55,False,2fff15c5a62b5949,False,True,False,reject
+위생편의봉사사업,위생편의봉사사업,1,exaone3.5,2,1,1.55,False,b6dbe05ed6669c64,False,True,False,reject
+투자신청,투자신청,1,exaone3.5,2,1,1.55,False,1be92cbe702333a2,False,True,False,reject
+확대품종,확대품종,1,exaone3.5,2,1,1.55,False,a6b314e7b5768453,False,True,False,reject
+근로자담당책임제,근로자담당책임제,1,exaone3.5,2,1,1.55,False,73caf0dfa5b7a45f,False,True,False,reject
+자립적금속공업건설,자립적금속공업건설,1,exaone3.5,2,1,1.55,False,1be73832f8c3b996,False,True,False,reject
+경영활동,경영활동,1,exaone3.5,945,468,1.54,False,f88c73cf1247ce8d,False,True,False,reject
+합리적리용,합리적리용,1,exaone3.5,135,67,1.54,False,fbd0135957866107,True,True,False,reject
+과학기술중시로선,과학기술중시로선,1,exaone3.5,59,29,1.53,False,5c8dee7abf754053,True,True,False,reject
+사업체계,사업체계,1,exaone3.5,206,101,1.52,False,1dbd387ea6ba8569,True,True,False,reject
+고정재산,고정재산,1,exaone3.5,186,91,1.52,False,0ffc8fc31aeee717,True,True,False,reject
+생산요소들,생산요소들,1,exaone3.5,172,84,1.52,False,bc6bf62755901566,True,True,False,reject
+과학기술적요구,과학기술적요구,1,exaone3.5,98,48,1.52,False,1dbd387ea6ba8569,True,True,False,reject
+조직운영,조직운영,1,exaone3.5,53,26,1.52,False,c96b8b956247adeb,True,True,False,reject
+중앙기관,중앙기관,1,exaone3.5,45,22,1.52,False,1dbd387ea6ba8569,True,True,False,reject
+균형보장,균형보장,1,exaone3.5,43,21,1.52,False,27fbf4dc6f0ed4bc,True,True,False,reject
+사회주의사회,사회주의사회,1,exaone3.5,985,480,1.51,False,13277000b77534d1,False,True,False,reject
+소매,소매,1,exaone3.5,78,38,1.51,False,bba64c02f58390aa,True,True,False,reject
+자재관리,자재관리,1,exaone3.5,41,20,1.51,False,3d630547f0e44026,True,True,False,reject
+영농자재,영농자재,1,exaone3.5,31,15,1.5,False,e9fa6fcb86f393ef,True,True,False,reject
+알곡생산,알곡생산,2,exaone3.5|exaone3.5,121,58,1.49,False,849dc1598427e710,True,False,True,reject
+농업근로자,농업근로자,1,exaone3.5,98,47,1.49,False,ccd0d10c9731c633,True,False,False,reject
+경제작전,경제작전,1,exaone3.5,75,36,1.49,False,d2b027a6a4cebf94,True,False,False,reject
+철강재생산,철강재생산,1,exaone3.5,27,13,1.49,False,1be73832f8c3b996,True,False,False,reject
+생산조건,생산조건,1,exaone3.5,174,83,1.48,False,f11b10d0939454b7,True,False,False,reject
+로동조직,로동조직,1,exaone3.5,88,42,1.48,False,767281db015c417a,True,False,False,reject
+집단적소유,집단적소유,1,exaone3.5,44,21,1.48,False,68e6af2149a9b2b2,True,False,False,reject
+생산기술적 토대,생산기술적토대,1,exaone3.5,23,11,1.48,False,407c734c9ba0722d,True,False,False,reject
+과수업,과수업,2,exaone3.5|exaone3.5,23,11,1.48,False,849dc1598427e710,True,False,True,reject
+원림화,원림화,1,exaone3.5,21,10,1.48,False,5c8be97b1879bb13,True,False,False,reject
+수요충족,수요충족,1,exaone3.5,127,60,1.47,False,c84bd1e4c3a9c8ab,True,False,False,reject
+자원지출,자원지출,2,exaone3.5|exaone3.5,38,18,1.47,False,6baabd0e09a226a7,True,False,True,reject
+생산과 경영활동,생산과경영활동,1,exaone3.5,277,130,1.46,False,81a434835bc05fed,True,False,False,reject
+사회주의적생산,사회주의적생산,1,exaone3.5,121,57,1.46,False,57f656f1a1016167,True,False,False,reject
+질적지표,질적지표,1,exaone3.5,66,31,1.46,False,bc6bf62755901566,True,False,False,reject
+영농기술,영농기술,2,exaone3.5|exaone3.5,49,23,1.46,False,e713bde4255c5846,True,False,True,reject
+협동조합,협동조합,1,exaone3.5,34,16,1.46,False,e9fa6fcb86f393ef,True,False,False,reject
+목적과 방향,목적과방향,1,exaone3.5,17,8,1.46,False,81a434835bc05fed,True,False,False,reject
+경영비,경영비,1,exaone3.5,17,8,1.46,False,c84bd1e4c3a9c8ab,True,False,False,reject
+인민봉사사업,인민봉사사업,1,exaone3.5,17,8,1.46,False,b6dbe05ed6669c64,True,False,False,reject
+기업소,기업소,2,exaone3.5|exaone3.5,1332,621,1.45,False,f10c7499bb44f64d,False,False,True,reject
+비품,비품,1,exaone3.5,442,207,1.45,False,bba64c02f58390aa,False,False,False,reject
+생산조직,생산조직,1,exaone3.5,312,146,1.45,False,849dc1598427e710,True,False,False,reject
+생산잠재력,생산잠재력,1,exaone3.5,154,72,1.45,False,1f69eaef6030c3b8,True,False,False,reject
+경제적결과,경제적결과,1,exaone3.5,77,36,1.45,False,6baabd0e09a226a7,True,False,False,reject
+보장가능성,보장가능성,1,exaone3.5,15,7,1.45,False,591f8c8be72d70b2,True,False,False,reject
+혁명적로동생활기풍,혁명적로동생활기풍,1,exaone3.5,15,7,1.45,False,12054c1b0a3b7b7c,True,False,False,reject
+통일적지휘,통일적지휘,1,exaone3.5,15,7,1.45,False,16c919a26e1d6a11,True,False,False,reject
+기술개발능력,기술개발능력,2,exaone3.5|exaone3.5,15,7,1.45,False,7322fb2825ef1345,True,False,True,reject
+소비품,소비품,2,exaone3.5|exaone3.5,416,193,1.44,False,82800b5ee18b6a63,False,False,True,reject
+전망적,전망적,1,exaone3.5,253,117,1.44,False,2dadbd8590e76ab4,True,False,False,reject
+경제적잠재력,경제적잠재력,1,exaone3.5,101,47,1.44,False,5a76c6363351b7bb,True,False,False,reject
+경제실무,경제실무,1,exaone3.5,54,25,1.44,False,11d7af0468bbd3e9,True,False,False,reject
+중소형발전소,중소형발전소,1,exaone3.5,41,19,1.44,False,1bb1de551ec2e3c4,True,False,False,reject
+감가상각률,감가상각률,1,exaone3.5,13,6,1.43,False,3256dfd109f80fed,True,False,False,reject
+기능급수,기능급수,2,exaone3.5|exaone3.5,13,6,1.43,False,c7c13442f46e5d6a,True,False,True,reject
+계획,계획,1,exaone3.5,1470,673,1.42,False,6baabd0e09a226a7,False,False,False,reject
+지휘,지휘,1,exaone3.5,383,175,1.42,False,d2b027a6a4cebf94,True,False,False,reject
+사회적로동,사회적로동,1,exaone3.5,342,157,1.42,False,bc6bf62755901566,True,False,False,reject
+설비리용률,설비리용률,2,exaone3.5|exaone3.5,57,26,1.42,False,f45026db3259aa36,True,False,True,reject
+경제적효과성,경제적효과성,2,exaone3.5|exaone3.5,344,156,1.41,False,1e876b953f0d2597,True,False,True,reject
+인민소비품,인민소비품,1,exaone3.5,181,82,1.41,False,1f69eaef6030c3b8,True,False,False,reject
+대외시장,대외시장,1,exaone3.5,139,63,1.41,False,821cc06404ac49c4,True,False,False,reject
+생산물분배,생산물분배,1,exaone3.5,22,10,1.41,False,c9f98f790ba639f8,True,False,False,reject
+남는 로력,남는로력,1,exaone3.5,11,5,1.41,False,12054c1b0a3b7b7c,True,False,False,reject
+최고생산년도수준,최고생산년도수준,2,exaone3.5|exaone3.5,11,5,1.41,False,75c084717986a41c,True,False,True,reject
+경제면모,경제면모,1,exaone3.5,11,5,1.41,False,108344697fb7d652,True,False,False,reject
+자체로,자체로,1,exaone3.5,584,263,1.4,False,4f337d9d8e5335c0,False,False,False,reject
+소비품생산,소비품생산,1,exaone3.5,184,83,1.4,False,bc6bf62755901566,True,False,False,reject
+생산정상화,생산정상화,1,exaone3.5,109,49,1.4,False,767281db015c417a,True,False,False,reject
+생산의 현대화,생산의현대화,1,exaone3.5,40,18,1.4,False,11d7af0468bbd3e9,True,False,False,reject
+방직공장,방직공장,1,exaone3.5,20,9,1.4,False,e1f0d1462ea0852e,True,False,False,reject
+가치,가치,1,exaone3.5,868,388,1.39,False,156815292f02f2c2,False,False,False,reject
+가격,가격,2,exaone3.5|exaone3.5,788,353,1.39,False,4d506cfacb99edaa,False,False,True,reject
+새 제품,새제품,2,exaone3.5|exaone3.5,152,68,1.39,False,a6b314e7b5768453,True,False,True,reject
+인민경제선행부문,인민경제선행부문,2,exaone3.5|exaone3.5,49,22,1.39,False,ccbc0432416736c2,True,False,True,reject
+생산주기,생산주기,1,exaone3.5,49,22,1.39,False,b0609257c74da51b,True,False,False,reject
+생산적고정재산,생산적고정재산,1,exaone3.5,47,21,1.39,False,78aa308aa1fe6131,True,False,False,reject
+지출,지출,1,exaone3.5,1097,487,1.38,False,06a7829347062b21,False,False,False,reject
+생산소비적련계,생산소비적련계,1,exaone3.5,115,51,1.38,False,46a9fa3d408dfee6,True,False,False,reject
+편리성,편리성,1,exaone3.5,65,29,1.38,False,64d7673f85c4d6a7,True,False,False,reject
+관리부서,관리부서,1,exaone3.5,45,20,1.38,False,35b7dd7d6e2d7bed,True,False,False,reject
+명제품,명제품,2,exaone3.5|exaone3.5,18,8,1.38,False,8ca7be079c7687f2,True,False,True,reject
+인민들의 수요충족,인민들의수요충족,1,exaone3.5,9,4,1.38,False,82800b5ee18b6a63,True,False,False,reject
+사회주의경제,사회주의경제,2,exaone3.5|exaone3.5,1303,576,1.37,False,68e6af2149a9b2b2,False,False,True,reject
+생산수단,생산수단,2,exaone3.5|exaone3.5,931,410,1.37,False,f349a5c627243d35,False,False,True,reject
+생산자,생산자,1,exaone3.5,783,345,1.37,False,b3adeee56871d5ab,False,False,False,reject
+통제,통제,1,exaone3.5,662,292,1.37,False,6baabd0e09a226a7,False,False,False,reject
+생산요소,생산요소,2,exaone3.5|exaone3.5,208,92,1.37,False,6baabd0e09a226a7,True,False,True,reject
+생산의 전문화,생산의전문화,2,exaone3.5|exaone3.5,59,26,1.37,False,ee2b6da174685f18,True,False,True,reject
+재생산,재생산,2,exaone3.5|exaone3.5,724,317,1.36,False,156815292f02f2c2,False,False,True,reject
+절약,절약,1,exaone3.5,625,273,1.36,False,6baabd0e09a226a7,False,False,False,reject
+정상화,정상화,1,exaone3.5,470,206,1.36,False,bfe714bcace71ca4,False,False,False,reject
+경제적효과,경제적효과,1,exaone3.5,414,181,1.36,False,c3b6cfdac2abd7a7,False,False,False,reject
+관리체계,관리체계,1,exaone3.5,270,118,1.36,False,f11b10d0939454b7,True,False,False,reject
+기술개건,기술개건,2,exaone3.5|exaone3.5,139,61,1.36,False,d9a573201750e864,True,False,True,reject
+농기계,농기계,2,exaone3.5|exaone3.5,114,50,1.36,False,c8608c29aaa48cd3,True,False,True,reject
+제품개발,제품개발,1,exaone3.5,105,46,1.36,False,2512ed21b8bbc356,True,False,False,reject
+공법,공법,1,exaone3.5,32,14,1.36,False,edf0516cac3bc177,True,False,False,reject
+생산의 정보화,생산의정보화,1,exaone3.5,16,7,1.36,False,981e3843f2020ee4,True,False,False,reject
+인민생활,인민생활,1,exaone3.5,1005,437,1.35,False,8fca0e0faf3d794d,False,False,False,reject
+타산,타산,1,exaone3.5,855,372,1.35,False,06a7829347062b21,False,False,False,reject
+효과적리용,효과적리용,1,exaone3.5,124,54,1.35,False,d58ee11826ea0e6d,True,False,False,reject
+수요구조,수요구조,1,exaone3.5,69,30,1.35,False,b3adeee56871d5ab,True,False,False,reject
+계산,계산,1,exaone3.5,784,339,1.34,False,6baabd0e09a226a7,False,False,False,reject
+사회주의경제강국건설,사회주의경제강국건설,1,exaone3.5,350,151,1.34,False,ccbc0432416736c2,True,False,False,reject
+소유관계,소유관계,1,exaone3.5,153,66,1.34,False,f349a5c627243d35,True,False,False,reject
+소비생활,소비생활,2,exaone3.5|exaone3.5,123,53,1.34,False,d7deb1cd64b14890,True,False,True,reject
+현대화수준,현대화수준,2,exaone3.5|exaone3.5,95,41,1.34,False,45b20ae2802ec77a,True,False,True,reject
+과학기술강국,과학기술강국,1,exaone3.5,37,16,1.34,False,f5c7a67c8f4b057e,True,False,False,reject
+기술적개건,기술적개건,1,exaone3.5,30,13,1.34,False,82800b5ee18b6a63,True,False,False,reject
+과학기술중시,과학기술중시,2,exaone3.5|exaone3.5,96,41,1.33,False,108344697fb7d652,True,False,True,reject
+경영계산,경영계산,1,exaone3.5,21,9,1.33,False,ac78983740e2cb2e,True,False,False,reject
+현대적 농기계,현대적농기계,1,exaone3.5,21,9,1.33,False,c8608c29aaa48cd3,True,False,False,reject
+보수비용,보수비용,1,exaone3.5,7,3,1.33,False,06a7829347062b21,True,False,False,reject
+사회주의적생산조직,사회주의적생산조직,1,exaone3.5,7,3,1.33,False,767281db015c417a,True,False,False,reject
+자금대부,자금대부,1,exaone3.5,7,3,1.33,False,e9fa6fcb86f393ef,True,False,False,reject
+로력,로력,1,exaone3.5,951,405,1.32,False,c9ac5c5fc9f85b88,False,False,False,reject
+물질문화적수요,물질문화적수요,1,exaone3.5,191,81,1.32,False,13277000b77534d1,True,False,False,reject
+사용가치,사용가치,1,exaone3.5,125,53,1.32,False,cf6d6c1c33bf516e,True,False,False,reject
+인민들의 수요,인민들의수요,1,exaone3.5,122,52,1.32,False,82800b5ee18b6a63,True,False,False,reject
+사회적집단,사회적집단,1,exaone3.5,108,46,1.32,False,68e6af2149a9b2b2,True,False,False,reject
+경쟁능력,경쟁능력,2,exaone3.5|exaone3.5,33,14,1.32,False,a6b314e7b5768453,True,False,True,reject
+자금,자금,1,exaone3.5,1155,486,1.31,False,c9ac5c5fc9f85b88,False,False,False,reject
+생산물,생산물,1,exaone3.5,1106,468,1.31,False,ee90d9c174704438,False,False,False,reject
+사회주의경제건설,사회주의경제건설,2,exaone3.5|exaone3.5,635,269,1.31,False,f88c73cf1247ce8d,False,False,True,reject
+증산,증산,2,exaone3.5|exaone3.5,121,51,1.31,False,5776b696498ae56a,True,False,True,reject
+주인의 지위,주인의지위,1,exaone3.5,78,33,1.31,False,81a434835bc05fed,True,False,False,reject
+로력관리,로력관리,1,exaone3.5,76,32,1.31,False,d58ee11826ea0e6d,True,False,False,reject
+합리적인 방안,합리적인방안,1,exaone3.5,52,22,1.31,False,94a93fbff139ff07,True,False,False,reject
+합영기업,합영기업,1,exaone3.5,26,11,1.31,False,ea25cd541d9123da,True,False,False,reject
+사명,사명,1,exaone3.5,559,235,1.3,False,cf6d6c1c33bf516e,False,False,False,reject
+사회주의경제강국,사회주의경제강국,2,exaone3.5|exaone3.5,414,174,1.3,False,edf0516cac3bc177,False,False,True,reject
+질제고,질제고,1,exaone3.5,122,51,1.3,False,2512ed21b8bbc356,True,False,False,reject
+사회주의근로자,사회주의근로자,2,exaone3.5|exaone3.5,93,39,1.3,False,6e2835ae443597fc,True,False,True,reject
+기초공업부문,기초공업부문,2,exaone3.5|exaone3.5,67,28,1.3,False,ccbc0432416736c2,True,False,True,reject
+자재,자재,2,exaone3.5|exaone3.5,1229,511,1.29,False,591f8c8be72d70b2,False,False,True,reject
+판매,판매,1,exaone3.5,649,269,1.29,False,f11b10d0939454b7,False,False,False,reject
+잠재력,잠재력,1,exaone3.5,475,197,1.29,False,75c084717986a41c,False,False,False,reject
+생산장성,생산장성,1,exaone3.5,279,116,1.29,False,c3b6cfdac2abd7a7,True,False,False,reject
+당의령도,당의령도,1,exaone3.5,169,70,1.29,True,68e6af2149a9b2b2,True,False,False,reject
+로동시간,로동시간,1,exaone3.5,125,52,1.29,False,f88c73cf1247ce8d,True,False,False,reject
+농촌문제,농촌문제,1,exaone3.5,70,29,1.29,False,c8608c29aaa48cd3,True,False,False,reject
+경제적성과,경제적성과,1,exaone3.5,48,20,1.29,False,6baabd0e09a226a7,True,False,False,reject
+경제적분석,경제적분석,2,exaone3.5|exaone3.5,12,5,1.29,False,1e876b953f0d2597,True,False,True,reject
+생산협동조합,생산협동조합,2,exaone3.5|exaone3.5,12,5,1.29,False,6e2835ae443597fc,True,False,True,reject
+사치품,사치품,1,exaone3.5,12,5,1.29,False,64d7673f85c4d6a7,True,False,False,reject
+봉사적기능,봉사적기능,1,exaone3.5,12,5,1.29,False,1be92cbe702333a2,True,False,False,reject
+개선,개선,1,exaone3.5,1443,597,1.28,False,8fca0e0faf3d794d,False,False,False,reject
+경제조직사업,경제조직사업,2,exaone3.5|exaone3.5,260,107,1.28,False,1e876b953f0d2597,True,False,True,reject
+건설투자,건설투자,1,exaone3.5,75,31,1.28,False,6509b0490d0b2e32,True,False,False,reject
+농약,농약,2,exaone3.5|exaone3.5,68,28,1.28,False,c8608c29aaa48cd3,True,False,True,reject
+지력,지력,1,exaone3.5,63,26,1.28,False,06a7829347062b21,True,False,False,reject
+분배관계,분배관계,1,exaone3.5,58,24,1.28,False,c9f98f790ba639f8,True,False,False,reject
+명상품,명상품,1,exaone3.5,17,7,1.28,False,8ca7be079c7687f2,True,False,False,reject
+공장,공장,2,exaone3.5|exaone3.5,1136,465,1.27,False,f10c7499bb44f64d,False,False,True,reject
+경제건설,경제건설,1,exaone3.5,1075,440,1.27,False,81a434835bc05fed,False,False,False,reject
+효과성,효과성,2,exaone3.5|exaone3.5,757,311,1.27,False,6baabd0e09a226a7,False,False,True,reject
+기업체,기업체,1,exaone3.5,482,197,1.27,False,50df30e2dcb8e4c5,False,False,False,reject
+경제토대,경제토대,2,exaone3.5|exaone3.5,397,163,1.27,False,c885e59883ee8531,True,False,True,reject
+리용률,리용률,1,exaone3.5,207,85,1.27,False,0ffc8fc31aeee717,True,False,False,reject
+원료와 자재,원료와자재,1,exaone3.5,178,73,1.27,False,164977a2c3299c74,True,False,False,reject
+생산물의 질,생산물의질,1,exaone3.5,103,42,1.27,False,164977a2c3299c74,True,False,False,reject
+통화팽창,통화팽창,1,exaone3.5,44,18,1.27,False,64d7673f85c4d6a7,True,False,False,reject
+정보망,정보망,1,exaone3.5,22,9,1.27,False,6c8b6bac5d8b06f7,True,False,False,reject
+개건,개건,1,exaone3.5,278,113,1.26,False,8954eb9a4d5f7469,True,False,False,reject
+도매,도매,1,exaone3.5,219,89,1.26,False,bba64c02f58390aa,True,False,False,reject
+봉사부문,봉사부문,2,exaone3.5|exaone3.5,86,35,1.26,False,849dc1598427e710,True,False,True,reject
+혁명사상,혁명사상,1,exaone3.5,42,17,1.26,False,6e2835ae443597fc,True,False,False,reject
+절약적리용,절약적리용,1,exaone3.5,32,13,1.26,False,c3b6cfdac2abd7a7,True,False,False,reject
+사회주의,사회주의,1,exaone3.5,2097,842,1.25,False,c9f98f790ba639f8,False,False,False,reject
+균형,균형,2,exaone3.5|exaone3.5,797,320,1.25,False,591f8c8be72d70b2,False,False,True,reject
+인민소비품생산,인민소비품생산,2,exaone3.5|exaone3.5,127,51,1.25,False,473d00150a894f9f,True,False,True,reject
+페설물,페설물,2,exaone3.5|exaone3.5,127,51,1.25,False,0ffc8fc31aeee717,True,False,True,reject
+과학연구기관,과학연구기관,2,exaone3.5|exaone3.5,99,40,1.25,False,f11b10d0939454b7,True,False,True,reject
+사상교양사업,사상교양사업,1,exaone3.5,57,23,1.25,False,6e2835ae443597fc,True,False,False,reject
+근로자들,근로자들,1,exaone3.5,1348,538,1.24,False,2deaaf45a8fb7665,False,False,False,reject
+경제강국건설,경제강국건설,2,exaone3.5|exaone3.5,717,286,1.24,False,75c084717986a41c,False,False,True,reject
+물질문화생활,물질문화생활,2,exaone3.5|exaone3.5,409,163,1.24,False,1f69eaef6030c3b8,False,False,True,reject
+제품의 질,제품의질,1,exaone3.5,281,112,1.24,False,fca65caa7da0b699,True,False,False,reject
+비료,비료,1,exaone3.5,187,75,1.24,False,e9fa6fcb86f393ef,True,False,False,reject
+생산설비,생산설비,1,exaone3.5,135,54,1.24,False,fca65caa7da0b699,True,False,False,reject
+사회주의농촌,사회주의농촌,1,exaone3.5,115,46,1.24,False,e713bde4255c5846,True,False,False,reject
+가공품,가공품,1,exaone3.5,75,30,1.24,False,5a76c6363351b7bb,True,False,False,reject
+수요량,수요량,1,exaone3.5,30,12,1.24,False,f54bf655f908f31f,True,False,False,reject
+무역구조,무역구조,2,exaone3.5|exaone3.5,30,12,1.24,False,5a76c6363351b7bb,True,False,True,reject
+합리적인 결합,합리적인결합,1,exaone3.5,25,10,1.24,False,eefc81520acf79b9,True,False,False,reject
+경제적과업,경제적과업,1,exaone3.5,25,10,1.24,False,8fca0e0faf3d794d,True,False,False,reject
+통일적으로 지도관리,통일적으로지도관리,1,exaone3.5,25,10,1.24,False,1dbd387ea6ba8569,True,False,False,reject
+분석사업,분석사업,1,exaone3.5,25,10,1.24,False,981e3843f2020ee4,True,False,False,reject
+가정용품,가정용품,1,exaone3.5,20,8,1.24,False,a89e59b1375c2dd9,True,False,False,reject
+과학적방법론,과학적방법론,1,exaone3.5,20,8,1.24,False,94a93fbff139ff07,True,False,False,reject
+봉사수단,봉사수단,1,exaone3.5,20,8,1.24,False,2d1c59f0d1491c06,True,False,False,reject
+로동규률,로동규률,1,exaone3.5,15,6,1.24,False,f88c73cf1247ce8d,True,False,False,reject
+생산지령,생산지령,1,exaone3.5,15,6,1.24,False,16c919a26e1d6a11,True,False,False,reject
+생산과제수행,생산과제수행,1,exaone3.5,10,4,1.24,False,767281db015c417a,True,False,False,reject
+부림소,부림소,1,exaone3.5,10,4,1.24,False,e9fa6fcb86f393ef,True,False,False,reject
+오염방지,오염방지,1,exaone3.5,10,4,1.24,False,b0609257c74da51b,True,False,False,reject
+산림복구전투,산림복구전투,1,exaone3.5,10,4,1.24,False,5c8be97b1879bb13,True,False,False,reject
+건물과 시설물,건물과시설물,1,exaone3.5,10,4,1.24,False,27359c10e273630e,True,False,False,reject
+과학적시비체계,과학적시비체계,2,exaone3.5|exaone3.5,5,2,1.24,False,96b791ee8282aba0,True,False,True,reject
+모형풀이,모형풀이,1,exaone3.5,5,2,1.24,False,d22f32ba4d204dac,True,False,False,reject
+재정적지출,재정적지출,1,exaone3.5,5,2,1.24,False,ac78983740e2cb2e,True,False,False,reject
+경쟁정보사업,경쟁정보사업,1,exaone3.5,5,2,1.24,False,a0599eafd95723df,True,False,False,reject
+지식산업부문,지식산업부문,1,exaone3.5,5,2,1.24,False,46a9fa3d408dfee6,True,False,False,reject
+물질적요새점령,물질적요새점령,1,exaone3.5,5,2,1.24,False,ccd0d10c9731c633,True,False,False,reject
+토양관리,토양관리,1,exaone3.5,5,2,1.24,False,c8608c29aaa48cd3,True,False,False,reject
+과수원화,과수원화,1,exaone3.5,5,2,1.24,False,5c8be97b1879bb13,True,False,False,reject
+소비자들의 요구,소비자들의요구,1,exaone3.5,5,2,1.24,False,164977a2c3299c74,True,False,False,reject
+로동생산능률,로동생산능률,1,exaone3.5,410,163,1.23,False,767281db015c417a,False,False,False,reject
+합리화,합리화,2,exaone3.5|exaone3.5,349,138,1.23,False,02381ef716f1ae5d,True,False,True,reject
+가지수,가지수,1,exaone3.5,249,99,1.23,False,5776b696498ae56a,True,False,False,reject
+경제전략,경제전략,1,exaone3.5,144,57,1.23,False,fca65caa7da0b699,True,False,False,reject
+리해관계,리해관계,1,exaone3.5,570,224,1.22,False,81a434835bc05fed,False,False,False,reject
+호상관계,호상관계,1,exaone3.5,502,197,1.22,False,156815292f02f2c2,False,False,False,reject
+생산능률,생산능률,1,exaone3.5,438,172,1.22,False,f88c73cf1247ce8d,False,False,False,reject
+농업생산,농업생산,1,exaone3.5,388,152,1.22,False,96b84bd6349b6ae0,True,False,False,reject
+기본건설,기본건설,1,exaone3.5,166,65,1.22,False,c9ac5c5fc9f85b88,True,False,False,reject
+봉사일군,봉사일군,1,exaone3.5,28,11,1.22,False,2d1c59f0d1491c06,True,False,False,reject
+경제강국,경제강국,2,exaone3.5|exaone3.5,804,314,1.21,False,f5c7a67c8f4b057e,False,False,True,reject
+생산적련계,생산적련계,2,exaone3.5|exaone3.5,177,69,1.21,False,d98628366eef9714,True,False,True,reject
+물질기술적수단,물질기술적수단,2,exaone3.5|exaone3.5,138,54,1.21,False,c885e59883ee8531,True,False,True,reject
+발전전략,발전전략,1,exaone3.5,105,41,1.21,False,8ca7be079c7687f2,True,False,False,reject
+화학비료,화학비료,2,exaone3.5|exaone3.5,72,28,1.21,False,c8608c29aaa48cd3,True,False,True,reject
+기술장비도,기술장비도,2,exaone3.5|exaone3.5,41,16,1.21,False,41dcd4c77b7bed6a,True,False,True,reject
+로동보호,로동보호,1,exaone3.5,36,14,1.21,False,2deaaf45a8fb7665,True,False,False,reject
+제품개발능력,제품개발능력,2,exaone3.5|exaone3.5,23,9,1.21,False,7322fb2825ef1345,True,False,True,reject
+현대적인 물질기술적수단,현대적인물질기술적수단,2,exaone3.5|exaone3.5,18,7,1.21,False,c885e59883ee8531,True,False,True,reject
+경제부문,경제부문,1,exaone3.5,653,252,1.2,False,3d630547f0e44026,False,False,False,reject
+최첨단과학기술,최첨단과학기술,2,exaone3.5|exaone3.5,124,48,1.2,False,5776b696498ae56a,True,False,True,reject
+물질문화생활수준,물질문화생활수준,1,exaone3.5,83,32,1.2,False,d7deb1cd64b14890,True,False,False,reject
+표준조작법,표준조작법,2,exaone3.5|exaone3.5,49,19,1.2,False,f11b10d0939454b7,True,False,True,reject
+개선대책,개선대책,2,exaone3.5|exaone3.5,31,12,1.2,False,a1f6103d7b8b48d6,True,False,True,reject
+프로그람기술,프로그람기술,1,exaone3.5,31,12,1.2,False,cbeb493ef29a7ac3,True,False,False,reject
+수요,수요,2,exaone3.5|exaone3.5,1541,589,1.19,False,591f8c8be72d70b2,False,False,True,reject
+용도,용도,1,exaone3.5,295,113,1.19,False,cf6d6c1c33bf516e,True,False,False,reject
+기술기능수준,기술기능수준,2,exaone3.5|exaone3.5,233,89,1.19,False,8954eb9a4d5f7469,True,False,True,reject
+선행부문,선행부문,1,exaone3.5,128,49,1.19,False,d98628366eef9714,True,False,False,reject
+주체농법,주체농법,2,exaone3.5|exaone3.5,81,31,1.19,False,c8608c29aaa48cd3,True,False,True,reject
+인민적시책,인민적시책,1,exaone3.5,73,28,1.19,False,1f69eaef6030c3b8,True,False,False,reject
+생산자들의 기술기능수준,생산자들의기술기능수준,1,exaone3.5,39,15,1.19,False,ee2b6da174685f18,True,False,False,reject
+기술적개선,기술적개선,1,exaone3.5,13,5,1.19,False,f45026db3259aa36,True,False,False,reject
+지식집약형산업,지식집약형산업,1,exaone3.5,13,5,1.19,False,cfb31aefb48e6b32,True,False,False,reject
+중소규모수력발전소,중소규모수력발전소,1,exaone3.5,13,5,1.19,False,f54bf655f908f31f,True,False,False,reject
+자립경제발전,자립경제발전,1,exaone3.5,13,5,1.19,False,5398a1aa2503ada7,True,False,False,reject
+련계,련계,1,exaone3.5,751,286,1.18,False,591f8c8be72d70b2,False,False,False,reject
+통계,통계,1,exaone3.5,281,107,1.18,False,6baabd0e09a226a7,True,False,False,reject
+새 기술,새기술,2,exaone3.5|exaone3.5,244,93,1.18,False,d9a573201750e864,True,False,True,reject
+농기구,농기구,1,exaone3.5,58,22,1.18,False,e9fa6fcb86f393ef,True,False,False,reject
+과업,과업,1,exaone3.5,1002,379,1.17,False,81a434835bc05fed,False,False,False,reject
+사회적생산,사회적생산,1,exaone3.5,437,165,1.17,False,6509b0490d0b2e32,False,False,False,reject
+자체의 힘,자체의힘,2,exaone3.5|exaone3.5,319,120,1.17,False,4f337d9d8e5335c0,True,False,True,reject
+공산주의,공산주의,1,exaone3.5,327,122,1.16,False,c9f98f790ba639f8,True,False,False,reject
+기술기능,기술기능,1,exaone3.5,294,110,1.16,False,385f0121815a6f7b,True,False,False,reject
+경공업부문,경공업부문,1,exaone3.5,123,46,1.16,False,3d630547f0e44026,True,False,False,reject
+봉사활동,봉사활동,1,exaone3.5,123,46,1.16,False,2d1c59f0d1491c06,True,False,False,reject
+만부하,만부하,1,exaone3.5,91,34,1.16,False,767281db015c417a,True,False,False,reject
+경제적목적,경제적목적,1,exaone3.5,56,21,1.16,False,d22f32ba4d204dac,True,False,False,reject
+생산준비,생산준비,1,exaone3.5,40,15,1.16,False,767281db015c417a,True,False,False,reject
+생산수준,생산수준,1,exaone3.5,40,15,1.16,False,d7deb1cd64b14890,True,False,False,reject
+시범단위,시범단위,1,exaone3.5,16,6,1.16,False,3d630547f0e44026,True,False,False,reject
+새 제품개발능력,새제품개발능력,1,exaone3.5,16,6,1.16,False,4390ee61f6905943,True,False,False,reject
+고정재산갱신,고정재산갱신,2,exaone3.5|exaone3.5,8,3,1.16,False,2631d5fc7103d66d,True,False,True,reject
+인재중시사상,인재중시사상,2,exaone3.5|exaone3.5,8,3,1.16,False,6a477ef429ed92c5,True,False,True,reject
+남새생산,남새생산,1,exaone3.5,8,3,1.16,False,849dc1598427e710,True,False,False,reject
+기능,기능,1,exaone3.5,1262,466,1.15,False,a1f6103d7b8b48d6,False,False,False,reject
+과학화,과학화,2,exaone3.5|exaone3.5,466,172,1.15,False,96b84bd6349b6ae0,False,False,True,reject
+기사,기사,1,exaone3.5,335,124,1.15,False,ee90d9c174704438,True,False,False,reject
+생산자원,생산자원,2,exaone3.5|exaone3.5,227,84,1.15,False,27fbf4dc6f0ed4bc,True,False,True,reject
+생산공급,생산공급,1,exaone3.5,100,37,1.15,False,c8608c29aaa48cd3,True,False,False,reject
+뜨락또르,뜨락또르,1,exaone3.5,89,33,1.15,False,96b791ee8282aba0,True,False,False,reject
+사회주의농촌건설,사회주의농촌건설,1,exaone3.5,54,20,1.15,False,c885e59883ee8531,True,False,False,reject
+생산지휘,생산지휘,1,exaone3.5,27,10,1.15,False,1dbd387ea6ba8569,True,False,False,reject
+산림조성,산림조성,1,exaone3.5,27,10,1.15,False,bfe714bcace71ca4,True,False,False,reject
+건설,건설,2,exaone3.5|exaone3.5,2111,777,1.14,False,f8c3a7398e156db5,False,False,True,reject
+역할,역할,1,exaone3.5,1611,590,1.14,False,f8c3a7398e156db5,False,False,False,reject
+인민대중,인민대중,2,exaone3.5|exaone3.5,939,344,1.14,False,c9f98f790ba639f8,False,False,True,reject
+자립경제,자립경제,2,exaone3.5|exaone3.5,183,67,1.14,False,ccbc0432416736c2,True,False,True,reject
+갱신주기,갱신주기,1,exaone3.5,82,30,1.14,False,164977a2c3299c74,True,False,False,reject
+생산공정의 현대화,생산공정의현대화,2,exaone3.5|exaone3.5,76,28,1.14,False,108344697fb7d652,True,False,True,reject
+혁명적전환,혁명적전환,1,exaone3.5,49,18,1.14,False,ccbc0432416736c2,True,False,False,reject
+기술준비,기술준비,1,exaone3.5,41,15,1.14,False,767281db015c417a,True,False,False,reject
+창조적역할,창조적역할,1,exaone3.5,41,15,1.14,False,6e2835ae443597fc,True,False,False,reject
+기술적자립,기술적자립,1,exaone3.5,19,7,1.14,False,6a477ef429ed92c5,True,False,False,reject
+설비,설비,1,exaone3.5,1327,482,1.13,False,c9ac5c5fc9f85b88,False,False,False,reject
+정보화,정보화,2,exaone3.5|exaone3.5,382,139,1.13,False,712530f319d21fe5,True,False,True,reject
+자력갱생,자력갱생,1,exaone3.5,324,118,1.13,False,1c218014f4252e67,True,False,False,reject
+전문화,전문화,1,exaone3.5,216,79,1.13,False,8ca7be079c7687f2,True,False,False,reject
+기술혁신,기술혁신,2,exaone3.5|exaone3.5,156,57,1.13,False,3c1879e11fc5bda2,True,False,True,reject
+중소규모,중소규모,1,exaone3.5,118,43,1.13,False,f54bf655f908f31f,True,False,False,reject
+사회적수요,사회적수요,2,exaone3.5|exaone3.5,99,36,1.13,False,8ca7be079c7687f2,True,False,True,reject
+기본생산수단,기본생산수단,1,exaone3.5,77,28,1.13,False,06a7829347062b21,True,False,False,reject
+협동화,협동화,1,exaone3.5,63,23,1.13,False,591f8c8be72d70b2,True,False,False,reject
+최량화모형,최량화모형,1,exaone3.5,11,4,1.13,False,6baabd0e09a226a7,True,False,False,reject
+채굴조건,채굴조건,2,exaone3.5|exaone3.5,11,4,1.13,False,c9ac5c5fc9f85b88,True,False,True,reject
+화학반응,화학반응,1,exaone3.5,11,4,1.13,False,a89e59b1375c2dd9,True,False,False,reject
+자체자원,자체자원,1,exaone3.5,11,4,1.13,False,3eb6526552312f80,True,False,False,reject
+실현,실현,1,exaone3.5,2354,848,1.12,False,81a434835bc05fed,False,False,False,reject
+제품,제품,1,exaone3.5,1213,439,1.12,False,d9a573201750e864,False,False,False,reject
+생산성,생산성,2,exaone3.5|exaone3.5,305,110,1.12,False,6baabd0e09a226a7,True,False,True,reject
+도덕적마멸,도덕적마멸,1,exaone3.5,64,23,1.12,False,f45026db3259aa36,True,False,False,reject
+기능공,기능공,1,exaone3.5,64,23,1.12,False,ee90d9c174704438,True,False,False,reject
+농업의 공업화,농업의공업화,2,exaone3.5|exaone3.5,61,22,1.12,False,45b20ae2802ec77a,True,False,True,reject
+경제수학적모형화,경제수학적모형화,1,exaone3.5,25,9,1.12,False,6baabd0e09a226a7,True,False,False,reject
+리용,리용,1,exaone3.5,2453,877,1.11,False,75c084717986a41c,False,False,False,reject
+봉사,봉사,1,exaone3.5,689,246,1.11,False,64d7673f85c4d6a7,False,False,False,reject
+식량,식량,1,exaone3.5,296,106,1.11,False,e9fa6fcb86f393ef,True,False,False,reject
+사회적분업,사회적분업,1,exaone3.5,131,47,1.11,False,849dc1598427e710,True,False,False,reject
+균형성,균형성,1,exaone3.5,67,24,1.11,False,57f656f1a1016167,True,False,False,reject
+경공업혁명,경공업혁명,1,exaone3.5,39,14,1.11,False,38e92fbd3ffbf2d8,True,False,False,reject
+세계적인 경쟁력,세계적인경쟁력,1,exaone3.5,39,14,1.11,False,8ca7be079c7687f2,True,False,False,reject
+봉사무역,봉사무역,1,exaone3.5,28,10,1.11,False,5a76c6363351b7bb,True,False,False,reject
+자금과 로력,자금과로력,1,exaone3.5,28,10,1.11,False,164977a2c3299c74,True,False,False,reject
+기호품,기호품,1,exaone3.5,14,5,1.11,False,64d7673f85c4d6a7,True,False,False,reject
+콤퓨터망체계,콤퓨터망체계,1,exaone3.5,14,5,1.11,False,11d7af0468bbd3e9,True,False,False,reject
+화학의 힘,화학의힘,1,exaone3.5,14,5,1.11,False,c8608c29aaa48cd3,True,False,False,reject
+요구,요구,1,exaone3.5,2618,928,1.1,False,81a434835bc05fed,False,False,False,reject
+강화,강화,1,exaone3.5,1876,662,1.1,False,73caf0dfa5b7a45f,False,False,False,reject
+경제전반,경제전반,1,exaone3.5,289,102,1.1,False,59ecbc009360a84f,True,False,False,reject
+사상의식,사상의식,1,exaone3.5,228,81,1.1,False,6e2835ae443597fc,True,False,False,reject
+물길,물길,1,exaone3.5,62,22,1.1,False,96b791ee8282aba0,True,False,False,reject
+경제수학적모형,경제수학적모형,1,exaone3.5,51,18,1.1,False,27fbf4dc6f0ed4bc,True,False,False,reject
+자체의 생산,자체의생산,1,exaone3.5,51,18,1.1,False,75c084717986a41c,True,False,False,reject
+회수리용,회수리용,1,exaone3.5,34,12,1.1,False,b0609257c74da51b,True,False,False,reject
+로력예비,로력예비,1,exaone3.5,17,6,1.1,False,3d630547f0e44026,True,False,False,reject
+경제발전,경제발전,1,exaone3.5,1463,513,1.09,False,591f8c8be72d70b2,False,False,False,reject
+공정,공정,1,exaone3.5,1174,411,1.09,False,f11b10d0939454b7,False,False,False,reject
+갱신,갱신,2,exaone3.5|exaone3.5,446,157,1.09,False,2631d5fc7103d66d,False,False,True,reject
+생산능력,생산능력,2,exaone3.5|exaone3.5,342,120,1.09,False,767281db015c417a,True,False,True,reject
+견고성,견고성,1,exaone3.5,20,7,1.09,False,cf6d6c1c33bf516e,True,False,False,reject
+기사장,기사장,1,exaone3.5,20,7,1.09,False,1dbd387ea6ba8569,True,False,False,reject
+생산,생산,2,exaone3.5|exaone3.5,2666,930,1.08,False,f8c3a7398e156db5,False,False,True,reject
+현대화,현대화,2,exaone3.5|exaone3.5,935,326,1.08,False,96b84bd6349b6ae0,False,False,True,reject
+생산공정,생산공정,2,exaone3.5|exaone3.5,598,209,1.08,False,407c734c9ba0722d,False,False,True,reject
+생산기술공정,생산기술공정,1,exaone3.5,221,77,1.08,False,8fca0e0faf3d794d,True,False,False,reject
+농업발전,농업발전,1,exaone3.5,103,36,1.08,False,473d00150a894f9f,True,False,False,reject
+일용품,일용품,1,exaone3.5,83,29,1.08,False,a89e59b1375c2dd9,True,False,False,reject
+농업,농업,2,exaone3.5|exaone3.5,868,300,1.07,False,1f69eaef6030c3b8,False,False,True,reject
+경공업,경공업,2,exaone3.5|exaone3.5,451,156,1.07,False,473d00150a894f9f,False,False,True,reject
+과학기술과 생산의 일체화,과학기술과생산의일체화,2,exaone3.5|exaone3.5,52,18,1.07,False,9c2c0637190305f2,True,False,True,reject
+원료,원료,2,exaone3.5|exaone3.5,1105,379,1.06,False,591f8c8be72d70b2,False,False,True,reject
+분석,분석,1,exaone3.5,914,311,1.06,False,d22f32ba4d204dac,False,False,False,reject
+기술장비,기술장비,1,exaone3.5,301,103,1.06,False,5776b696498ae56a,True,False,False,reject
+경제정책,경제정책,1,exaone3.5,246,84,1.06,False,9e2301910d0b6ded,True,False,False,reject
+기술장비수준,기술장비수준,2,exaone3.5|exaone3.5,196,67,1.06,False,18ec65097188f136,True,False,True,reject
+과학기술적문제,과학기술적문제,2,exaone3.5|exaone3.5,173,59,1.06,False,1dbd387ea6ba8569,True,False,True,reject
+자연지리적조건,자연지리적조건,1,exaone3.5,138,47,1.06,False,849dc1598427e710,True,False,False,reject
+경제,경제,1,exaone3.5,2858,963,1.05,False,1dbd387ea6ba8569,False,False,False,reject
+참가,참가,1,exaone3.5,680,231,1.05,False,81a434835bc05fed,False,False,False,reject
+기술발전,기술발전,2,exaone3.5|exaone3.5,667,225,1.05,False,bba64c02f58390aa,False,False,True,reject
+과학기술발전,과학기술발전,2,exaone3.5|exaone3.5,511,173,1.05,False,2631d5fc7103d66d,False,False,True,reject
+과학기술력량,과학기술력량,2,exaone3.5|exaone3.5,103,35,1.05,False,1dbd387ea6ba8569,True,False,True,reject
+소비지,소비지,2,exaone3.5|exaone3.5,74,25,1.05,False,f10c7499bb44f64d,True,False,True,reject
+발전,발전,1,exaone3.5,2696,903,1.04,False,f8c3a7398e156db5,False,False,False,reject
+기술,기술,1,exaone3.5,2264,762,1.04,False,9a24a5232b2c1bec,False,False,False,reject
+생산부문,생산부문,1,exaone3.5,504,169,1.04,False,fca65caa7da0b699,False,False,False,reject
+기술공정,기술공정,1,exaone3.5,406,136,1.04,False,eefc81520acf79b9,False,False,False,reject
+인민경제의 현대화,인민경제의현대화,1,exaone3.5,199,67,1.04,False,fbd0135957866107,True,False,False,reject
+철도운수,철도운수,2,exaone3.5|exaone3.5,146,49,1.04,False,d98628366eef9714,True,False,True,reject
+자원,자원,2,exaone3.5|exaone3.5,1321,437,1.03,False,f54bf655f908f31f,False,False,True,reject
+경제생활,경제생활,1,exaone3.5,519,173,1.03,False,d7deb1cd64b14890,False,False,False,reject
+생산보장,생산보장,2,exaone3.5|exaone3.5,421,140,1.03,False,c8608c29aaa48cd3,False,False,True,reject
+정보산업시대,정보산업시대,1,exaone3.5,378,126,1.03,False,1c218014f4252e67,True,False,False,reject
+과학기술성과,과학기술성과,2,exaone3.5|exaone3.5,162,54,1.03,False,f45026db3259aa36,True,False,True,reject
+기술력량,기술력량,2,exaone3.5|exaone3.5,142,47,1.03,False,f11b10d0939454b7,True,False,True,reject
+선진기술,선진기술,1,exaone3.5,132,44,1.03,False,f54bf655f908f31f,True,False,False,reject
+생산력발전수준,생산력발전수준,1,exaone3.5,120,40,1.03,False,a6b314e7b5768453,True,False,False,reject
+원료자원,원료자원,1,exaone3.5,112,37,1.03,False,eeee7822dec5e721,True,False,False,reject
+사회경제관계,사회경제관계,1,exaone3.5,57,19,1.03,False,c9f98f790ba639f8,True,False,False,reject
+경제적자립성,경제적자립성,1,exaone3.5,42,14,1.03,False,8fca0e0faf3d794d,True,False,False,reject
+자급자족,자급자족,2,exaone3.5|exaone3.5,39,13,1.03,False,4f337d9d8e5335c0,True,False,True,reject
+기술갱신,기술갱신,1,exaone3.5,39,13,1.03,False,bfe714bcace71ca4,True,False,False,reject
+사상혁명,사상혁명,2,exaone3.5|exaone3.5,33,11,1.03,False,c9f98f790ba639f8,True,False,True,reject
+문명한 생활조건,문명한생활조건,1,exaone3.5,30,10,1.03,False,b6dbe05ed6669c64,True,False,False,reject
+유연성,유연성,1,exaone3.5,27,9,1.03,False,6842faa3989cc0ed,True,False,False,reject
+집단주의사상,집단주의사상,2,exaone3.5|exaone3.5,21,7,1.03,False,6e2835ae443597fc,True,False,True,reject
+혁명적앙양,혁명적앙양,1,exaone3.5,18,6,1.03,False,e1f0d1462ea0852e,True,False,False,reject
+경제활성화,경제활성화,1,exaone3.5,18,6,1.03,False,fca65caa7da0b699,True,False,False,reject
+중소형수력발전소,중소형수력발전소,1,exaone3.5,18,6,1.03,False,a756c021fe1166ca,True,False,False,reject
+인민들의 호평,인민들의호평,1,exaone3.5,18,6,1.03,False,82800b5ee18b6a63,True,False,False,reject
+현존능력,현존능력,1,exaone3.5,15,5,1.03,False,d9a573201750e864,True,False,False,reject
+특허기술,특허기술,1,exaone3.5,15,5,1.03,False,fbd0135957866107,True,False,False,reject
+경제기술적문제,경제기술적문제,1,exaone3.5,15,5,1.03,False,d2b027a6a4cebf94,True,False,False,reject
+과학기술적잠재력,과학기술적잠재력,2,exaone3.5|exaone3.5,12,4,1.03,False,a0599eafd95723df,True,False,True,reject
+경영일군,경영일군,1,exaone3.5,12,4,1.03,False,a1f6103d7b8b48d6,True,False,False,reject
+편리한 생활조건,편리한생활조건,1,exaone3.5,12,4,1.03,False,27359c10e273630e,True,False,False,reject
+생산적자원,생산적자원,1,exaone3.5,12,4,1.03,False,de4f6e3bfca4efb0,True,False,False,reject
+보수주기,보수주기,1,exaone3.5,12,4,1.03,False,857d73dbf7fc383f,True,False,False,reject
+자립적인 경제구조,자립적인경제구조,1,exaone3.5,12,4,1.03,False,5398a1aa2503ada7,True,False,False,reject
+품질감독,품질감독,1,exaone3.5,9,3,1.03,False,38e92fbd3ffbf2d8,True,False,False,reject
+사회경제적성격,사회경제적성격,1,exaone3.5,9,3,1.03,False,13277000b77534d1,True,False,False,reject
+봉사수요,봉사수요,1,exaone3.5,9,3,1.03,False,2d1c59f0d1491c06,True,False,False,reject
+농촌기술혁명의 성과,농촌기술혁명의성과,1,exaone3.5,9,3,1.03,False,45b20ae2802ec77a,True,False,False,reject
+전공분야,전공분야,1,exaone3.5,9,3,1.03,False,de4f6e3bfca4efb0,True,False,False,reject
+최첨단기계설비,최첨단기계설비,1,exaone3.5,6,2,1.03,False,712530f319d21fe5,True,False,False,reject
+부분품별전문화,부분품별전문화,2,exaone3.5|exaone3.5,6,2,1.03,False,8ca7be079c7687f2,True,False,True,reject
+첨단기술제품생산기지,첨단기술제품생산기지,2,exaone3.5|exaone3.5,6,2,1.03,False,f11b10d0939454b7,True,False,True,reject
+보수사업,보수사업,2,exaone3.5|exaone3.5,6,2,1.03,False,bfe714bcace71ca4,True,False,True,reject
+전망적수요,전망적수요,1,exaone3.5,6,2,1.03,False,1be73832f8c3b996,True,False,False,reject
+생산기술공정관리,생산기술공정관리,2,exaone3.5|exaone3.5,3,1,1.03,False,6baabd0e09a226a7,False,False,True,reject
+결심채택모형,결심채택모형,2,exaone3.5|exaone3.5,3,1,1.03,False,6baabd0e09a226a7,False,False,True,reject
+경영대책,경영대책,1,exaone3.5,3,1,1.03,False,d22f32ba4d204dac,False,False,False,reject
+콤퓨터수자조종공작기계,콤퓨터수자조종공작기계,2,exaone3.5|exaone3.5,3,1,1.03,False,11d7af0468bbd3e9,False,False,True,reject
+전문화생산조직,전문화생산조직,2,exaone3.5|exaone3.5,3,1,1.03,False,8ca7be079c7687f2,False,False,True,reject
+첨단정보설비,첨단정보설비,2,exaone3.5|exaone3.5,3,1,1.03,False,2fff15c5a62b5949,False,False,True,reject
+제품자료관리체계,제품자료관리체계,2,exaone3.5|exaone3.5,3,1,1.03,False,c84bd1e4c3a9c8ab,False,False,True,reject
+자립적금속공업,자립적금속공업,1,exaone3.5,3,1,1.03,False,1be73832f8c3b996,False,False,False,reject
+착취사상,착취사상,1,exaone3.5,3,1,1.03,False,6e2835ae443597fc,False,False,False,reject
+지적소유권제도,지적소유권제도,1,exaone3.5,3,1,1.03,False,fbd0135957866107,False,False,False,reject
+경영관리운영,경영관리운영,1,exaone3.5,3,1,1.03,False,981e3843f2020ee4,False,False,False,reject
+설계일군,설계일군,1,exaone3.5,3,1,1.03,False,eeee7822dec5e721,False,False,False,reject
+국제적인 교류,국제적인교류,1,exaone3.5,3,1,1.03,False,c96b8b956247adeb,False,False,False,reject
+과수종합농장,과수종합농장,1,exaone3.5,3,1,1.03,False,5c8be97b1879bb13,False,False,False,reject
+경제실무적자질,경제실무적자질,1,exaone3.5,3,1,1.03,False,d2b027a6a4cebf94,False,False,False,reject
+과학기술연구기지,과학기술연구기지,1,exaone3.5,3,1,1.03,False,b1a3373b6a386cfe,False,False,False,reject
+과학기술,과학기술,1,exaone3.5,1448,477,1.02,False,02381ef716f1ae5d,False,False,False,reject
+시장,시장,2,exaone3.5|exaone3.5,916,302,1.02,False,4d506cfacb99edaa,False,False,True,reject
+국방공업,국방공업,1,exaone3.5,183,60,1.02,False,bc6bf62755901566,True,False,False,reject
+필수품,필수품,1,exaone3.5,106,35,1.02,False,82800b5ee18b6a63,True,False,False,reject
+콤퓨터화,콤퓨터화,2,exaone3.5|exaone3.5,91,30,1.02,False,c198347c12b78b2c,True,False,True,reject
+로동강도,로동강도,1,exaone3.5,91,30,1.02,False,d7deb1cd64b14890,True,False,False,reject
+도로,도로,1,exaone3.5,1493,488,1.01,False,d6eb1f6257256479,False,False,False,reject
+능력,능력,1,exaone3.5,1299,423,1.01,False,bfe714bcace71ca4,False,False,False,reject
+동력,동력,2,exaone3.5|exaone3.5,1038,338,1.01,False,0de1087a1b0d9c5a,False,False,True,reject
+기계설비,기계설비,2,exaone3.5|exaone3.5,548,178,1.01,False,407c734c9ba0722d,False,False,True,reject
+순환,순환,1,exaone3.5,302,98,1.01,False,0ffc8fc31aeee717,True,False,False,reject
+생산력발전,생산력발전,1,exaone3.5,245,80,1.01,False,53a7940b0134ce92,True,False,False,reject
+사회경제적조건,사회경제적조건,1,exaone3.5,108,35,1.01,False,6e2835ae443597fc,True,False,False,reject
+사회주의완전승리,사회주의완전승리,1,exaone3.5,86,28,1.01,False,96b84bd6349b6ae0,True,False,False,reject
+집약화,집약화,2,exaone3.5|exaone3.5,77,25,1.01,False,c8608c29aaa48cd3,True,False,True,reject
+수송,수송,2,exaone3.5|exaone3.5,369,119,1.0,False,f8c3a7398e156db5,True,False,True,reject
+기수,기수,1,exaone3.5,146,47,1.0,False,ee90d9c174704438,True,False,False,reject
+과학적인 방법론,과학적인방법론,1,exaone3.5,105,34,1.0,False,94a93fbff139ff07,True,False,False,reject
+농촌기술혁명,농촌기술혁명,1,exaone3.5,56,18,1.0,False,c8608c29aaa48cd3,True,False,False,reject
+경영활동의 정보화,경영활동의정보화,1,exaone3.5,28,9,1.0,False,11d7af0468bbd3e9,True,False,False,reject
+첨단과학기술,첨단과학기술,2,exaone3.5|exaone3.5,307,98,0.99,False,18ec65097188f136,True,False,True,reject
+분업,분업,1,exaone3.5,292,93,0.99,False,eefc81520acf79b9,True,False,False,reject
+자립성,자립성,2,exaone3.5|exaone3.5,241,77,0.99,False,02381ef716f1ae5d,True,False,True,reject
+인민대중중심,인민대중중심,1,exaone3.5,235,75,0.99,False,1f69eaef6030c3b8,True,False,False,reject
+질적수준,질적수준,1,exaone3.5,214,68,0.99,False,82800b5ee18b6a63,True,False,False,reject
+사회관계,사회관계,1,exaone3.5,88,28,0.99,False,c9f98f790ba639f8,True,False,False,reject
+운영비,운영비,1,exaone3.5,44,14,0.99,False,401d7689638945a1,True,False,False,reject
+사회경제적처지,사회경제적처지,1,exaone3.5,25,8,0.99,False,6e2835ae443597fc,True,False,False,reject
+현대적기계설비,현대적기계설비,1,exaone3.5,22,7,0.99,False,c3b6cfdac2abd7a7,True,False,False,reject
+물질생활수준,물질생활수준,1,exaone3.5,22,7,0.99,False,d7deb1cd64b14890,True,False,False,reject
+경공업 생산,경공업생산,1,exaone3.5,22,7,0.99,False,e1f0d1462ea0852e,True,False,False,reject
+된바람,된바람,1,exaone3.5,22,7,0.99,False,82800b5ee18b6a63,True,False,False,reject
+자립적,자립적,2,exaone3.5|exaone3.5,575,182,0.98,False,c8608c29aaa48cd3,False,False,True,reject
+자주적이며 창조적인 생활,자주적이며창조적인생활,1,exaone3.5,287,91,0.98,False,27359c10e273630e,True,False,False,reject
+협업,협업,2,exaone3.5|exaone3.5,105,33,0.98,False,eefc81520acf79b9,True,False,True,reject
+물질적생산,물질적생산,1,exaone3.5,104,33,0.98,False,156815292f02f2c2,True,False,False,reject
+경제수학적방법,경제수학적방법,2,exaone3.5|exaone3.5,79,25,0.98,False,1e876b953f0d2597,True,False,True,reject
+사회적재부,사회적재부,1,exaone3.5,41,13,0.98,False,ccd0d10c9731c633,True,False,False,reject
+최첨단수준,최첨단수준,1,exaone3.5,38,12,0.98,False,108344697fb7d652,True,False,False,reject
+최량화방법,최량화방법,2,exaone3.5|exaone3.5,19,6,0.98,False,94a93fbff139ff07,True,False,True,reject
+최량계획,최량계획,1,exaone3.5,19,6,0.98,False,511ffc02332f8dc9,True,False,False,reject
+과학지구,과학지구,1,exaone3.5,19,6,0.98,False,f11b10d0939454b7,True,False,False,reject
+현대적,현대적,1,exaone3.5,1016,319,0.97,False,c8608c29aaa48cd3,False,False,False,reject
+로동력,로동력,2,exaone3.5|exaone3.5,538,168,0.97,False,f88c73cf1247ce8d,False,False,True,reject
+로동조건,로동조건,1,exaone3.5,154,48,0.97,False,621b9eaa833bc010,True,False,False,reject
+물질적수요,물질적수요,1,exaone3.5,134,42,0.97,False,81bf849413f28632,True,False,False,reject
+수학적방법,수학적방법,1,exaone3.5,102,32,0.97,False,35b7dd7d6e2d7bed,True,False,False,reject
+자원리용,자원리용,1,exaone3.5,93,29,0.97,False,6baabd0e09a226a7,True,False,False,reject
+CNC기술,CNC기술,2,exaone3.5|exaone3.5,61,19,0.97,False,ee2b6da174685f18,True,False,True,reject
+만가동,만가동,1,exaone3.5,48,15,0.97,False,767281db015c417a,True,False,False,reject
+인민생활수준,인민생활수준,1,exaone3.5,32,10,0.97,False,473d00150a894f9f,True,False,False,reject
+계량계측제도,계량계측제도,2,exaone3.5|exaone3.5,16,5,0.97,False,d22f32ba4d204dac,True,False,True,reject
+물질기술적토대,물질기술적토대,2,exaone3.5|exaone3.5,513,158,0.96,False,96b84bd6349b6ae0,False,False,True,reject
+물질적부,물질적부,2,exaone3.5|exaone3.5,513,159,0.96,False,c9f98f790ba639f8,False,False,True,reject
+정보산업,정보산업,2,exaone3.5|exaone3.5,476,147,0.96,False,0f910ae41b246b4f,False,False,True,reject
+설계,설계,1,exaone3.5,396,122,0.96,False,c84bd1e4c3a9c8ab,True,False,False,reject
+자립적민족경제,자립적민족경제,2,exaone3.5|exaone3.5,393,122,0.96,False,d98628366eef9714,True,False,True,reject
+경제력,경제력,1,exaone3.5,301,93,0.96,False,8fca0e0faf3d794d,True,False,False,reject
+자주적요구,자주적요구,1,exaone3.5,216,67,0.96,False,13277000b77534d1,True,False,False,reject
+생산구조,생산구조,1,exaone3.5,133,41,0.96,False,8fca0e0faf3d794d,True,False,False,reject
+과학기술력,과학기술력,1,exaone3.5,116,36,0.96,False,3eb6526552312f80,True,False,False,reject
+CNC화,CNC화,2,exaone3.5|exaone3.5,58,18,0.96,False,712530f319d21fe5,True,False,True,reject
+구조,구조,2,exaone3.5|exaone3.5,1128,346,0.95,False,164977a2c3299c74,False,False,True,reject
+생산력,생산력,2,exaone3.5|exaone3.5,599,184,0.95,False,621b9eaa833bc010,False,False,True,reject
+기술자,기술자,1,exaone3.5,407,125,0.95,False,de4f6e3bfca4efb0,False,False,False,reject
+생산방법,생산방법,2,exaone3.5|exaone3.5,182,56,0.95,False,407c734c9ba0722d,True,False,True,reject
+인민경제의 모든 부문,인민경제의모든부문,1,exaone3.5,157,48,0.95,False,1be73832f8c3b996,True,False,False,reject
+기본투자,기본투자,1,exaone3.5,82,25,0.95,False,06a7829347062b21,True,False,False,reject
+기간공업,기간공업,2,exaone3.5|exaone3.5,59,18,0.95,False,fca65caa7da0b699,True,False,True,reject
+시비,시비,1,exaone3.5,49,15,0.95,False,06a7829347062b21,True,False,False,reject
+첨단기술제품,첨단기술제품,1,exaone3.5,39,12,0.95,False,41dcd4c77b7bed6a,True,False,False,reject
+사회주의적개조,사회주의적개조,1,exaone3.5,36,11,0.95,False,6e2835ae443597fc,True,False,False,reject
+봉사단위,봉사단위,1,exaone3.5,26,8,0.95,False,64d7673f85c4d6a7,True,False,False,reject
+경제관리수준,경제관리수준,1,exaone3.5,13,4,0.95,False,45b20ae2802ec77a,True,False,False,reject
+제품경쟁,제품경쟁,1,exaone3.5,13,4,0.95,False,4390ee61f6905943,True,False,False,reject
+국제관례,국제관례,1,exaone3.5,13,4,0.95,False,1be92cbe702333a2,True,False,False,reject
+지적재산,지적재산,2,exaone3.5|exaone3.5,13,4,0.95,False,50df30e2dcb8e4c5,True,False,True,reject
+투자계획,투자계획,1,exaone3.5,13,4,0.95,False,c9ac5c5fc9f85b88,True,False,False,reject
+고속화,고속화,1,exaone3.5,13,4,0.95,False,ee2b6da174685f18,True,False,False,reject
+지식경제시대,지식경제시대,2,exaone3.5|exaone3.5,334,101,0.94,False,108344697fb7d652,True,False,True,reject
+최신과학기술,최신과학기술,1,exaone3.5,321,97,0.94,False,96b84bd6349b6ae0,True,False,False,reject
+현대적기술,현대적기술,1,exaone3.5,304,92,0.94,False,c9f98f790ba639f8,True,False,False,reject
+사회주의의 우월성,사회주의의우월성,1,exaone3.5,142,43,0.94,False,1f69eaef6030c3b8,True,False,False,reject
+수력발전소,수력발전소,1,exaone3.5,92,28,0.94,False,ea25cd541d9123da,True,False,False,reject
+경영관리체계,경영관리체계,2,exaone3.5|exaone3.5,23,7,0.94,False,9c2c0637190305f2,True,False,True,reject
+투자,투자,1,exaone3.5,986,296,0.93,False,fca65caa7da0b699,False,False,False,reject
+자본가,자본가,1,exaone3.5,523,157,0.93,False,d6eb1f6257256479,False,False,False,reject
+발전수준,발전수준,1,exaone3.5,499,149,0.93,False,8fca0e0faf3d794d,False,False,False,reject
+로동자들,로동자들,1,exaone3.5,327,98,0.93,False,8ca7be079c7687f2,True,False,False,reject
+혁명과업,혁명과업,1,exaone3.5,100,30,0.93,False,9e2301910d0b6ded,True,False,False,reject
+무계급사회,무계급사회,1,exaone3.5,20,6,0.93,False,f349a5c627243d35,True,False,False,reject
+창조적로동활동,창조적로동활동,1,exaone3.5,20,6,0.93,False,9e2301910d0b6ded,True,False,False,reject
+주체의 로동관,주체의로동관,1,exaone3.5,10,3,0.93,False,12054c1b0a3b7b7c,True,False,False,reject
+생산능력의 조성,생산능력의조성,2,exaone3.5|exaone3.5,10,3,0.93,False,82800b5ee18b6a63,True,False,True,reject
+기술수단,기술수단,2,exaone3.5|exaone3.5,535,159,0.92,False,f54bf655f908f31f,False,False,True,reject
+지식경제,지식경제,2,exaone3.5|exaone3.5,375,111,0.92,False,6a477ef429ed92c5,True,False,True,reject
+인재,인재,2,exaone3.5|exaone3.5,359,106,0.92,False,0b281ad690d15f1e,True,False,True,reject
+부문구조,부문구조,1,exaone3.5,217,64,0.92,False,591f8c8be72d70b2,True,False,False,reject
+과학기술연구,과학기술연구,2,exaone3.5|exaone3.5,78,23,0.92,False,41dcd4c77b7bed6a,True,False,True,reject
+계획계산,계획계산,1,exaone3.5,27,8,0.92,False,511ffc02332f8dc9,True,False,False,reject
+과학기술의 발전,과학기술의발전,1,exaone3.5,360,106,0.91,False,c3b6cfdac2abd7a7,True,False,False,reject
+석탄공업,석탄공업,2,exaone3.5|exaone3.5,106,31,0.91,False,0de1087a1b0d9c5a,True,False,True,reject
+기초자료,기초자료,1,exaone3.5,68,20,0.91,False,11d7af0468bbd3e9,True,False,False,reject
+자기의것,자기의것,1,exaone3.5,41,12,0.91,False,eeee7822dec5e721,True,False,False,reject
+운수,운수,1,exaone3.5,415,120,0.9,False,f8c3a7398e156db5,False,False,False,reject
+연구개발,연구개발,2,exaone3.5|exaone3.5,223,65,0.9,False,f11b10d0939454b7,True,False,True,reject
+성능,성능,1,exaone3.5,175,51,0.9,False,a1f6103d7b8b48d6,True,False,False,reject
+지하자원,지하자원,1,exaone3.5,90,26,0.9,False,59ecbc009360a84f,True,False,False,reject
+대중적기술혁신운동,대중적기술혁신운동,2,exaone3.5|exaone3.5,62,18,0.9,False,6842faa3989cc0ed,True,False,True,reject
+원료원천지,원료원천지,2,exaone3.5|exaone3.5,45,13,0.9,False,f10c7499bb44f64d,True,False,True,reject
+기선,기선,1,exaone3.5,31,9,0.9,False,d6eb1f6257256479,True,False,False,reject
+연료,연료,2,exaone3.5|exaone3.5,497,142,0.89,False,591f8c8be72d70b2,False,False,True,reject
+전력,전력,2,exaone3.5|exaone3.5,434,125,0.89,False,6509b0490d0b2e32,False,False,True,reject
+과학적토대우,과학적토대우,1,exaone3.5,91,26,0.89,False,d58ee11826ea0e6d,True,False,False,reject
+내부부문,내부부문,1,exaone3.5,56,16,0.89,False,849dc1598427e710,True,False,False,reject
+주도적부문,주도적부문,2,exaone3.5|exaone3.5,42,12,0.89,False,849dc1598427e710,True,False,True,reject
+물질생활조건,물질생활조건,2,exaone3.5|exaone3.5,28,8,0.89,False,6e2835ae443597fc,True,False,True,reject
+공정관리,공정관리,1,exaone3.5,28,8,0.89,False,857d73dbf7fc383f,True,False,False,reject
+현대적인 수단,현대적인수단,1,exaone3.5,21,6,0.89,False,401d7689638945a1,True,False,False,reject
+과학기술중시사상,과학기술중시사상,1,exaone3.5,21,6,0.89,False,8ad1014c5efefb9d,True,False,False,reject
+광물생산,광물생산,1,exaone3.5,21,6,0.89,False,e7085b0834dcb91a,True,False,False,reject
+화목,화목,1,exaone3.5,21,6,0.89,False,f54bf655f908f31f,True,False,False,reject
+기술혁신안,기술혁신안,1,exaone3.5,14,4,0.89,False,5776b696498ae56a,True,False,False,reject
+정보관리,정보관리,2,exaone3.5|exaone3.5,14,4,0.89,False,c84bd1e4c3a9c8ab,True,False,True,reject
+관개체계,관개체계,1,exaone3.5,14,4,0.89,False,c8608c29aaa48cd3,True,False,False,reject
+사회주의생활양식,사회주의생활양식,1,exaone3.5,14,4,0.89,False,b6dbe05ed6669c64,True,False,False,reject
+수송활동,수송활동,1,exaone3.5,7,2,0.89,False,ac78983740e2cb2e,True,False,False,reject
+혁신의 봉화,혁신의봉화,1,exaone3.5,7,2,0.89,False,8ad1014c5efefb9d,True,False,False,reject
+지식형기업,지식형기업,2,exaone3.5|exaone3.5,7,2,0.89,False,3c1879e11fc5bda2,True,False,True,reject
+물보장,물보장,1,exaone3.5,7,2,0.89,False,bfe714bcace71ca4,True,False,False,reject
+상품진렬,상품진렬,1,exaone3.5,7,2,0.89,False,b006026a76196b7b,True,False,False,reject
+생산정보,생산정보,1,exaone3.5,7,2,0.89,False,c84bd1e4c3a9c8ab,True,False,False,reject
+새 기술창조,새기술창조,1,exaone3.5,7,2,0.89,False,6842faa3989cc0ed,True,False,False,reject
+탄소하나화학공업,탄소하나화학공업,1,exaone3.5,7,2,0.89,False,99852837a82352a2,True,False,False,reject
+연구개발단위,연구개발단위,1,exaone3.5,7,2,0.89,False,73caf0dfa5b7a45f,True,False,False,reject
+금속공업의 주체화,금속공업의주체화,1,exaone3.5,7,2,0.89,False,1be73832f8c3b996,True,False,False,reject
+회사,회사,1,exaone3.5,379,107,0.88,False,d6eb1f6257256479,True,False,False,reject
+과학연구,과학연구,1,exaone3.5,327,93,0.88,False,0b281ad690d15f1e,True,False,False,reject
+창조적능력,창조적능력,2,exaone3.5|exaone3.5,239,68,0.88,False,81a434835bc05fed,True,False,True,reject
+금속공업,금속공업,2,exaone3.5|exaone3.5,205,58,0.88,False,0de1087a1b0d9c5a,True,False,True,reject
+전력공업,전력공업,2,exaone3.5|exaone3.5,137,39,0.88,False,0de1087a1b0d9c5a,True,False,True,reject
+국내시장,국내시장,1,exaone3.5,74,21,0.88,False,821cc06404ac49c4,True,False,False,reject
+자체의 기술,자체의기술,1,exaone3.5,53,15,0.88,False,81bf849413f28632,True,False,False,reject
+투자환경,투자환경,2,exaone3.5|exaone3.5,39,11,0.88,False,1be92cbe702333a2,True,False,True,reject
+자력자강,자력자강,1,exaone3.5,39,11,0.88,False,43552881c8ed59fa,True,False,False,reject
+독창성,독창성,1,exaone3.5,39,11,0.88,False,b1a3373b6a386cfe,True,False,False,reject
+수출,수출,2,exaone3.5|exaone3.5,465,130,0.87,False,f11b10d0939454b7,False,False,True,reject
+정보기술,정보기술,2,exaone3.5|exaone3.5,405,114,0.87,False,1c218014f4252e67,False,False,True,reject
+로동수단,로동수단,1,exaone3.5,261,73,0.87,False,78aa308aa1fe6131,True,False,False,reject
+경쟁력,경쟁력,1,exaone3.5,257,72,0.87,False,5776b696498ae56a,True,False,False,reject
+철도,철도,1,exaone3.5,238,67,0.87,False,d6eb1f6257256479,True,False,False,reject
+경제의 자립성,경제의자립성,1,exaone3.5,104,29,0.87,False,f5c7a67c8f4b057e,True,False,False,reject
+경영업무,경영업무,2,exaone3.5|exaone3.5,57,16,0.87,False,6baabd0e09a226a7,True,False,True,reject
+석탄,석탄,1,exaone3.5,297,82,0.86,False,96b84bd6349b6ae0,True,False,False,reject
+현대과학기술,현대과학기술,1,exaone3.5,292,81,0.86,False,9c2c0637190305f2,True,False,False,reject
+국산화,국산화,2,exaone3.5|exaone3.5,58,16,0.86,False,f5c7a67c8f4b057e,True,False,True,reject
+자체의 자원,자체의자원,1,exaone3.5,54,15,0.86,False,81bf849413f28632,True,False,False,reject
+자강력,자강력,1,exaone3.5,29,8,0.86,False,53a7940b0134ce92,True,False,False,reject
+적재적소,적재적소,1,exaone3.5,29,8,0.86,False,de4f6e3bfca4efb0,True,False,False,reject
+집약적발전,집약적발전,1,exaone3.5,18,5,0.86,False,3c1879e11fc5bda2,True,False,False,reject
+하부구조,하부구조,2,exaone3.5|exaone3.5,98,27,0.85,False,1be92cbe702333a2,True,False,True,reject
+과학연구성과,과학연구성과,1,exaone3.5,55,15,0.85,False,6c8b6bac5d8b06f7,True,False,False,reject
+전력소비,전력소비,1,exaone3.5,44,12,0.85,False,8fca0e0faf3d794d,True,False,False,reject
+첨단과학기술분야,첨단과학기술분야,1,exaone3.5,44,12,0.85,False,73caf0dfa5b7a45f,True,False,False,reject
+원료조건,원료조건,1,exaone3.5,11,3,0.85,False,f11b10d0939454b7,True,False,False,reject
+지질탐사사업,지질탐사사업,2,exaone3.5|exaone3.5,11,3,0.85,False,59ecbc009360a84f,True,False,True,reject
+일용품생산,일용품생산,1,exaone3.5,11,3,0.85,False,e1f0d1462ea0852e,True,False,False,reject
+기계화,기계화,2,exaone3.5|exaone3.5,236,64,0.84,False,407c734c9ba0722d,True,False,True,reject
+자연부원,자연부원,2,exaone3.5|exaone3.5,211,57,0.84,False,75c084717986a41c,True,False,True,reject
+대학,대학,1,exaone3.5,122,33,0.84,False,f11b10d0939454b7,True,False,False,reject
+물질기술적조건,물질기술적조건,1,exaone3.5,70,19,0.84,False,621b9eaa833bc010,True,False,False,reject
+경제적손실,경제적손실,1,exaone3.5,59,16,0.84,False,3256dfd109f80fed,True,False,False,reject
+교육체계,교육체계,1,exaone3.5,48,13,0.84,False,2512ed21b8bbc356,True,False,False,reject
+기술집약형,기술집약형,1,exaone3.5,48,13,0.84,False,18ec65097188f136,True,False,False,reject
+도구,도구,1,exaone3.5,428,115,0.83,False,bba64c02f58390aa,False,False,False,reject
+중공업,중공업,2,exaone3.5|exaone3.5,277,74,0.83,False,473d00150a894f9f,True,False,True,reject
+발전속도,발전속도,1,exaone3.5,153,41,0.83,False,591f8c8be72d70b2,True,False,False,reject
+건재,건재,2,exaone3.5|exaone3.5,90,24,0.83,False,eeee7822dec5e721,True,False,True,reject
+기초화학제품,기초화학제품,1,exaone3.5,15,4,0.83,False,a89e59b1375c2dd9,True,False,False,reject
+자재의 국산화,자재의국산화,1,exaone3.5,15,4,0.83,False,a89e59b1375c2dd9,True,False,False,reject
+생산장성률,생산장성률,1,exaone3.5,15,4,0.83,False,46a9fa3d408dfee6,True,False,False,reject
+공원과 유원지,공원과유원지,1,exaone3.5,15,4,0.83,False,27359c10e273630e,True,False,False,reject
+첨단기술,첨단기술,2,exaone3.5|exaone3.5,292,77,0.82,False,fca65caa7da0b699,True,False,True,reject
+사회주의물질기술적토대,사회주의물질기술적토대,1,exaone3.5,99,26,0.82,False,9e2301910d0b6ded,True,False,False,reject
+경제적지배권,경제적지배권,1,exaone3.5,34,9,0.82,False,81a434835bc05fed,True,False,False,reject
+생산력배치,생산력배치,2,exaone3.5|exaone3.5,34,9,0.82,False,f10c7499bb44f64d,True,False,True,reject
+자주적발전,자주적발전,2,exaone3.5|exaone3.5,34,9,0.82,False,821cc06404ac49c4,True,False,True,reject
+판매봉사,판매봉사,1,exaone3.5,19,5,0.82,False,a1f6103d7b8b48d6,True,False,False,reject
+자주성,자주성,1,exaone3.5,335,87,0.81,False,c9f98f790ba639f8,True,False,False,reject
+정보설비,정보설비,1,exaone3.5,141,37,0.81,False,0f910ae41b246b4f,True,False,False,reject
+현대적기술수단,현대적기술수단,2,exaone3.5|exaone3.5,92,24,0.81,False,d22f32ba4d204dac,True,False,True,reject
+첨단산업부문,첨단산업부문,1,exaone3.5,23,6,0.81,False,8ad1014c5efefb9d,True,False,False,reject
+개발,개발,1,exaone3.5,1019,263,0.8,False,75c084717986a41c,False,False,False,reject
+교육,교육,1,exaone3.5,326,84,0.8,False,11d7af0468bbd3e9,True,False,False,reject
+과학기술수준,과학기술수준,1,exaone3.5,70,18,0.8,False,5c8dee7abf754053,True,False,False,reject
+수리화,수리화,2,exaone3.5|exaone3.5,66,17,0.8,False,c8608c29aaa48cd3,True,False,True,reject
+생산방식,생산방식,1,exaone3.5,62,16,0.8,False,b3adeee56871d5ab,True,False,False,reject
+경제조종학,경제조종학,2,exaone3.5|exaone3.5,39,10,0.8,False,d22f32ba4d204dac,True,False,True,reject
+소유문제,소유문제,1,exaone3.5,27,7,0.8,False,650f85351e6e9f46,True,False,False,reject
+협력,협력,1,exaone3.5,221,56,0.79,False,c9ac5c5fc9f85b88,True,False,False,reject
+일체화,일체화,1,exaone3.5,203,52,0.79,False,73caf0dfa5b7a45f,True,False,False,reject
+전망계획,전망계획,1,exaone3.5,98,25,0.79,False,473d00150a894f9f,True,False,False,reject
+자연자원,자연자원,1,exaone3.5,79,20,0.79,False,a89e59b1375c2dd9,True,False,False,reject
+자주적이며 창조적인 로동생활,자주적이며창조적인로동생활,2,exaone3.5|exaone3.5,63,16,0.79,False,118ec07719da7177,True,False,True,reject
+공업화,공업화,2,exaone3.5|exaone3.5,282,71,0.78,False,45b20ae2802ec77a,True,False,True,reject
+기술혁명,기술혁명,2,exaone3.5|exaone3.5,220,55,0.78,False,02381ef716f1ae5d,True,False,True,reject
+주체화,주체화,2,exaone3.5|exaone3.5,195,49,0.78,False,96b84bd6349b6ae0,True,False,True,reject
+기술개발,기술개발,2,exaone3.5|exaone3.5,160,40,0.78,False,82800b5ee18b6a63,True,False,True,reject
+나노기술,나노기술,1,exaone3.5,92,23,0.78,False,73caf0dfa5b7a45f,True,False,False,reject
+문화정서생활,문화정서생활,1,exaone3.5,52,13,0.78,False,27359c10e273630e,True,False,False,reject
+기술문화수준,기술문화수준,1,exaone3.5,44,11,0.78,False,2512ed21b8bbc356,True,False,False,reject
+건재공업,건재공업,2,exaone3.5|exaone3.5,40,10,0.78,False,fca65caa7da0b699,True,False,True,reject
+상품무역,상품무역,1,exaone3.5,32,8,0.78,False,821cc06404ac49c4,True,False,False,reject
+살초제,살초제,2,exaone3.5|exaone3.5,16,4,0.78,False,96b791ee8282aba0,True,False,True,reject
+생물연료,생물연료,1,exaone3.5,12,3,0.78,False,c96b8b956247adeb,True,False,False,reject
+양묘장,양묘장,1,exaone3.5,12,3,0.78,False,5c8be97b1879bb13,True,False,False,reject
+첨단제품,첨단제품,1,exaone3.5,12,3,0.78,False,a6b314e7b5768453,True,False,False,reject
+기술적자립성,기술적자립성,1,exaone3.5,8,2,0.78,False,81bf849413f28632,True,False,False,reject
+농업협동조합,농업협동조합,1,exaone3.5,8,2,0.78,False,e9fa6fcb86f393ef,True,False,False,reject
+생산의 질적지표,생산의질적지표,1,exaone3.5,8,2,0.78,False,bc6bf62755901566,True,False,False,reject
+식물재배부문,식물재배부문,1,exaone3.5,4,1,0.78,False,849dc1598427e710,False,False,False,reject
+운수시설물,운수시설물,2,exaone3.5|exaone3.5,4,1,0.78,False,401d7689638945a1,False,False,True,reject
+혁명실천활동,혁명실천활동,1,exaone3.5,4,1,0.78,False,9e2301910d0b6ded,False,False,False,reject
+생산기술적기초,생산기술적기초,1,exaone3.5,4,1,0.78,False,1c218014f4252e67,False,False,False,reject
+전통제품생산,전통제품생산,2,exaone3.5|exaone3.5,4,1,0.78,False,821cc06404ac49c4,False,False,True,reject
+인조섬유,인조섬유,1,exaone3.5,4,1,0.78,False,a89e59b1375c2dd9,False,False,False,reject
+전반적12년제의무교육,전반적12년제의무교육,1,exaone3.5,4,1,0.78,False,0a46f5817f2cbece,False,False,False,reject
+과학기술보급체계,과학기술보급체계,1,exaone3.5,4,1,0.78,False,0a46f5817f2cbece,False,False,False,reject
+기술공정별전문화,기술공정별전문화,2,exaone3.5|exaone3.5,4,1,0.78,False,8ca7be079c7687f2,False,False,True,reject
+지식관리체계,지식관리체계,2,exaone3.5|exaone3.5,4,1,0.78,False,a0599eafd95723df,False,False,True,reject
+기술성능,기술성능,2,exaone3.5|exaone3.5,4,1,0.78,False,164977a2c3299c74,False,False,True,reject
+공예작물생산,공예작물생산,1,exaone3.5,4,1,0.78,False,849dc1598427e710,False,False,False,reject
+회사제도,회사제도,1,exaone3.5,4,1,0.78,False,d6eb1f6257256479,False,False,False,reject
+리용상 편의,리용상편의,1,exaone3.5,4,1,0.78,False,cf6d6c1c33bf516e,False,False,False,reject
+지하자원개발,지하자원개발,1,exaone3.5,4,1,0.78,False,ea25cd541d9123da,False,False,False,reject
+토지집중,토지집중,1,exaone3.5,4,1,0.78,False,0b4c6d16de5cb497,False,False,False,reject
+심사승인,심사승인,1,exaone3.5,4,1,0.78,False,1be92cbe702333a2,False,False,False,reject
+경제적자립,경제적자립,1,exaone3.5,109,27,0.77,False,f5c7a67c8f4b057e,True,False,False,reject
+인민경제적수요,인민경제적수요,2,exaone3.5|exaone3.5,73,18,0.77,False,c9ac5c5fc9f85b88,True,False,True,reject
+산업혁명,산업혁명,1,exaone3.5,139,34,0.76,False,108344697fb7d652,True,False,False,reject
+인민경제의 주체화,인민경제의주체화,2,exaone3.5|exaone3.5,138,34,0.76,False,2ad3440678c2b412,True,False,True,reject
+산업구조,산업구조,1,exaone3.5,86,21,0.76,False,9a24a5232b2c1bec,True,False,False,reject
+통합생산체계,통합생산체계,2,exaone3.5|exaone3.5,53,13,0.76,False,6842faa3989cc0ed,True,False,True,reject
+과학기술지식,과학기술지식,1,exaone3.5,208,50,0.75,False,7e6b9a1899b34a94,True,False,False,reject
+지식경제강국,지식경제강국,2,exaone3.5|exaone3.5,91,22,0.75,False,9c2c0637190305f2,True,False,True,reject
+정보체계,정보체계,1,exaone3.5,70,17,0.75,False,35b7dd7d6e2d7bed,True,False,False,reject
+다면성,다면성,1,exaone3.5,37,9,0.75,False,c9f98f790ba639f8,True,False,False,reject
+생산시설,생산시설,2,exaone3.5|exaone3.5,33,8,0.75,False,d9a573201750e864,True,False,True,reject
+동력원천,동력원천,1,exaone3.5,29,7,0.75,False,bfe714bcace71ca4,True,False,False,reject
+프로그람,프로그람,1,exaone3.5,219,52,0.74,False,76e10393dff9586f,True,False,False,reject
+지능로동,지능로동,2,exaone3.5|exaone3.5,159,38,0.74,False,7e6b9a1899b34a94,True,False,True,reject
+인민경제의 선행부문,인민경제의선행부문,1,exaone3.5,75,18,0.74,False,d98628366eef9714,True,False,False,reject
+무인화,무인화,2,exaone3.5|exaone3.5,67,16,0.74,False,2fff15c5a62b5949,True,False,True,reject
+발전설비,발전설비,1,exaone3.5,46,11,0.74,False,bfe714bcace71ca4,True,False,False,reject
+화학적방법,화학적방법,1,exaone3.5,21,5,0.74,False,a89e59b1375c2dd9,True,False,False,reject
+경제구조,경제구조,1,exaone3.5,297,70,0.73,False,8fca0e0faf3d794d,True,False,False,reject
+자립적민족경제건설,자립적민족경제건설,1,exaone3.5,154,36,0.73,False,02381ef716f1ae5d,True,False,False,reject
+로동활동,로동활동,1,exaone3.5,119,28,0.73,False,13277000b77534d1,True,False,False,reject
+정신로동,정신로동,1,exaone3.5,102,24,0.73,False,cfb31aefb48e6b32,True,False,False,reject
+과학기술부문,과학기술부문,1,exaone3.5,47,11,0.73,False,46a9fa3d408dfee6,True,False,False,reject
+전압,전압,1,exaone3.5,17,4,0.73,False,f54bf655f908f31f,True,False,False,reject
+합성섬유,합성섬유,1,exaone3.5,17,4,0.73,False,a89e59b1375c2dd9,True,False,False,reject
+주체성,주체성,2,exaone3.5|exaone3.5,164,38,0.72,False,f5c7a67c8f4b057e,True,False,True,reject
+첨단돌파,첨단돌파,2,exaone3.5|exaone3.5,86,20,0.72,False,5c8dee7abf754053,True,False,True,reject
+지속적인 발전,지속적인발전,1,exaone3.5,52,12,0.72,False,a6b314e7b5768453,True,False,False,reject
+기술규정,기술규정,2,exaone3.5|exaone3.5,43,10,0.72,False,f11b10d0939454b7,True,False,True,reject
+견인력,견인력,1,exaone3.5,26,6,0.72,False,401d7689638945a1,True,False,False,reject
+참모부서,참모부서,2,exaone3.5|exaone3.5,13,3,0.72,False,1dbd387ea6ba8569,True,False,True,reject
+봉사업,봉사업,2,exaone3.5|exaone3.5,66,15,0.71,False,0b281ad690d15f1e,True,False,True,reject
+지적소유권,지적소유권,1,exaone3.5,35,8,0.71,False,fbd0135957866107,True,False,False,reject
+농업협동화,농업협동화,2,exaone3.5|exaone3.5,22,5,0.71,False,e9fa6fcb86f393ef,True,False,True,reject
+저수지,저수지,1,exaone3.5,45,10,0.69,False,96b791ee8282aba0,True,False,False,reject
+경공업제일주의,경공업제일주의,2,exaone3.5|exaone3.5,27,6,0.69,False,473d00150a894f9f,True,False,True,reject
+보수정비,보수정비,1,exaone3.5,27,6,0.69,False,96b791ee8282aba0,True,False,False,reject
+시초자료,시초자료,1,exaone3.5,18,4,0.69,False,d22f32ba4d204dac,True,False,False,reject
+요인분석,요인분석,1,exaone3.5,18,4,0.69,False,511ffc02332f8dc9,True,False,False,reject
+기술적갱신,기술적갱신,1,exaone3.5,18,4,0.69,False,d9a573201750e864,True,False,False,reject
+파철,파철,2,exaone3.5|exaone3.5,9,2,0.69,False,0ffc8fc31aeee717,True,False,True,reject
+원격교육체계,원격교육체계,2,exaone3.5|exaone3.5,9,2,0.69,False,6842faa3989cc0ed,True,False,True,reject
+협동경리의 우월성,협동경리의우월성,1,exaone3.5,9,2,0.69,False,6e2835ae443597fc,True,False,False,reject
+사회보험제,사회보험제,1,exaone3.5,9,2,0.69,False,118ec07719da7177,True,False,False,reject
+경영활동의 과학화수준,경영활동의과학화수준,1,exaone3.5,9,2,0.69,False,d22f32ba4d204dac,True,False,False,reject
+현대적생산발전,현대적생산발전,1,exaone3.5,9,2,0.69,False,82800b5ee18b6a63,True,False,False,reject
+지식경제의 하부구조,지식경제의하부구조,1,exaone3.5,9,2,0.69,False,9c2c0637190305f2,True,False,False,reject
+유연생산체계,유연생산체계,2,exaone3.5|exaone3.5,50,11,0.68,False,f88c73cf1247ce8d,True,False,True,reject
+페기물,페기물,1,exaone3.5,50,11,0.68,False,b0609257c74da51b,True,False,False,reject
+수송수요,수송수요,2,exaone3.5|exaone3.5,46,10,0.67,False,f8c3a7398e156db5,True,False,True,reject
+화학제품,화학제품,1,exaone3.5,46,10,0.67,False,a89e59b1375c2dd9,True,False,False,reject
+정보처리수단,정보처리수단,1,exaone3.5,23,5,0.67,False,16c919a26e1d6a11,True,False,False,reject
+과학기술인재,과학기술인재,1,exaone3.5,118,25,0.66,False,18ec65097188f136,True,False,False,reject
+새 재료,새재료,1,exaone3.5,70,15,0.66,False,8fca0e0faf3d794d,True,False,False,reject
+경영활동의 과학화,경영활동의과학화,1,exaone3.5,66,14,0.66,False,1e876b953f0d2597,True,False,False,reject
+인재양성,인재양성,2,exaone3.5|exaone3.5,47,10,0.66,False,f11b10d0939454b7,True,False,True,reject
+경영방식,경영방식,1,exaone3.5,33,7,0.66,False,7e6b9a1899b34a94,True,False,False,reject
+주파수,주파수,1,exaone3.5,14,3,0.66,False,f54bf655f908f31f,True,False,False,reject
+법적담보,법적담보,1,exaone3.5,14,3,0.66,False,41dcd4c77b7bed6a,True,False,False,reject
+수리시설,수리시설,1,exaone3.5,14,3,0.66,False,2e0febbcfe28a476,True,False,False,reject
+자동화,자동화,2,exaone3.5|exaone3.5,220,46,0.65,False,407c734c9ba0722d,True,False,True,reject
+정신적능력,정신적능력,2,exaone3.5|exaone3.5,19,4,0.65,False,7e6b9a1899b34a94,True,False,True,reject
+자립경제강국,자립경제강국,1,exaone3.5,19,4,0.65,False,f5c7a67c8f4b057e,True,False,False,reject
+개발 리용,개발리용,1,exaone3.5,184,38,0.64,False,f54bf655f908f31f,True,False,False,reject
+강철,강철,1,exaone3.5,140,29,0.64,False,96b84bd6349b6ae0,True,False,False,reject
+기술개조,기술개조,2,exaone3.5|exaone3.5,63,13,0.64,False,c3b6cfdac2abd7a7,True,False,True,reject
+시초원료,시초원료,2,exaone3.5|exaone3.5,53,11,0.64,False,75c084717986a41c,True,False,True,reject
+과학기술지식수준,과학기술지식수준,1,exaone3.5,39,8,0.64,False,d58ee11826ea0e6d,True,False,False,reject
+토지소유,토지소유,1,exaone3.5,39,8,0.64,False,0b4c6d16de5cb497,True,False,False,reject
+화차,화차,1,exaone3.5,34,7,0.64,False,401d7689638945a1,True,False,False,reject
+산업부문,산업부문,1,exaone3.5,211,43,0.63,False,9a24a5232b2c1bec,True,False,False,reject
+기계공업,기계공업,1,exaone3.5,167,34,0.63,False,96b84bd6349b6ae0,True,False,False,reject
+생산순환,생산순환,1,exaone3.5,64,13,0.63,False,81bf849413f28632,True,False,False,reject
+화학공업,화학공업,2,exaone3.5|exaone3.5,190,38,0.62,False,a89e59b1375c2dd9,True,False,True,reject
+특혜,특혜,1,exaone3.5,116,23,0.62,False,1be92cbe702333a2,True,False,False,reject
+전력생산,전력생산,1,exaone3.5,95,19,0.62,False,f54bf655f908f31f,True,False,False,reject
+과학지식,과학지식,1,exaone3.5,70,14,0.62,False,7e6b9a1899b34a94,True,False,False,reject
+민족성,민족성,2,exaone3.5|exaone3.5,25,5,0.62,False,821cc06404ac49c4,True,False,True,reject
+토지개혁,토지개혁,2,exaone3.5|exaone3.5,20,4,0.62,False,e9fa6fcb86f393ef,True,False,True,reject
+공동연구,공동연구,1,exaone3.5,20,4,0.62,False,2dadbd8590e76ab4,True,False,False,reject
+연구개발능력,연구개발능력,2,exaone3.5|exaone3.5,20,4,0.62,False,a6b314e7b5768453,True,False,True,reject
+생산적투자,생산적투자,2,exaone3.5|exaone3.5,15,3,0.62,False,c885e59883ee8531,True,False,True,reject
+지식관리,지식관리,1,exaone3.5,15,3,0.62,False,3c1879e11fc5bda2,True,False,False,reject
+순환경제,순환경제,1,exaone3.5,15,3,0.62,False,b0609257c74da51b,True,False,False,reject
+공산주의적 분배,공산주의적분배,1,exaone3.5,10,2,0.62,False,c9f98f790ba639f8,True,False,False,reject
+생산물의 질적수준,생산물의질적수준,1,exaone3.5,10,2,0.62,False,767281db015c417a,True,False,False,reject
+생산의 파동성,생산의파동성,1,exaone3.5,10,2,0.62,False,767281db015c417a,True,False,False,reject
+진실성,진실성,1,exaone3.5,10,2,0.62,False,64d7673f85c4d6a7,True,False,False,reject
+생물기술산업,생물기술산업,1,exaone3.5,10,2,0.62,False,9a24a5232b2c1bec,True,False,False,reject
+관리로력,관리로력,1,exaone3.5,10,2,0.62,False,11d7af0468bbd3e9,True,False,False,reject
+생산과 기술관리공정,생산과기술관리공정,1,exaone3.5,10,2,0.62,False,9c2c0637190305f2,True,False,False,reject
+생산기술적조건,생산기술적조건,1,exaone3.5,10,2,0.62,False,de4f6e3bfca4efb0,True,False,False,reject
+리용효과성,리용효과성,1,exaone3.5,5,1,0.62,False,3d630547f0e44026,True,False,False,reject
+경제관리 규범,경제관리규범,1,exaone3.5,5,1,0.62,False,3d630547f0e44026,True,False,False,reject
+발열량,발열량,1,exaone3.5,5,1,0.62,False,f54bf655f908f31f,True,False,False,reject
+상업조직,상업조직,1,exaone3.5,5,1,0.62,False,bba64c02f58390aa,True,False,False,reject
+인재대군,인재대군,1,exaone3.5,5,1,0.62,False,6a477ef429ed92c5,True,False,False,reject
+전문설비,전문설비,1,exaone3.5,5,1,0.62,False,8ca7be079c7687f2,True,False,False,reject
+개발창조형기업,개발창조형기업,2,exaone3.5|exaone3.5,5,1,0.62,False,9c2c0637190305f2,True,False,True,reject
+설비의 주체화,설비의주체화,1,exaone3.5,5,1,0.62,False,ae65679b2b3a7522,True,False,False,reject
+창조형 기업,창조형기업,1,exaone3.5,5,1,0.62,False,b1a3373b6a386cfe,True,False,False,reject
+원료의 국산화,원료의국산화,1,exaone3.5,5,1,0.62,False,1be73832f8c3b996,True,False,False,reject
+전자계산기,전자계산기,2,exaone3.5|exaone3.5,127,25,0.61,False,27fbf4dc6f0ed4bc,True,False,True,reject
+지능화,지능화,2,exaone3.5|exaone3.5,87,17,0.61,False,2512ed21b8bbc356,True,False,True,reject
+경제성,경제성,1,exaone3.5,72,14,0.6,False,a1f6103d7b8b48d6,True,False,False,reject
+자원개발,자원개발,1,exaone3.5,72,14,0.6,False,59ecbc009360a84f,True,False,False,reject
+지식자원,지식자원,1,exaone3.5,62,12,0.6,False,108344697fb7d652,True,False,False,reject
+화학화,화학화,2,exaone3.5|exaone3.5,57,11,0.6,False,c8608c29aaa48cd3,True,False,True,reject
+가공원료,가공원료,1,exaone3.5,31,6,0.6,False,75c084717986a41c,True,False,False,reject
+실용성,실용성,1,exaone3.5,31,6,0.6,False,a1f6103d7b8b48d6,True,False,False,reject
+지적능력,지적능력,2,exaone3.5|exaone3.5,89,17,0.59,False,7e6b9a1899b34a94,True,False,True,reject
+첨단산업,첨단산업,2,exaone3.5|exaone3.5,68,13,0.59,False,41dcd4c77b7bed6a,True,False,True,reject
+첨단기술개발,첨단기술개발,1,exaone3.5,21,4,0.59,False,41dcd4c77b7bed6a,True,False,False,reject
+원유,원유,1,exaone3.5,124,23,0.58,False,59ecbc009360a84f,True,False,False,reject
+매장량,매장량,2,exaone3.5|exaone3.5,69,13,0.58,False,c9ac5c5fc9f85b88,True,False,True,reject
+기술이전,기술이전,1,exaone3.5,48,9,0.58,False,c96b8b956247adeb,True,False,False,reject
+통과능력,통과능력,1,exaone3.5,16,3,0.58,False,401d7689638945a1,True,False,False,reject
+로보트화,로보트화,1,exaone3.5,71,13,0.57,False,407c734c9ba0722d,True,False,False,reject
+최첨단돌파전,최첨단돌파전,2,exaone3.5|exaone3.5,54,10,0.57,False,f5c7a67c8f4b057e,True,False,True,reject
+새 재료산업,새재료산업,2,exaone3.5|exaone3.5,27,5,0.57,False,9a24a5232b2c1bec,True,False,True,reject
+동력자원,동력자원,1,exaone3.5,67,12,0.56,False,401d7689638945a1,True,False,False,reject
+국제경제질서,국제경제질서,2,exaone3.5|exaone3.5,50,9,0.56,False,821cc06404ac49c4,True,False,True,reject
+수송능력,수송능력,1,exaone3.5,33,6,0.56,False,401d7689638945a1,True,False,False,reject
+과학기술보급실,과학기술보급실,2,exaone3.5|exaone3.5,22,4,0.56,False,0a46f5817f2cbece,True,False,True,reject
+집단적자력갱생,집단적자력갱생,1,exaone3.5,22,4,0.56,False,ea25cd541d9123da,True,False,False,reject
+전면적기술개조,전면적기술개조,1,exaone3.5,11,2,0.56,False,407c734c9ba0722d,True,False,False,reject
+경영정보처리,경영정보처리,1,exaone3.5,11,2,0.56,False,16c919a26e1d6a11,True,False,False,reject
+현대적인 기계기술수단,현대적인기계기술수단,1,exaone3.5,11,2,0.56,False,c885e59883ee8531,True,False,False,reject
+기술관리공정,기술관리공정,1,exaone3.5,11,2,0.56,False,6842faa3989cc0ed,True,False,False,reject
+첨단돌파전,첨단돌파전,1,exaone3.5,62,11,0.55,False,73caf0dfa5b7a45f,True,False,False,reject
+광물자원,광물자원,1,exaone3.5,34,6,0.55,False,59ecbc009360a84f,True,False,False,reject
+나노산업,나노산업,2,exaone3.5|exaone3.5,28,5,0.55,False,3eb6526552312f80,True,False,True,reject
+프로그람산업,프로그람산업,1,exaone3.5,28,5,0.55,False,41dcd4c77b7bed6a,True,False,False,reject
+능력리용,능력리용,1,exaone3.5,17,3,0.55,False,ee90d9c174704438,True,False,False,reject
+정보기술산업,정보기술산업,1,exaone3.5,17,3,0.55,False,46a9fa3d408dfee6,True,False,False,reject
+전자계산기화,전자계산기화,2,exaone3.5|exaone3.5,63,11,0.54,False,407c734c9ba0722d,True,False,True,reject
+녀성들,녀성들,1,exaone3.5,58,10,0.54,False,de4f6e3bfca4efb0,True,False,False,reject
+세무,세무,1,exaone3.5,40,7,0.54,False,1be92cbe702333a2,True,False,False,reject
+환경오염,환경오염,1,exaone3.5,77,13,0.52,False,b0609257c74da51b,True,False,False,reject
+남남협조,남남협조,2,exaone3.5|exaone3.5,30,5,0.52,False,821cc06404ac49c4,True,False,True,reject
+동력생산,동력생산,1,exaone3.5,24,4,0.52,False,fca65caa7da0b699,True,False,False,reject
+중량화,중량화,1,exaone3.5,18,3,0.52,False,401d7689638945a1,True,False,False,reject
+전기기관차,전기기관차,2,exaone3.5|exaone3.5,18,3,0.52,False,401d7689638945a1,True,False,True,reject
+국산화비중,국산화비중,1,exaone3.5,12,2,0.52,False,5776b696498ae56a,True,False,False,reject
+첨단기술개발구,첨단기술개발구,2,exaone3.5|exaone3.5,12,2,0.52,False,41dcd4c77b7bed6a,True,False,True,reject
+교육내용,교육내용,1,exaone3.5,12,2,0.52,False,0a46f5817f2cbece,True,False,False,reject
+휘발유,휘발유,1,exaone3.5,12,2,0.52,False,99852837a82352a2,True,False,False,reject
+대용연료,대용연료,1,exaone3.5,6,1,0.52,False,f54bf655f908f31f,True,False,False,reject
+관리구조,관리구조,1,exaone3.5,6,1,0.52,False,16c919a26e1d6a11,True,False,False,reject
+마감건재,마감건재,1,exaone3.5,6,1,0.52,False,edf0516cac3bc177,True,False,False,reject
+수리구조물,수리구조물,1,exaone3.5,6,1,0.52,False,96b791ee8282aba0,True,False,False,reject
+류동자금회전률,류동자금회전률,1,exaone3.5,6,1,0.52,False,bc6bf62755901566,True,False,False,reject
+CAD,CAD,1,exaone3.5,6,1,0.52,False,981e3843f2020ee4,True,False,False,reject
+로보트,로보트,2,exaone3.5|exaone3.5,109,18,0.51,False,11d7af0468bbd3e9,True,False,True,reject
+첨단기술산업,첨단기술산업,2,exaone3.5|exaone3.5,69,11,0.49,False,9c2c0637190305f2,True,False,True,reject
+화력발전소,화력발전소,1,exaone3.5,63,10,0.49,False,f54bf655f908f31f,True,False,False,reject
+집약적방법,집약적방법,1,exaone3.5,19,3,0.49,False,e713bde4255c5846,True,False,False,reject
+과학기술개발,과학기술개발,1,exaone3.5,39,6,0.48,False,108344697fb7d652,True,False,False,reject
+온실,온실,1,exaone3.5,26,4,0.48,False,f54bf655f908f31f,True,False,False,reject
+기술개발력량,기술개발력량,1,exaone3.5,13,2,0.48,False,53a7940b0134ce92,True,False,False,reject
+현대화된 경제,현대화된경제,1,exaone3.5,13,2,0.48,False,d2b027a6a4cebf94,True,False,False,reject
+새 에네르기산업,새에네르기산업,2,exaone3.5|exaone3.5,20,3,0.47,False,9a24a5232b2c1bec,True,False,True,reject
+과학기술전당,과학기술전당,1,exaone3.5,20,3,0.47,False,0a46f5817f2cbece,True,False,False,reject
+석탄자원,석탄자원,1,exaone3.5,14,2,0.44,False,f54bf655f908f31f,True,False,False,reject
+기업관리권,기업관리권,1,exaone3.5,7,1,0.44,False,68e6af2149a9b2b2,True,False,False,reject
+정신적재부,정신적재부,1,exaone3.5,7,1,0.44,False,76e10393dff9586f,True,False,False,reject
+청장년로력,청장년로력,1,exaone3.5,7,1,0.44,False,de4f6e3bfca4efb0,True,False,False,reject
+자연에네르기,자연에네르기,2,exaone3.5|exaone3.5,29,4,0.43,False,a756c021fe1166ca,True,False,True,reject
+동력기지,동력기지,1,exaone3.5,67,9,0.42,False,75c084717986a41c,True,False,False,reject
+수력자원,수력자원,1,exaone3.5,38,5,0.41,False,f54bf655f908f31f,True,False,False,reject
+경영정보체계,경영정보체계,2,exaone3.5|exaone3.5,30,4,0.41,False,16c919a26e1d6a11,True,False,True,reject
+선군시대 사회주의경제건설로선,선군시대사회주의경제건설로선,1,exaone3.5,23,3,0.4,False,1f69eaef6030c3b8,True,False,False,reject
+전민과학기술인재화,전민과학기술인재화,2,exaone3.5|exaone3.5,40,5,0.39,False,8ca7be079c7687f2,True,False,True,reject
+부담능력,부담능력,1,exaone3.5,8,1,0.39,False,401d7689638945a1,True,False,False,reject
+능력확대,능력확대,1,exaone3.5,8,1,0.39,False,06a7829347062b21,True,False,False,reject
+창조적로동생활,창조적로동생활,1,exaone3.5,8,1,0.39,False,621b9eaa833bc010,True,False,False,reject
+과학기술참모부,과학기술참모부,2,exaone3.5|exaone3.5,8,1,0.39,False,1dbd387ea6ba8569,True,False,True,reject
+기술집약적산업,기술집약적산업,1,exaone3.5,8,1,0.39,False,d2b027a6a4cebf94,True,False,False,reject
+디젤유,디젤유,1,exaone3.5,8,1,0.39,False,99852837a82352a2,True,False,False,reject
+유색금속,유색금속,1,exaone3.5,49,6,0.38,False,96b84bd6349b6ae0,True,False,False,reject
+교육조건,교육조건,1,exaone3.5,17,2,0.37,False,0a46f5817f2cbece,True,False,False,reject
+전기화,전기화,2,exaone3.5|exaone3.5,77,9,0.36,False,401d7689638945a1,True,False,True,reject
+지열,지열,1,exaone3.5,43,5,0.36,False,c96b8b956247adeb,True,False,False,reject
+합리적으로 개발,합리적으로개발,1,exaone3.5,44,5,0.35,False,75c084717986a41c,True,False,False,reject
+교통운수,교통운수,1,exaone3.5,63,7,0.34,False,6509b0490d0b2e32,True,False,False,reject
+생물산업,생물산업,2,exaone3.5|exaone3.5,45,5,0.34,False,3eb6526552312f80,True,False,True,reject
+기둥산업,기둥산업,2,exaone3.5|exaone3.5,18,2,0.34,False,46a9fa3d408dfee6,True,False,True,reject
+교육방법,교육방법,1,exaone3.5,9,1,0.34,False,0a46f5817f2cbece,True,False,False,reject
+지열자원,지열자원,1,exaone3.5,9,1,0.34,False,f54bf655f908f31f,True,False,False,reject
+8시간로동제,8시간로동제,1,exaone3.5,9,1,0.34,False,118ec07719da7177,True,False,False,reject
+사회주의로동법,사회주의로동법,1,exaone3.5,9,1,0.34,False,118ec07719da7177,True,False,False,reject
+지속적발전,지속적발전,1,exaone3.5,28,3,0.33,False,1be73832f8c3b996,True,False,False,reject
+풍력,풍력,1,exaone3.5,48,5,0.32,False,c96b8b956247adeb,True,False,False,reject
+과학기술자료,과학기술자료,1,exaone3.5,29,3,0.32,False,6c8b6bac5d8b06f7,True,False,False,reject
+기술화,기술화,1,exaone3.5,20,2,0.31,False,2512ed21b8bbc356,True,False,False,reject
+과학적관리,과학적관리,1,exaone3.5,10,1,0.31,False,6baabd0e09a226a7,True,False,False,reject
+사회주의문명국,사회주의문명국,1,exaone3.5,10,1,0.31,False,edf0516cac3bc177,True,False,False,reject
+소작료,소작료,1,exaone3.5,10,1,0.31,False,0b4c6d16de5cb497,True,False,False,reject
+개발대상,개발대상,1,exaone3.5,21,2,0.3,False,c9ac5c5fc9f85b88,True,False,False,reject
+전민과학기술인재화방침,전민과학기술인재화방침,1,exaone3.5,11,1,0.28,False,6842faa3989cc0ed,True,False,False,reject
+자립적경제구조,자립적경제구조,2,exaone3.5|exaone3.5,11,1,0.28,False,5a76c6363351b7bb,True,False,True,reject
+제품의 경쟁력,제품의경쟁력,1,exaone3.5,11,1,0.28,False,7322fb2825ef1345,True,False,False,reject
+다방면적인 부문구조,다방면적인부문구조,1,exaone3.5,11,1,0.28,False,5a76c6363351b7bb,True,False,False,reject
+자원채취,자원채취,1,exaone3.5,12,1,0.26,False,b0609257c74da51b,True,False,False,reject
+지능로동자,지능로동자,1,exaone3.5,39,3,0.24,False,b1a3373b6a386cfe,True,False,False,reject
+조수력,조수력,1,exaone3.5,26,2,0.24,False,c96b8b956247adeb,True,False,False,reject
+지능설비,지능설비,2,exaone3.5|exaone3.5,13,1,0.24,False,11d7af0468bbd3e9,True,False,True,reject
+건재생산,건재생산,1,exaone3.5,14,1,0.22,False,edf0516cac3bc177,True,False,False,reject
+태양에네르기,태양에네르기,1,exaone3.5,44,3,0.21,False,c96b8b956247adeb,True,False,False,reject
+기술집약형경제,기술집약형경제,1,exaone3.5,15,1,0.21,False,712530f319d21fe5,True,False,False,reject
+금속제품,금속제품,1,exaone3.5,15,1,0.21,False,0ffc8fc31aeee717,True,False,False,reject
+과학기술정보사업,과학기술정보사업,1,exaone3.5,15,1,0.21,False,628c834e4521988a,True,False,False,reject
+메탄가스,메탄가스,1,exaone3.5,16,1,0.19,False,f54bf655f908f31f,True,False,False,reject
+철광석,철광석,1,exaone3.5,34,2,0.18,False,59ecbc009360a84f,True,False,False,reject
+기동력,기동력,1,exaone3.5,17,1,0.18,False,591f8c8be72d70b2,True,False,False,reject
+지식경제건설,지식경제건설,1,exaone3.5,19,1,0.16,False,fbd0135957866107,True,False,False,reject
+우주산업,우주산업,1,exaone3.5,21,1,0.15,False,46a9fa3d408dfee6,True,False,False,reject
+특혜조건,특혜조건,2,exaone3.5|exaone3.5,15,0,0.0,False,1be92cbe702333a2,True,False,True,reject
+문화위생적인 환경,문화위생적인환경,1,exaone3.5,10,0,0.0,False,27359c10e273630e,True,False,False,reject
+화물운수,화물운수,1,exaone3.5,9,0,0.0,False,f8c3a7398e156db5,True,False,False,reject
+레루,레루,1,exaone3.5,9,0,0.0,False,401d7689638945a1,True,False,False,reject
+로보트공업,로보트공업,1,exaone3.5,9,0,0.0,False,96b84bd6349b6ae0,True,False,False,reject
+풍력자원,풍력자원,1,exaone3.5,9,0,0.0,False,f54bf655f908f31f,True,False,False,reject
+나노기술산업,나노기술산업,1,exaone3.5,8,0,0.0,False,9a24a5232b2c1bec,True,False,False,reject
+전력부하,전력부하,1,exaone3.5,7,0,0.0,False,f54bf655f908f31f,True,False,False,reject
+완전취업,완전취업,1,exaone3.5,7,0,0.0,False,13277000b77534d1,True,False,False,reject
+합리적인 생산방안,합리적인생산방안,1,exaone3.5,7,0,0.0,False,94a93fbff139ff07,True,False,False,reject
+조종프로그람,조종프로그람,1,exaone3.5,6,0,0.0,False,8954eb9a4d5f7469,True,False,False,reject
+지식형산업,지식형산업,2,exaone3.5|exaone3.5,6,0,0.0,False,41dcd4c77b7bed6a,True,False,True,reject
+극소형전자공업,극소형전자공업,1,exaone3.5,6,0,0.0,False,96b84bd6349b6ae0,True,False,False,reject
+철도수송능력,철도수송능력,1,exaone3.5,6,0,0.0,False,401d7689638945a1,True,False,False,reject
+인민경제부문사이균형표,인민경제부문사이균형표,1,exaone3.5,6,0,0.0,False,156815292f02f2c2,True,False,False,reject
+설비의 정밀화,설비의정밀화,1,exaone3.5,6,0,0.0,False,ee2b6da174685f18,True,False,False,reject
+사회주의지식경제,사회주의지식경제,1,exaone3.5,5,0,0.0,False,6a477ef429ed92c5,True,False,False,reject
+태양빛전지,태양빛전지,1,exaone3.5,5,0,0.0,False,a756c021fe1166ca,True,False,False,reject
+전자도서관,전자도서관,1,exaone3.5,5,0,0.0,False,0a46f5817f2cbece,True,False,False,reject
+경영활동정보화,경영활동정보화,2,exaone3.5|exaone3.5,5,0,0.0,False,981e3843f2020ee4,True,False,True,reject
+응용기술연구,응용기술연구,2,exaone3.5|exaone3.5,5,0,0.0,False,a0599eafd95723df,True,False,True,reject
+과학기술개발력량,과학기술개발력량,2,exaone3.5|exaone3.5,5,0,0.0,False,a6b314e7b5768453,True,False,True,reject
+다품종소량생산방식,다품종소량생산방식,1,exaone3.5,5,0,0.0,False,b3adeee56871d5ab,True,False,False,reject
+경제발전의 목적의식성,경제발전의목적의식성,1,exaone3.5,5,0,0.0,False,57f656f1a1016167,True,False,False,reject
+신발생산,신발생산,1,exaone3.5,5,0,0.0,False,e1f0d1462ea0852e,True,False,False,reject
+최량생산방안,최량생산방안,1,exaone3.5,5,0,0.0,False,94a93fbff139ff07,True,False,False,reject
+둔전,둔전,1,exaone3.5,5,0,0.0,False,0b4c6d16de5cb497,True,False,False,reject
+ERP,ERP,1,exaone3.5,5,0,0.0,False,981e3843f2020ee4,True,False,False,reject
+침목,침목,1,exaone3.5,4,0,0.0,False,401d7689638945a1,False,False,False,reject
+철다리,철다리,1,exaone3.5,4,0,0.0,False,401d7689638945a1,False,False,False,reject
+풍차,풍차,2,exaone3.5|exaone3.5,4,0,0.0,False,f54bf655f908f31f,False,False,True,reject
+재생원료,재생원료,2,exaone3.5|exaone3.5,4,0,0.0,False,0ffc8fc31aeee717,False,False,True,reject
+물질기술적장비수준,물질기술적장비수준,1,exaone3.5,4,0,0.0,False,45b20ae2802ec77a,False,False,False,reject
+합성재료,합성재료,1,exaone3.5,4,0,0.0,False,8fca0e0faf3d794d,False,False,False,reject
+에네르기절약기술,에네르기절약기술,2,exaone3.5|exaone3.5,4,0,0.0,False,628c834e4521988a,False,False,True,reject
+완제품별전문화,완제품별전문화,2,exaone3.5|exaone3.5,4,0,0.0,False,8ca7be079c7687f2,False,False,True,reject
+물자반출입,물자반출입,1,exaone3.5,4,0,0.0,False,1be92cbe702333a2,False,False,False,reject
+핵심기술연구,핵심기술연구,2,exaone3.5|exaone3.5,4,0,0.0,False,73caf0dfa5b7a45f,False,False,True,reject
+실물교육,실물교육,1,exaone3.5,4,0,0.0,False,e9fa6fcb86f393ef,False,False,False,reject
+철도중량화,철도중량화,1,exaone3.5,4,0,0.0,False,401d7689638945a1,False,False,False,reject
+관개설비,관개설비,1,exaone3.5,4,0,0.0,False,96b791ee8282aba0,False,False,False,reject
+로천채굴,로천채굴,1,exaone3.5,4,0,0.0,False,c9ac5c5fc9f85b88,False,False,False,reject
+로동보호제,로동보호제,1,exaone3.5,4,0,0.0,False,118ec07719da7177,False,False,False,reject
+사회주의적내용,사회주의적내용,1,exaone3.5,4,0,0.0,False,cf6d6c1c33bf516e,False,False,False,reject
+궁방전,궁방전,1,exaone3.5,4,0,0.0,False,0b4c6d16de5cb497,False,False,False,reject
+종합적인 생산구조,종합적인생산구조,1,exaone3.5,4,0,0.0,False,5a76c6363351b7bb,False,False,False,reject
+사회주의분배관계,사회주의분배관계,2,exaone3.5|exaone3.5,3,0,0.0,False,c9f98f790ba639f8,False,False,True,reject
+동물사육부문,동물사육부문,1,exaone3.5,3,0,0.0,False,849dc1598427e710,False,False,False,reject
+에네르기리용효률,에네르기리용효률,1,exaone3.5,3,0,0.0,False,401d7689638945a1,False,False,False,reject
+봉사기술공정,봉사기술공정,1,exaone3.5,3,0,0.0,False,bba64c02f58390aa,False,False,False,reject
+사무로력,사무로력,1,exaone3.5,3,0,0.0,False,11d7af0468bbd3e9,False,False,False,reject
+에네르기관리,에네르기관리,2,exaone3.5|exaone3.5,3,0,0.0,False,628c834e4521988a,False,False,True,reject
+태양집열기,태양집열기,2,exaone3.5|exaone3.5,3,0,0.0,False,a756c021fe1166ca,False,False,True,reject
+생산건물,생산건물,1,exaone3.5,3,0,0.0,False,edf0516cac3bc177,False,False,False,reject
+자료통신체계,자료통신체계,2,exaone3.5|exaone3.5,3,0,0.0,False,981e3843f2020ee4,False,False,True,reject
+투자관리기관,투자관리기관,1,exaone3.5,3,0,0.0,False,1be92cbe702333a2,False,False,False,reject
+세금지불,세금지불,1,exaone3.5,3,0,0.0,False,1be92cbe702333a2,False,False,False,reject
+과학기술심의,과학기술심의,1,exaone3.5,3,0,0.0,False,f11b10d0939454b7,False,False,False,reject
+제품개발주기,제품개발주기,2,exaone3.5|exaone3.5,3,0,0.0,False,c84bd1e4c3a9c8ab,False,False,True,reject
+설계비용,설계비용,1,exaone3.5,3,0,0.0,False,c84bd1e4c3a9c8ab,False,False,False,reject
+경영관리개선,경영관리개선,1,exaone3.5,3,0,0.0,False,53a7940b0134ce92,False,False,False,reject
+생산의 최량화,생산의최량화,1,exaone3.5,3,0,0.0,False,2ad3440678c2b412,False,False,False,reject
+자립적동력공업,자립적동력공업,2,exaone3.5|exaone3.5,3,0,0.0,False,bfe714bcace71ca4,False,False,True,reject
+지적창조력,지적창조력,2,exaone3.5|exaone3.5,3,0,0.0,False,50df30e2dcb8e4c5,False,False,True,reject
+불합격률,불합격률,2,exaone3.5|exaone3.5,3,0,0.0,False,164977a2c3299c74,False,False,True,reject
+농촌경리의 다각화,농촌경리의다각화,1,exaone3.5,3,0,0.0,False,849dc1598427e710,False,False,False,reject
+중량화차,중량화차,1,exaone3.5,3,0,0.0,False,401d7689638945a1,False,False,False,reject
+니탄,니탄,1,exaone3.5,3,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+토지의 상품화과정,토지의상품화과정,1,exaone3.5,3,0,0.0,False,0b4c6d16de5cb497,False,False,False,reject
+가공원료기지,가공원료기지,1,exaone3.5,3,0,0.0,False,75c084717986a41c,False,False,False,reject
+자동화된 생산체계,자동화된생산체계,1,exaone3.5,3,0,0.0,False,11d7af0468bbd3e9,False,False,False,reject
+국가과학기술위원회,국가과학기술위원회,1,exaone3.5,3,0,0.0,False,1dbd387ea6ba8569,False,False,False,reject
+정보설비산업,정보설비산업,1,exaone3.5,3,0,0.0,False,41dcd4c77b7bed6a,False,False,False,reject
+경제관리인재,경제관리인재,1,exaone3.5,3,0,0.0,False,d2b027a6a4cebf94,False,False,False,reject
+상하수도관리,상하수도관리,1,exaone3.5,3,0,0.0,False,27359c10e273630e,False,False,False,reject
+전문기술개발단위,전문기술개발단위,1,exaone3.5,3,0,0.0,False,a6b314e7b5768453,False,False,False,reject
+가스자원,가스자원,1,exaone3.5,3,0,0.0,False,59ecbc009360a84f,False,False,False,reject
+나노재료기술,나노재료기술,1,exaone3.5,3,0,0.0,False,73caf0dfa5b7a45f,False,False,False,reject
+공산주의적 분배관계,공산주의적분배관계,2,exaone3.5|exaone3.5,2,0,0.0,False,c9f98f790ba639f8,False,False,True,reject
+부차적부문,부차적부문,2,exaone3.5|exaone3.5,2,0,0.0,False,849dc1598427e710,False,False,True,reject
+부업부문,부업부문,1,exaone3.5,2,0,0.0,False,849dc1598427e710,False,False,False,reject
+경제예측모형,경제예측모형,2,exaone3.5|exaone3.5,2,0,0.0,False,6baabd0e09a226a7,False,False,True,reject
+경제적순환과정,경제적순환과정,1,exaone3.5,2,0,0.0,False,f8c3a7398e156db5,False,False,False,reject
+대당 생산성,대당생산성,1,exaone3.5,2,0,0.0,False,401d7689638945a1,False,False,False,reject
+일원화수송체계,일원화수송체계,1,exaone3.5,2,0,0.0,False,401d7689638945a1,False,False,False,reject
+집중수송렬차,집중수송렬차,1,exaone3.5,2,0,0.0,False,401d7689638945a1,False,False,False,reject
+국영종합농장,국영종합농장,1,exaone3.5,2,0,0.0,False,650f85351e6e9f46,False,False,False,reject
+연료동력기지,연료동력기지,1,exaone3.5,2,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+여러규준최량화방법,여러규준최량화방법,2,exaone3.5|exaone3.5,2,0,0.0,False,d22f32ba4d204dac,False,False,True,reject
+최량화대상,최량화대상,1,exaone3.5,2,0,0.0,False,d22f32ba4d204dac,False,False,False,reject
+생산기술조건,생산기술조건,1,exaone3.5,2,0,0.0,False,eefc81520acf79b9,False,False,False,reject
+문화위생적인 로동환경,문화위생적인로동환경,1,exaone3.5,2,0,0.0,False,621b9eaa833bc010,False,False,False,reject
+기계설비성능,기계설비성능,1,exaone3.5,2,0,0.0,False,f45026db3259aa36,False,False,False,reject
+체계적인 개선,체계적인개선,1,exaone3.5,2,0,0.0,False,f45026db3259aa36,False,False,False,reject
+로동력인구,로동력인구,2,exaone3.5|exaone3.5,2,0,0.0,False,f10c7499bb44f64d,False,False,True,reject
+부양인구,부양인구,1,exaone3.5,2,0,0.0,False,f10c7499bb44f64d,False,False,False,reject
+촉매기술,촉매기술,1,exaone3.5,2,0,0.0,False,8fca0e0faf3d794d,False,False,False,reject
+인민경제복구건설,인민경제복구건설,1,exaone3.5,2,0,0.0,False,1f69eaef6030c3b8,False,False,False,reject
+공구혁명,공구혁명,1,exaone3.5,2,0,0.0,False,712530f319d21fe5,False,False,False,reject
+무인화공장,무인화공장,1,exaone3.5,2,0,0.0,False,712530f319d21fe5,False,False,False,reject
+확장가능성,확장가능성,1,exaone3.5,2,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+첨단기술장비,첨단기술장비,1,exaone3.5,2,0,0.0,False,2512ed21b8bbc356,False,False,False,reject
+에네르기효률,에네르기효률,1,exaone3.5,2,0,0.0,False,628c834e4521988a,False,False,False,reject
+계획통계사업,계획통계사업,1,exaone3.5,2,0,0.0,False,628c834e4521988a,False,False,False,reject
+메탄가스발전소,메탄가스발전소,1,exaone3.5,2,0,0.0,False,a756c021fe1166ca,False,False,False,reject
+지열뽐프,지열뽐프,1,exaone3.5,2,0,0.0,False,a756c021fe1166ca,False,False,False,reject
+건축형식,건축형식,1,exaone3.5,2,0,0.0,False,edf0516cac3bc177,False,False,False,reject
+기업체별전문화,기업체별전문화,2,exaone3.5|exaone3.5,2,0,0.0,False,8ca7be079c7687f2,False,False,True,reject
+기업체내부전문화,기업체내부전문화,2,exaone3.5|exaone3.5,2,0,0.0,False,8ca7be079c7687f2,False,False,True,reject
+평가심의,평가심의,2,exaone3.5|exaone3.5,2,0,0.0,False,a1f6103d7b8b48d6,False,False,True,reject
+사용자의 수요,사용자의수요,1,exaone3.5,2,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+견본모방형기업,견본모방형기업,1,exaone3.5,2,0,0.0,False,9c2c0637190305f2,False,False,False,reject
+투자심의,투자심의,1,exaone3.5,2,0,0.0,False,1be92cbe702333a2,False,False,False,reject
+과학기술연구개발활동,과학기술연구개발활동,1,exaone3.5,2,0,0.0,False,2dadbd8590e76ab4,False,False,False,reject
+전문화할 생산제품,전문화할생산제품,1,exaone3.5,2,0,0.0,False,f11b10d0939454b7,False,False,False,reject
+품종교체,품종교체,1,exaone3.5,2,0,0.0,False,6842faa3989cc0ed,False,False,False,reject
+업무공정관리,업무공정관리,1,exaone3.5,2,0,0.0,False,35b7dd7d6e2d7bed,False,False,False,reject
+품종개발,품종개발,1,exaone3.5,2,0,0.0,False,a6b314e7b5768453,False,False,False,reject
+운영자재,운영자재,1,exaone3.5,2,0,0.0,False,bfe714bcace71ca4,False,False,False,reject
+과학연구개발단위,과학연구개발단위,2,exaone3.5|exaone3.5,2,0,0.0,False,73caf0dfa5b7a45f,False,False,True,reject
+기술공학적제한성,기술공학적제한성,2,exaone3.5|exaone3.5,2,0,0.0,False,164977a2c3299c74,False,False,True,reject
+치산치수체계,치산치수체계,1,exaone3.5,2,0,0.0,False,2e0febbcfe28a476,False,False,False,reject
+종곡,종곡,1,exaone3.5,2,0,0.0,False,e9fa6fcb86f393ef,False,False,False,reject
+근로정신,근로정신,1,exaone3.5,2,0,0.0,False,6e2835ae443597fc,False,False,False,reject
+로력자원 효과적리용,로력자원효과적리용,1,exaone3.5,2,0,0.0,False,13277000b77534d1,False,False,False,reject
+금속페설물,금속페설물,1,exaone3.5,2,0,0.0,False,0ffc8fc31aeee717,False,False,False,reject
+다민족기업,다민족기업,1,exaone3.5,2,0,0.0,False,ea25cd541d9123da,False,False,False,reject
+강하천정리사업,강하천정리사업,1,exaone3.5,2,0,0.0,False,ea25cd541d9123da,False,False,False,reject
+수자조종프로그람,수자조종프로그람,1,exaone3.5,2,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+페기강철,페기강철,1,exaone3.5,2,0,0.0,False,b0609257c74da51b,False,False,False,reject
+품질기록문건,품질기록문건,1,exaone3.5,2,0,0.0,False,a2662ef65d94bd73,False,False,False,reject
+리용수준의 제고,리용수준의제고,1,exaone3.5,2,0,0.0,False,82800b5ee18b6a63,False,False,False,reject
+과학기술개발사업,과학기술개발사업,1,exaone3.5,2,0,0.0,False,fbd0135957866107,False,False,False,reject
+기능평가,기능평가,1,exaone3.5,2,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+성능평가,성능평가,1,exaone3.5,2,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+요소별예비,요소별예비,1,exaone3.5,2,0,0.0,False,cbeb493ef29a7ac3,False,False,False,reject
+지적능력보호,지적능력보호,1,exaone3.5,2,0,0.0,False,2deaaf45a8fb7665,False,False,False,reject
+통합생산체계기술,통합생산체계기술,1,exaone3.5,2,0,0.0,False,73caf0dfa5b7a45f,False,False,False,reject
+공산주의적 분배의 요소,공산주의적분배의요소,1,exaone3.5,1,0,0.0,False,c9f98f790ba639f8,False,False,False,reject
+가격기능,가격기능,1,exaone3.5,1,0,0.0,False,57245bf643750cff,False,False,False,reject
+최량균형모형,최량균형모형,1,exaone3.5,1,0,0.0,False,6baabd0e09a226a7,False,False,False,reject
+차갈이 작업량,차갈이작업량,1,exaone3.5,1,0,0.0,False,401d7689638945a1,False,False,False,reject
+수송운행,수송운행,1,exaone3.5,1,0,0.0,False,401d7689638945a1,False,False,False,reject
+견인비증,견인비증,1,exaone3.5,1,0,0.0,False,401d7689638945a1,False,False,False,reject
+렬차중량,렬차중량,1,exaone3.5,1,0,0.0,False,401d7689638945a1,False,False,False,reject
+운행속도,운행속도,1,exaone3.5,1,0,0.0,False,401d7689638945a1,False,False,False,reject
+역구내선길이,역구내선길이,1,exaone3.5,1,0,0.0,False,401d7689638945a1,False,False,False,reject
+운수시설물들,운수시설물들,1,exaone3.5,1,0,0.0,False,401d7689638945a1,False,False,False,reject
+정책상결,정책상결,1,exaone3.5,1,0,0.0,False,68e6af2149a9b2b2,False,False,False,reject
+사회주의적집단소유,사회주의적집단소유,1,exaone3.5,1,0,0.0,False,650f85351e6e9f46,False,False,False,reject
+공정별 로력대장,공정별로력대장,1,exaone3.5,1,0,0.0,False,d58ee11826ea0e6d,False,False,False,reject
+토양구성요소,토양구성요소,1,exaone3.5,1,0,0.0,False,06a7829347062b21,False,False,False,reject
+생산적봉사능력,생산적봉사능력,2,exaone3.5|exaone3.5,1,0,0.0,False,c885e59883ee8531,False,False,True,reject
+봉사(작업)능력지표,봉사(작업)능력지표,1,exaone3.5,1,0,0.0,False,c885e59883ee8531,False,False,False,reject
+농업증산,농업증산,1,exaone3.5,1,0,0.0,False,c8608c29aaa48cd3,False,False,False,reject
+전력공급체계,전력공급체계,2,exaone3.5|exaone3.5,1,0,0.0,False,96b791ee8282aba0,False,False,True,reject
+광석예비,광석예비,2,exaone3.5|exaone3.5,1,0,0.0,False,c9ac5c5fc9f85b88,False,False,True,reject
+예비규정,예비규정,1,exaone3.5,1,0,0.0,False,3d630547f0e44026,False,False,False,reject
+생산요소별예비,생산요소별예비,1,exaone3.5,1,0,0.0,False,3d630547f0e44026,False,False,False,reject
+생산기술적과업,생산기술적과업,1,exaone3.5,1,0,0.0,False,ee90d9c174704438,False,False,False,reject
+자체 개발,자체개발,1,exaone3.5,1,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+연료동력수요,연료동력수요,1,exaone3.5,1,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+발효온도,발효온도,1,exaone3.5,1,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+집열효률,집열효률,1,exaone3.5,1,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+함열량,함열량,1,exaone3.5,1,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+구역난방화,구역난방화,1,exaone3.5,1,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+민주주의로동법령,민주주의로동법령,2,exaone3.5|exaone3.5,1,0,0.0,False,118ec07719da7177,False,False,True,reject
+정량적계산,정량적계산,1,exaone3.5,1,0,0.0,False,d22f32ba4d204dac,False,False,False,reject
+제강법,제강법,1,exaone3.5,1,0,0.0,False,0ffc8fc31aeee717,False,False,False,reject
+로동표시부문사이균형표,로동표시부문사이균형표,2,exaone3.5|exaone3.5,1,0,0.0,False,156815292f02f2c2,False,False,True,reject
+생산수단리용방식,생산수단리용방식,1,exaone3.5,1,0,0.0,False,d9a573201750e864,False,False,False,reject
+생산적고정재산의 재생산,생산적고정재산의재생산,1,exaone3.5,1,0,0.0,False,78aa308aa1fe6131,False,False,False,reject
+기초적부문,기초적부문,1,exaone3.5,1,0,0.0,False,0de1087a1b0d9c5a,False,False,False,reject
+개조비용,개조비용,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+성능대 원가평가,성능대원가평가,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+표준화된개방식수자조종체계구조,표준화된개방식수자조종체계구조,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+PC통합수자조종체계,PC통합수자조종체계,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+모델화,모델화,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+동적배치체계,동적배치체계,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+이식가능성,이식가능성,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+비생산적봉사로력,비생산적봉사로력,1,exaone3.5,1,0,0.0,False,11d7af0468bbd3e9,False,False,False,reject
+후방봉사로력,후방봉사로력,2,exaone3.5|exaone3.5,1,0,0.0,False,11d7af0468bbd3e9,False,False,True,reject
+문화봉사로력,문화봉사로력,2,exaone3.5|exaone3.5,1,0,0.0,False,11d7af0468bbd3e9,False,False,True,reject
+경비로력,경비로력,2,exaone3.5|exaone3.5,1,0,0.0,False,11d7af0468bbd3e9,False,False,True,reject
+보건부문로력,보건부문로력,2,exaone3.5|exaone3.5,1,0,0.0,False,11d7af0468bbd3e9,False,False,True,reject
+현물적보장,현물적보장,1,exaone3.5,1,0,0.0,False,02945670208c8629,False,False,False,reject
+장학금지불,장학금지불,1,exaone3.5,1,0,0.0,False,02945670208c8629,False,False,False,reject
+에네르기공급소비계통,에네르기공급소비계통,2,exaone3.5|exaone3.5,1,0,0.0,False,628c834e4521988a,False,False,True,reject
+수송원가계산단위,수송원가계산단위,1,exaone3.5,1,0,0.0,False,ac78983740e2cb2e,False,False,False,reject
+학습분위기,학습분위기,1,exaone3.5,1,0,0.0,False,18ec65097188f136,False,False,False,reject
+제품구성의 다양화,제품구성의다양화,1,exaone3.5,1,0,0.0,False,82800b5ee18b6a63,False,False,False,reject
+최첨단설계응용프로그람,최첨단설계응용프로그람,1,exaone3.5,1,0,0.0,False,edf0516cac3bc177,False,False,False,reject
+비례상각방법,비례상각방법,2,exaone3.5|exaone3.5,1,0,0.0,False,3256dfd109f80fed,False,False,True,reject
+광석원가,광석원가,1,exaone3.5,1,0,0.0,False,e7085b0834dcb91a,False,False,False,reject
+현행탐사비,현행탐사비,2,exaone3.5|exaone3.5,1,0,0.0,False,e7085b0834dcb91a,False,False,True,reject
+작업탐사비,작업탐사비,2,exaone3.5|exaone3.5,1,0,0.0,False,e7085b0834dcb91a,False,False,True,reject
+전망탐사비,전망탐사비,2,exaone3.5|exaone3.5,1,0,0.0,False,e7085b0834dcb91a,False,False,True,reject
+경영결심채택체계,경영결심채택체계,2,exaone3.5|exaone3.5,1,0,0.0,False,981e3843f2020ee4,False,False,True,reject
+업무처리체계,업무처리체계,2,exaone3.5|exaone3.5,1,0,0.0,False,981e3843f2020ee4,False,False,True,reject
+실험적근거,실험적근거,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+선행연구성과,선행연구성과,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+기능체계의 합리성,기능체계의합리성,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+모형검증,모형검증,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+가상시제품검증,가상시제품검증,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+설치와 조작,설치와조작,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+수리지도서,수리지도서,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+사용자대표,사용자대표,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+평가의 객관성,평가의객관성,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+기업지식지도,기업지식지도,1,exaone3.5,1,0,0.0,False,a0599eafd95723df,False,False,False,reject
+자체의 응용기술연구,자체의응용기술연구,1,exaone3.5,1,0,0.0,False,9c2c0637190305f2,False,False,False,reject
+생산경영전략,생산경영전략,2,exaone3.5|exaone3.5,1,0,0.0,False,6842faa3989cc0ed,False,False,True,reject
+대량생산방식,대량생산방식,2,exaone3.5|exaone3.5,1,0,0.0,False,6842faa3989cc0ed,False,False,True,reject
+묶음가공방법,묶음가공방법,2,exaone3.5|exaone3.5,1,0,0.0,False,6842faa3989cc0ed,False,False,True,reject
+병행설계공정,병행설계공정,2,exaone3.5|exaone3.5,1,0,0.0,False,6842faa3989cc0ed,False,False,True,reject
+그물도표방법,그물도표방법,2,exaone3.5|exaone3.5,1,0,0.0,False,6842faa3989cc0ed,False,False,True,reject
+표준적인 업무공정모형화표기법,표준적인업무공정모형화표기법,1,exaone3.5,1,0,0.0,False,35b7dd7d6e2d7bed,False,False,False,reject
+업무공정모형화표기법(BPMN),업무공정모형화표기법(BPMN),1,exaone3.5,1,0,0.0,False,35b7dd7d6e2d7bed,False,False,False,reject
+품질개발,품질개발,2,exaone3.5|exaone3.5,1,0,0.0,False,a6b314e7b5768453,False,False,True,reject
+기준점수,기준점수,1,exaone3.5,1,0,0.0,False,c7c13442f46e5d6a,False,False,False,reject
+총점수지표,총점수지표,1,exaone3.5,1,0,0.0,False,c7c13442f46e5d6a,False,False,False,reject
+보유급수지표,보유급수지표,1,exaone3.5,1,0,0.0,False,c7c13442f46e5d6a,False,False,False,reject
+더 분배할 점수지표,더분배할점수지표,2,exaone3.5|exaone3.5,1,0,0.0,False,c7c13442f46e5d6a,False,False,True,reject
+평가률,평가률,2,exaone3.5|exaone3.5,1,0,0.0,False,c7c13442f46e5d6a,False,False,True,reject
+주체과학,주체과학,1,exaone3.5,1,0,0.0,False,ae65679b2b3a7522,False,False,False,reject
+자체의 중공업기지,자체의중공업기지,1,exaone3.5,1,0,0.0,False,81bf849413f28632,False,False,False,reject
+순환경제구조,순환경제구조,2,exaone3.5|exaone3.5,1,0,0.0,False,5a76c6363351b7bb,False,False,True,reject
+록색경제구조,록색경제구조,2,exaone3.5|exaone3.5,1,0,0.0,False,5a76c6363351b7bb,False,False,True,reject
+자체생산보장,자체생산보장,1,exaone3.5,1,0,0.0,False,1be73832f8c3b996,False,False,False,reject
+전면적인 수리화체계,전면적인수리화체계,1,exaone3.5,1,0,0.0,False,2e0febbcfe28a476,False,False,False,reject
+종합적인 수리화체계,종합적인수리화체계,1,exaone3.5,1,0,0.0,False,2e0febbcfe28a476,False,False,False,reject
+관개관리기관,관개관리기관,1,exaone3.5,1,0,0.0,False,2e0febbcfe28a476,False,False,False,reject
+경제대상관찰,경제대상관찰,1,exaone3.5,1,0,0.0,False,6baabd0e09a226a7,False,False,False,reject
+설계작성작업,설계작성작업,1,exaone3.5,1,0,0.0,False,6baabd0e09a226a7,False,False,False,reject
+소비재생산부분,소비재생산부분,1,exaone3.5,1,0,0.0,False,473d00150a894f9f,False,False,False,reject
+집중투자원칙,집중투자원칙,1,exaone3.5,1,0,0.0,False,c9ac5c5fc9f85b88,False,False,False,reject
+단계별 투자,단계별투자,1,exaone3.5,1,0,0.0,False,c9ac5c5fc9f85b88,False,False,False,reject
+광종개발,광종개발,1,exaone3.5,1,0,0.0,False,c9ac5c5fc9f85b88,False,False,False,reject
+생산기술적 단계,생산기술적단계,1,exaone3.5,1,0,0.0,False,c9ac5c5fc9f85b88,False,False,False,reject
+태양열자원,태양열자원,1,exaone3.5,1,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+문화적인 휴식제도,문화적인휴식제도,1,exaone3.5,1,0,0.0,False,118ec07719da7177,False,False,False,reject
+봉사의 진실성,봉사의진실성,1,exaone3.5,1,0,0.0,False,64d7673f85c4d6a7,False,False,False,reject
+금속순환,금속순환,1,exaone3.5,1,0,0.0,False,0ffc8fc31aeee717,False,False,False,reject
+전기제강법,전기제강법,1,exaone3.5,1,0,0.0,False,0ffc8fc31aeee717,False,False,False,reject
+남새계단식재배설계,남새계단식재배설계,1,exaone3.5,1,0,0.0,False,94a93fbff139ff07,False,False,False,reject
+과학기술적인 창조적활동,과학기술적인창조적활동,1,exaone3.5,1,0,0.0,False,76e10393dff9586f,False,False,False,reject
+연구사업적인 성격,연구사업적인성격,1,exaone3.5,1,0,0.0,False,76e10393dff9586f,False,False,False,reject
+봉사정신,봉사정신,1,exaone3.5,1,0,0.0,False,2d1c59f0d1491c06,False,False,False,reject
+봉사태도,봉사태도,1,exaone3.5,1,0,0.0,False,2d1c59f0d1491c06,False,False,False,reject
+질적지표계획화사업,질적지표계획화사업,1,exaone3.5,1,0,0.0,False,bc6bf62755901566,False,False,False,reject
+종업원한사람당 총수입액,종업원한사람당총수입액,1,exaone3.5,1,0,0.0,False,bc6bf62755901566,False,False,False,reject
+질적지표상태,질적지표상태,1,exaone3.5,1,0,0.0,False,bc6bf62755901566,False,False,False,reject
+급가매토,급가매토,1,exaone3.5,1,0,0.0,False,0b4c6d16de5cb497,False,False,False,reject
+아문둔전,아문둔전,1,exaone3.5,1,0,0.0,False,0b4c6d16de5cb497,False,False,False,reject
+생산의 과학기술적 토대,생산의과학기술적토대,1,exaone3.5,1,0,0.0,False,ccbc0432416736c2,False,False,False,reject
+먹는 기름생산,먹는기름생산,1,exaone3.5,1,0,0.0,False,619951738b0e9ee5,False,False,False,reject
+쌀겨기름,쌀겨기름,1,exaone3.5,1,0,0.0,False,619951738b0e9ee5,False,False,False,reject
+CAD/CAM체계,CAD/CAM체계,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+고속화기술,고속화기술,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+정밀화기술,정밀화기술,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+환경친화,환경친화,1,exaone3.5,1,0,0.0,False,8954eb9a4d5f7469,False,False,False,reject
+CNC화된 현대적기계설비,CNC화된현대적기계설비,1,exaone3.5,1,0,0.0,False,11d7af0468bbd3e9,False,False,False,reject
+통일적이며 종합적인 콤퓨터망체계,통일적이며종합적인콤퓨터망체계,1,exaone3.5,1,0,0.0,False,11d7af0468bbd3e9,False,False,False,reject
+에네르기관리기구,에네르기관리기구,1,exaone3.5,1,0,0.0,False,628c834e4521988a,False,False,False,reject
+전력공급계통,전력공급계통,1,exaone3.5,1,0,0.0,False,628c834e4521988a,False,False,False,reject
+열공급소비계통,열공급소비계통,1,exaone3.5,1,0,0.0,False,628c834e4521988a,False,False,False,reject
+연료공급소비계통,연료공급소비계통,1,exaone3.5,1,0,0.0,False,628c834e4521988a,False,False,False,reject
+품질관리체계문건,품질관리체계문건,1,exaone3.5,1,0,0.0,False,a2662ef65d94bd73,False,False,False,reject
+품질관리안내서,품질관리안내서,1,exaone3.5,1,0,0.0,False,a2662ef65d94bd73,False,False,False,reject
+공정절차문건,공정절차문건,1,exaone3.5,1,0,0.0,False,a2662ef65d94bd73,False,False,False,reject
+공정집행문건,공정집행문건,1,exaone3.5,1,0,0.0,False,a2662ef65d94bd73,False,False,False,reject
+사업적련관체계,사업적련관체계,1,exaone3.5,1,0,0.0,False,1dbd387ea6ba8569,False,False,False,reject
+경공업제품생산의 질적요구,경공업제품생산의질적요구,1,exaone3.5,1,0,0.0,False,82800b5ee18b6a63,False,False,False,reject
+경공업제품구성의 다양화,경공업제품구성의다양화,1,exaone3.5,1,0,0.0,False,82800b5ee18b6a63,False,False,False,reject
+지식형기업체,지식형기업체,1,exaone3.5,1,0,0.0,False,fbd0135957866107,False,False,False,reject
+설비의 감가상각방법,설비의감가상각방법,1,exaone3.5,1,0,0.0,False,3256dfd109f80fed,False,False,False,reject
+감가상각금적립방법,감가상각금적립방법,1,exaone3.5,1,0,0.0,False,3256dfd109f80fed,False,False,False,reject
+감가상각금항목,감가상각금항목,1,exaone3.5,1,0,0.0,False,e7085b0834dcb91a,False,False,False,reject
+기업체의 발전전략,기업체의발전전략,1,exaone3.5,1,0,0.0,False,8ca7be079c7687f2,False,False,False,reject
+자료통신망형태,자료통신망형태,1,exaone3.5,1,0,0.0,False,981e3843f2020ee4,False,False,False,reject
+콤퓨터설계지원체계,콤퓨터설계지원체계,1,exaone3.5,1,0,0.0,False,981e3843f2020ee4,False,False,False,reject
+초기평가,초기평가,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+중간평가,중간평가,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+마감평가,마감평가,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+평가성원,평가성원,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+공정기사,공정기사,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+평가활동,평가활동,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+평가심사회의,평가심사회의,1,exaone3.5,1,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+문화후생적수요,문화후생적수요,1,exaone3.5,1,0,0.0,False,b6dbe05ed6669c64,False,False,False,reject
+과학기술연구개발집단,과학기술연구개발집단,1,exaone3.5,1,0,0.0,False,c96b8b956247adeb,False,False,False,reject
+기업경쟁정보사업,기업경쟁정보사업,1,exaone3.5,1,0,0.0,False,a0599eafd95723df,False,False,False,reject
+특색있는 발전,특색있는발전,1,exaone3.5,1,0,0.0,False,6fdb2bc67785db30,False,False,False,reject
+지방경제부문일군들,지방경제부문일군들,1,exaone3.5,1,0,0.0,False,6fdb2bc67785db30,False,False,False,reject
+외국투자관리기관,외국투자관리기관,1,exaone3.5,1,0,0.0,False,1be92cbe702333a2,False,False,False,reject
+경제무역활동조건,경제무역활동조건,1,exaone3.5,1,0,0.0,False,1be92cbe702333a2,False,False,False,reject
+조직전개력,조직전개력,1,exaone3.5,1,0,0.0,False,d2b027a6a4cebf94,False,False,False,reject
+현대적인 검사설비,현대적인검사설비,1,exaone3.5,1,0,0.0,False,7d8e6ac28505ccab,False,False,False,reject
+난방관리,난방관리,1,exaone3.5,1,0,0.0,False,27359c10e273630e,False,False,False,reject
+상품소개선전,상품소개선전,1,exaone3.5,1,0,0.0,False,b006026a76196b7b,False,False,False,reject
+화장품진렬,화장품진렬,1,exaone3.5,1,0,0.0,False,b006026a76196b7b,False,False,False,reject
+화장품소개,화장품소개,1,exaone3.5,1,0,0.0,False,b006026a76196b7b,False,False,False,reject
+생산의 유연성,생산의유연성,1,exaone3.5,1,0,0.0,False,6842faa3989cc0ed,False,False,False,reject
+기초원료자원,기초원료자원,1,exaone3.5,1,0,0.0,False,99852837a82352a2,False,False,False,reject
+합성가스로,합성가스로,1,exaone3.5,1,0,0.0,False,99852837a82352a2,False,False,False,reject
+새로운 용도,새로운용도,1,exaone3.5,1,0,0.0,False,a6b314e7b5768453,False,False,False,reject
+항목별예비,항목별예비,1,exaone3.5,1,0,0.0,False,cbeb493ef29a7ac3,False,False,False,reject
+단계별예비,단계별예비,1,exaone3.5,1,0,0.0,False,cbeb493ef29a7ac3,False,False,False,reject
+단위별예비,단위별예비,1,exaone3.5,1,0,0.0,False,cbeb493ef29a7ac3,False,False,False,reject
+열설비보수작업조직,열설비보수작업조직,1,exaone3.5,1,0,0.0,False,857d73dbf7fc383f,False,False,False,reject
+보수실적,보수실적,1,exaone3.5,1,0,0.0,False,857d73dbf7fc383f,False,False,False,reject
+일정최량화,일정최량화,1,exaone3.5,1,0,0.0,False,857d73dbf7fc383f,False,False,False,reject
+콤퓨터응용방법론,콤퓨터응용방법론,1,exaone3.5,1,0,0.0,False,857d73dbf7fc383f,False,False,False,reject
+육체적능력보호,육체적능력보호,1,exaone3.5,1,0,0.0,False,2deaaf45a8fb7665,False,False,False,reject
+해양탐사,해양탐사,1,exaone3.5,1,0,0.0,False,59ecbc009360a84f,False,False,False,reject
+보유급수,보유급수,1,exaone3.5,1,0,0.0,False,c7c13442f46e5d6a,False,False,False,reject
+운전조직,운전조직,1,exaone3.5,1,0,0.0,False,bfe714bcace71ca4,False,False,False,reject
+원료와 연료에 기초한 제철,원료와연료에기초한제철,1,exaone3.5,1,0,0.0,False,1be73832f8c3b996,False,False,False,reject
+비콕스제철법,비콕스제철법,1,exaone3.5,1,0,0.0,False,1be73832f8c3b996,False,False,False,reject
+경영자율성,경영자율성,2,exaone3.5|exaone3.5,0,0,0.0,False,4d506cfacb99edaa,False,False,True,reject
+실적기반 분배,실적기반분배,1,exaone3.5,0,0,0.0,False,e8d8de1587b995be,False,False,False,reject
+물질문적토대,물질문적토대,1,exaone3.5,0,0,0.0,False,02381ef716f1ae5d,False,False,False,reject
+기업경영자율성,기업경영자율성,2,exaone3.5|exaone3.5,0,0,0.0,False,57245bf643750cff,False,False,True,reject
+생산계획최량화,생산계획최량화,1,exaone3.5,0,0,0.0,False,27fbf4dc6f0ed4bc,False,False,False,reject
+운정비,운정비,1,exaone3.5,0,0,0.0,False,401d7689638945a1,False,False,False,reject
+집단지도,집단지도,1,exaone3.5,0,0,0.0,False,68e6af2149a9b2b2,False,False,False,reject
+자율성,자율성,1,exaone3.5,0,0,0.0,False,57f656f1a1016167,False,False,False,reject
+합리적인 로력배치,합리적인로력배치,1,exaone3.5,0,0,0.0,False,d58ee11826ea0e6d,False,False,False,reject
+투자 집중,투자집중,1,exaone3.5,0,0,0.0,False,c9ac5c5fc9f85b88,False,False,False,reject
+생산자율성,생산자율성,1,exaone3.5,0,0,0.0,False,e1f0d1462ea0852e,False,False,False,reject
+질량보장,질량보장,1,exaone3.5,0,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+생산효율,생산효율,1,exaone3.5,0,0,0.0,False,c3b6cfdac2abd7a7,False,False,False,reject
+선두부문,선두부문,1,exaone3.5,0,0,0.0,False,6509b0490d0b2e32,False,False,False,reject
+발전위주,발전위주,1,exaone3.5,0,0,0.0,False,8fca0e0faf3d794d,False,False,False,reject
+개방형수자조종체계,개방형수자조종체계,2,exaone3.5|exaone3.5,0,0,0.0,False,8954eb9a4d5f7469,False,False,True,reject
+시장지향적 경제개혁,시장지향적경제개혁,1,exaone3.5,0,0,0.0,False,b8f3272519fe525a,False,False,False,reject
+관리기법,관리기법,1,exaone3.5,0,0,0.0,False,16c919a26e1d6a11,False,False,False,reject
+중앙집권적 통제의 완화,중앙집권적통제의완화,2,exaone3.5|exaone3.5,0,0,0.0,False,aa1994f741fb8d0d,False,False,True,reject
+경제분야의 변혁,경제분야의변혁,1,exaone3.5,0,0,0.0,False,108344697fb7d652,False,False,False,reject
+연대적혁신,연대적혁신,1,exaone3.5,0,0,0.0,False,edf0516cac3bc177,False,False,False,reject
+정량적평가방법,정량적평가방법,1,exaone3.5,0,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+특산품생산,특산품생산,1,exaone3.5,0,0,0.0,False,6fdb2bc67785db30,False,False,False,reject
+참복부서,참복부서,1,exaone3.5,0,0,0.0,False,f11b10d0939454b7,False,False,False,reject
+용도개발,용도개발,1,exaone3.5,0,0,0.0,False,a6b314e7b5768453,False,False,False,reject
+경제자립,경제자립,1,exaone3.5,0,0,0.0,False,3eb6526552312f80,False,False,False,reject
+원료국산화,원료국산화,1,exaone3.5,0,0,0.0,False,1be73832f8c3b996,False,False,False,reject
+연료국산화,연료국산화,1,exaone3.5,0,0,0.0,False,1be73832f8c3b996,False,False,False,reject
+설비국산화,설비국산화,1,exaone3.5,0,0,0.0,False,1be73832f8c3b996,False,False,False,reject
+자료수집보관,자료수집보관,1,exaone3.5,0,0,0.0,False,6baabd0e09a226a7,False,False,False,reject
+철도운수와 수송,철도운수와수송,1,exaone3.5,0,0,0.0,False,d98628366eef9714,False,False,False,reject
+최적화된 리용,최적화된리용,1,exaone3.5,0,0,0.0,False,13277000b77534d1,False,False,False,reject
+국유경제부문,국유경제부문,1,exaone3.5,0,0,0.0,False,57f656f1a1016167,False,False,False,reject
+투자액단위당 봉사작업능력지표,투자액단위당봉사작업능력지표,1,exaone3.5,0,0,0.0,False,c885e59883ee8531,False,False,False,reject
+계획조직사업,계획조직사업,1,exaone3.5,0,0,0.0,False,c8608c29aaa48cd3,False,False,False,reject
+과학기술적 농사,과학기술적농사,1,exaone3.5,0,0,0.0,False,c8608c29aaa48cd3,False,False,False,reject
+생물에너지자원,생물에너지자원,1,exaone3.5,0,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+온수자원,온수자원,1,exaone3.5,0,0,0.0,False,f54bf655f908f31f,False,False,False,reject
+봉사활동능력,봉사활동능력,1,exaone3.5,0,0,0.0,False,2d1c59f0d1491c06,False,False,False,reject
+노동의 질,노동의질,1,exaone3.5,0,0,0.0,False,cf6d6c1c33bf516e,False,False,False,reject
+로생산성능률,로생산성능률,1,exaone3.5,0,0,0.0,False,bc6bf62755901566,False,False,False,reject
+토지매매형식,토지매매형식,1,exaone3.5,0,0,0.0,False,0b4c6d16de5cb497,False,False,False,reject
+강냉이눈 기름,강냉이눈기름,1,exaone3.5,0,0,0.0,False,619951738b0e9ee5,False,False,False,reject
+교육부문로력,교육부문로력,1,exaone3.5,0,0,0.0,False,11d7af0468bbd3e9,False,False,False,reject
+에너지 절약,에너지절약,1,exaone3.5,0,0,0.0,False,b0609257c74da51b,False,False,False,reject
+직렬실시간방식,직렬실시간방식,1,exaone3.5,0,0,0.0,False,981e3843f2020ee4,False,False,False,reject
+원가가격평가,원가가격평가,1,exaone3.5,0,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+생산시기평가,생산시기평가,1,exaone3.5,0,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+판매후봉사평가,판매후봉사평가,1,exaone3.5,0,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+판매봉사평가,판매봉사평가,1,exaone3.5,0,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+설계성원,설계성원,1,exaone3.5,0,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+사용자부대표,사용자부대표,1,exaone3.5,0,0,0.0,False,a1f6103d7b8b48d6,False,False,False,reject
+생산의 전과정 자동화,생산의전과정자동화,1,exaone3.5,0,0,0.0,False,2fff15c5a62b5949,False,False,False,reject
+효율적인 정보설비,효율적인정보설비,1,exaone3.5,0,0,0.0,False,2fff15c5a62b5949,False,False,False,reject
+응용기술연구강화,응용기술연구강화,1,exaone3.5,0,0,0.0,False,a0599eafd95723df,False,False,False,reject
+과학적 검사수법,과학적검사수법,1,exaone3.5,0,0,0.0,False,7d8e6ac28505ccab,False,False,False,reject
+원료다양화,원료다양화,1,exaone3.5,0,0,0.0,False,99852837a82352a2,False,False,False,reject
+자력구국,자력구국,1,exaone3.5,0,0,0.0,False,f3a93447c74fe696,False,False,False,reject
+실용적핵심기술,실용적핵심기술,1,exaone3.5,0,0,0.0,False,73caf0dfa5b7a45f,False,False,False,reject

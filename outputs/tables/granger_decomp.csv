@@ -1,0 +1,5 @@
+spec,test,p
+"Bivariate, no controls (omnibus Granger)","joint F, policy lags 1--4",0.184
++ leader-era FE + trend,"joint F, policy lags 1--4",0.085
+"Isolate the 3-quarter lag, with controls",policy lag-3 coefficient,0.016
+Full directed local projection (Newey--West),$h=3$ response,0.0

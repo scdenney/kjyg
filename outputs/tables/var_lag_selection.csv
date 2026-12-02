@@ -1,0 +1,2 @@
+AIC(n),HQ(n),SC(n),FPE(n),note
+4,4,2,4,lag.max capped at 4 (short-series constraint)

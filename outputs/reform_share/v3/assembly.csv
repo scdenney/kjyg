@@ -1,0 +1,13 @@
+item,value
+passages re-read,4526.0
+"passages not re-read, taken as no",45020.0
+passages at or above 0.5,2995.0
+share of all passages at or above 0.5,0.060448875792193116
+correlation between example sets 1 and 2,0.8063149475655175
+"same side of 0.5, sets 1 and 2",0.8148475475033142
+correlation between example sets 1 and 3,0.8455949597386192
+"same side of 0.5, sets 1 and 3",0.8409191338930623
+correlation between example sets 2 and 3,0.8845430766826669
+"same side of 0.5, sets 2 and 3",0.8948298718515245
+sampled clearly-no passages re-read,80.0
+"of those, at or above 0.5",1.0

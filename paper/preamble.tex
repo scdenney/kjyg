@@ -1,0 +1,72 @@
+% preamble.tex — shared preamble for "Reform Discourse in Kyŏngje Yŏngu"
+% (Denney & Ward). Working-paper format. Engine: pdflatex. EB Garamond text,
+% 12pt, 1in margins. House style (per roc-natid-cbc and demo_nat_reconsidered):
+% double-spaced body/footnotes, single-spaced title block + abstract (wrapped in
+% {\singlespacing ...} in main.tex), single-spaced tables, \figcap captions.
+\newif\ifanon
+\IfFileExists{.anon}{\anontrue}{\anonfalse}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{ebgaramond}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{tikz}                         % the design figure (figures/design.tex)
+\usetikzlibrary{positioning,arrows.meta,calc,decorations.pathreplacing}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{threeparttable}
+\usepackage{makecell}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,labelsep=colon,justification=justified,singlelinecheck=false}
+% \figcap{title}{note} -- house caption: a bold "Figure N:" label + title, then an
+% italic "Note:" line beneath (per the working-paper skill). Use for all figures.
+\newcommand{\figcap}[2]{\caption[#1]{#1\\[6pt]\textit{Note:} #2}}
+\renewcommand{\arraystretch}{1.1}   % roc-natid-cbc-style row breathing room
+\usepackage[hidelinks]{hyperref}
+\usepackage[style=apa,backend=biber,natbib=true]{biblatex}
+\addbibresource{references.bib}
+\usepackage{xurl}   % break long DOI/URLs at any character instead of stretching justified spaces
+\usepackage[noabbrev,capitalise]{cleveref}
+\usepackage{CJKutf8}                     % render the Korean glosses inline
+\newcommand{\ko}[1]{\begin{CJK}{UTF8}{mj}#1\end{CJK}}
+
+% --- spacing: double-spaced body and footnotes, single-spaced tables (house style) ---
+\doublespacing
+% Keep tables compact (single-spaced) even where the surrounding body is double-spaced.
+% \setstretch{1} rather than \singlespacing: the latter's \vskip pair breaks the
+% side-by-side author tabulars that \maketitle builds via \and.
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\setstretch{1}}
+\AtBeginEnvironment{tabular}{\setstretch{1}}
+% Footnotes: keep them on their page, spaced off the text block, double-spaced text.
+\interfootnotelinepenalty=10000
+\setlength{\emergencystretch}{3em}
+\setlength{\skip\footins}{20pt plus 4pt minus 2pt}  % space between the text block and footnotes
+\setlength{\footnotesep}{10pt}                       % space between successive footnotes
+% Double-space footnote text too (setspace leaves footnotes single-spaced).
+% Reproduces article.cls \@makefntext exactly, adding \doublespacing before the note body.
+\makeatletter
+\renewcommand\@makefntext[1]{%
+  \parindent 1em%
+  \noindent
+  \hb@xt@1.8em{\hss\@makefnmark}\doublespacing#1}
+\makeatother
+\setlength{\parindent}{1.5em}
+\graphicspath{{figures/}}
+
+% Author/title block (masked under \ifanon for any anonymous build).
+\title{\textbf{No Previews in Pyongyang: Reform Discourse and Policy Change in North Korea, 1987--2020}}
+\ifanon
+  \author{[author names withheld for review]}
+\else
+  \author{Steven Denney\thanks{Assistant Professor, Leiden University (s.c.denney@hum.leidenuniv.nl)} \and Peter Ward\thanks{Research Fellow, Sejong Institute (pward89@sejong.org)}}
+\fi
+\date{December 2026}

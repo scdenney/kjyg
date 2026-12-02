@@ -1,0 +1,3 @@
+direction,test,statistic,p_value,lmtest_F,lmtest_p,lag
+discourse -> policy,vars::causality (Granger F),0.6048598649009458,0.5469295773254488,0.6048598649009462,0.5477044287223726,2
+policy -> discourse,vars::causality (Granger F),1.10779114471285,0.33186571313656654,1.1077911447128501,0.33343315999760614,2

@@ -1,0 +1,121 @@
+﻿scope,anchor_ko,mr,neighbor,cosine,nb_is_anchor,nb_in_framing
+caseA,실리,silli,실리보장,0.8723,1,0
+caseA,실리,silli,실리와,0.8447,1,0
+caseA,실리,silli,실리있게,0.8288,1,0
+caseA,실리,silli,실리는,0.8275,1,0
+caseA,실리,silli,실리보장의,0.8166,1,0
+caseA,실리,silli,실리보장이,0.811,1,0
+caseA,실리,silli,실리가,0.8079,1,0
+caseA,실리,silli,실리보장을,0.8065,1,0
+caseA,실리,silli,실리보장에,0.8033,1,0
+caseA,실리,silli,실리의,0.802,1,0
+caseA,실리,silli,실리보장은,0.8005,1,0
+caseA,실리,silli,실리를,0.7998,1,0
+caseA,실리,silli,실리로,0.7964,1,0
+caseA,실리,silli,실리보장으로,0.7739,1,0
+caseA,실리,silli,실리성의,0.7732,1,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적실리는,0.9642,1,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적실리가,0.9537,1,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적실리를,0.9452,1,0
+caseA,경제적실리,kyŏngjejŏk silli,경제실리를,0.8783,1,0
+caseA,경제적실리,kyŏngjejŏk silli,경제실리는,0.8705,1,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적타산이,0.8636,0,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적손실의,0.8634,0,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적타산은,0.856,0,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적효과를,0.8491,0,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적타산의,0.8491,0,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적성과를,0.849,0,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적효과성타산은,0.8446,0,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적효과와,0.8438,0,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적리득을,0.8401,0,0
+caseA,경제적실리,kyŏngjejŏk silli,경제적효과성타산이,0.8385,0,0
+caseA,물질적자극,muljiljŏk chagŭk,물질적자극도,0.9839,1,0
+caseA,물질적자극,muljiljŏk chagŭk,물질적자극이,0.9769,1,0
+caseA,물질적자극,muljiljŏk chagŭk,물질적자극은,0.976,1,0
+caseA,물질적자극,muljiljŏk chagŭk,물질적자극의,0.9759,1,0
+caseA,물질적자극,muljiljŏk chagŭk,물질적자극과,0.9687,1,0
+caseA,물질적자극,muljiljŏk chagŭk,물질적자극을,0.9595,1,0
+caseA,물질적자극,muljiljŏk chagŭk,물질적자극공간을,0.9558,1,0
+caseA,물질적자극,muljiljŏk chagŭk,정치도덕적자극과,0.8937,0,1
+caseA,물질적자극,muljiljŏk chagŭk,물질적관심성을,0.8856,0,0
+caseA,물질적자극,muljiljŏk chagŭk,정치도덕적자극의,0.8786,0,1
+caseA,물질적자극,muljiljŏk chagŭk,물질적관심을,0.8734,0,0
+caseA,물질적자극,muljiljŏk chagŭk,물질적관심성의,0.8721,0,0
+caseA,물질적자극,muljiljŏk chagŭk,정치도덕적자극은,0.8711,0,1
+caseA,물질적자극,muljiljŏk chagŭk,정치도덕적자극에,0.8664,0,1
+caseA,물질적자극,muljiljŏk chagŭk,정치도덕적자극을,0.8615,0,1
+caseA,실리주의,sillijuŭi,실리주의의,0.9452,1,0
+caseA,실리주의,sillijuŭi,실리주의로,0.8918,1,0
+caseA,실리주의,sillijuŭi,실리성의,0.8237,1,0
+caseA,실리주의,sillijuŭi,실리보장의,0.8227,1,0
+caseA,실리주의,sillijuŭi,실리주의원칙을,0.8184,1,0
+caseA,실리주의,sillijuŭi,실리보장,0.8022,1,0
+caseA,실리주의,sillijuŭi,실리주의원칙에서,0.7735,1,0
+caseA,실리주의,sillijuŭi,실리의,0.7701,1,0
+caseA,실리주의,sillijuŭi,실리있게,0.7692,1,0
+caseA,실리주의,sillijuŭi,실리보장을,0.7668,1,0
+caseA,실리주의,sillijuŭi,실리보장에,0.7578,1,0
+caseA,실리주의,sillijuŭi,실리보장이,0.7545,1,0
+caseA,실리주의,sillijuŭi,범주의,0.7372,0,0
+caseA,실리주의,sillijuŭi,실리보장은,0.7361,1,0
+caseA,실리주의,sillijuŭi,실리와,0.7146,1,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙의,0.9865,1,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙은,0.9852,1,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙이,0.9848,1,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙에,0.9847,1,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙을,0.9769,1,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적분배원칙을,0.9455,0,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배법칙의,0.9451,0,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의로동보수제의,0.9197,0,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적로동보수제를,0.9073,0,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의로동보수제를,0.9071,0,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적로동보수제의,0.9064,0,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적로동보수제는,0.8968,0,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적로동규범과,0.8768,0,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적로동보수제에서,0.8737,0,0
+caseA,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적분배를,0.8729,0,0
+caseA,번수입,pŏnsuip,번수입은,0.9273,1,0
+caseA,번수입,pŏnsuip,번수입이,0.9269,1,0
+caseA,번수입,pŏnsuip,번수입의,0.9152,1,0
+caseA,번수입,pŏnsuip,번수입에,0.9107,1,0
+caseA,번수입,pŏnsuip,번수입을,0.9031,1,0
+caseA,번수입,pŏnsuip,번수입지표를,0.8971,1,0
+caseA,번수입,pŏnsuip,번수입공간을,0.8789,1,0
+caseA,번수입,pŏnsuip,순소득,0.8467,0,0
+caseA,번수입,pŏnsuip,사회순소득지표를,0.8226,0,0
+caseA,번수입,pŏnsuip,번수입분배에서,0.8163,1,0
+caseA,번수입,pŏnsuip,순소득과,0.8058,0,0
+caseA,번수입,pŏnsuip,독립채산제기업소화페축적분배에서,0.8021,0,0
+caseA,번수입,pŏnsuip,판매수입,0.7961,0,0
+caseA,번수입,pŏnsuip,사회순소득계획은,0.7935,0,0
+caseA,번수입,pŏnsuip,판매수입에,0.7934,0,0
+caseA,생활비,saenghwalbi,생활비와,0.9299,1,0
+caseA,생활비,saenghwalbi,생활비는,0.9184,1,0
+caseA,생활비,saenghwalbi,생활비몫을,0.9068,1,0
+caseA,생활비,saenghwalbi,생활비가,0.886,1,0
+caseA,생활비,saenghwalbi,생활비외에,0.8806,1,0
+caseA,생활비,saenghwalbi,생활비의,0.8764,1,0
+caseA,생활비,saenghwalbi,생활비를,0.8743,1,0
+caseA,생활비,saenghwalbi,생활비등급제와,0.8235,1,0
+caseA,생활비,saenghwalbi,생활비기준을,0.8067,1,0
+caseA,생활비,saenghwalbi,생활비등급제에,0.7964,1,0
+caseA,생활비,saenghwalbi,생활비등급제를,0.796,1,0
+caseA,생활비,saenghwalbi,생활비등급제는,0.7927,1,0
+caseA,생활비,saenghwalbi,장려금,0.7868,0,0
+caseA,생활비,saenghwalbi,생활비등급제가,0.7753,1,0
+caseA,생활비,saenghwalbi,장려금은,0.7575,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리,0.9612,1,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리도,0.9412,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리정규화의,0.9372,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리방식을,0.9264,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리와,0.9231,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리운영의,0.9174,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리실천에,0.9173,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리리론은,0.9147,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리리론을,0.9083,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리방법의,0.9078,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리질서와,0.9068,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리의,0.9042,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리방법에,0.903,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리체계와,0.9018,0,0
+caseA,경제관리개선,kyŏngje kwalli kaesŏn,경제관리방식에서,0.9009,0,0

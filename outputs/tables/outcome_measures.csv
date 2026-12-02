@@ -1,0 +1,9 @@
+tier,measure,column,beta_h3,p_h3,n,reverse_min_p
+PRIMARY,breadth: net distinct presence / article,net_presence,0.298,0.0,132,0.195
+PRIMARY,breadth: reform presence only,reform_presence,0.396,0.0,132,0.167
+PRIMARY,breadth: retrench presence only (null),retrench_presence,0.026,0.584,132,0.213
+PRIMARY,"intensity: net rate (pooled, /1k char)",net_rate,0.271,0.006,132,0.119
+PRIMARY,intensity: reform rate (pooled),reform_rate,0.327,0.006,132,0.097
+PRIMARY,"intensity: retrench rate (pooled, null)",retrench_rate,0.04,0.599,132,0.239
+APPENDIX,per-article mean rate (why pooling),net_rate_pa,0.252,0.006,132,0.168
+APPENDIX,net frequency / article (presence>freq),net_freq,0.202,0.009,132,0.06

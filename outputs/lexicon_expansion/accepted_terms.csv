@@ -1,0 +1,33 @@
+term,term_despaced,n_models,models,corpus_docs,reform_docs,reform_lift,already_seeded,example_id,gate1_attest,gate2_discrim,gate3_consensus,decision
+영농설비,영농설비,2,exaone3.5|exaone3.5,8,7,2.72,False,c8608c29aaa48cd3,True,True,True,accept
+로동보수,로동보수,2,exaone3.5|exaone3.5,152,116,2.37,False,02945670208c8629,True,True,True,accept
+지방예산제,지방예산제,2,exaone3.5|exaone3.5,17,13,2.37,False,6fdb2bc67785db30,True,True,True,accept
+순소득,순소득,2,exaone3.5|exaone3.5,232,172,2.3,False,c84bd1e4c3a9c8ab,True,True,True,accept
+가치형태,가치형태,2,exaone3.5|exaone3.5,104,73,2.18,False,78aa308aa1fe6131,True,True,True,accept
+생활비,생활비,2,exaone3.5|exaone3.5,179,125,2.17,False,d41187ed57588835,True,True,True,accept
+화페의 안정성,화페의안정성,2,exaone3.5|exaone3.5,16,11,2.13,False,64d7673f85c4d6a7,True,True,True,accept
+로력일,로력일,2,exaone3.5|exaone3.5,37,25,2.1,False,c885e59883ee8531,True,True,True,accept
+소비품류통,소비품류통,2,exaone3.5|exaone3.5,6,4,2.07,False,02945670208c8629,True,True,True,accept
+대보수,대보수,2,exaone3.5|exaone3.5,50,32,1.99,False,2631d5fc7103d66d,True,True,True,accept
+사회주의경쟁,사회주의경쟁,2,exaone3.5|exaone3.5,25,16,1.99,False,e713bde4255c5846,True,True,True,accept
+사회적분업체계,사회적분업체계,2,exaone3.5|exaone3.5,11,7,1.97,False,8ca7be079c7687f2,True,True,True,accept
+로력조직,로력조직,2,exaone3.5|exaone3.5,61,38,1.93,False,d58ee11826ea0e6d,True,True,True,accept
+정보당수확고,정보당수확고,2,exaone3.5|exaone3.5,28,17,1.88,False,e713bde4255c5846,True,True,True,accept
+작업반,작업반,2,exaone3.5|exaone3.5,155,91,1.82,False,d58ee11826ea0e6d,True,True,True,accept
+로동에 의한 분배,로동에의한분배,2,exaone3.5|exaone3.5,97,57,1.82,False,c9f98f790ba639f8,True,True,True,accept
+전인민적소유,전인민적소유,2,exaone3.5|exaone3.5,123,70,1.77,False,f349a5c627243d35,True,True,True,accept
+과학연구단위,과학연구단위,2,exaone3.5|exaone3.5,14,8,1.77,False,1dbd387ea6ba8569,True,True,True,accept
+수요에 의한 분배,수요에의한분배,2,exaone3.5|exaone3.5,30,17,1.76,False,c9f98f790ba639f8,True,True,True,accept
+협동적소유,협동적소유,2,exaone3.5|exaone3.5,133,75,1.75,False,f349a5c627243d35,True,True,True,accept
+생산계획,생산계획,2,exaone3.5|exaone3.5,200,112,1.74,False,27fbf4dc6f0ed4bc,True,True,True,accept
+협동경리,협동경리,2,exaone3.5|exaone3.5,95,52,1.7,False,6e2835ae443597fc,True,True,True,accept
+창조적적극성,창조적적극성,2,exaone3.5|exaone3.5,195,106,1.69,False,81a434835bc05fed,True,True,True,accept
+경제계산,경제계산,2,exaone3.5|exaone3.5,129,70,1.68,False,d22f32ba4d204dac,True,True,True,accept
+자재보장,자재보장,2,exaone3.5|exaone3.5,102,55,1.67,False,767281db015c417a,True,True,True,accept
+정치적자각,정치적자각,2,exaone3.5|exaone3.5,26,14,1.67,False,81a434835bc05fed,True,True,True,accept
+대중소비품,대중소비품,2,exaone3.5|exaone3.5,26,14,1.67,False,64d7673f85c4d6a7,True,True,True,accept
+축산업,축산업,2,exaone3.5|exaone3.5,53,28,1.64,False,849dc1598427e710,True,True,True,accept
+잠업,잠업,2,exaone3.5|exaone3.5,19,10,1.63,False,849dc1598427e710,True,True,True,accept
+경영전략,경영전략,2,exaone3.5|exaone3.5,123,62,1.56,False,7322fb2825ef1345,True,True,True,accept
+생산단위,생산단위,2,exaone3.5|exaone3.5,346,172,1.54,False,3d630547f0e44026,True,True,True,accept
+영농방법,영농방법,2,exaone3.5|exaone3.5,59,29,1.53,False,e713bde4255c5846,True,True,True,accept

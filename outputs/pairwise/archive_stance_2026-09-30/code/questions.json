@@ -1,0 +1,27 @@
+{
+  "_about": "Stage 6 pairwise question (kjyg-pairwise-v1). Domain input condensed from codebook/reform_definition.md sections 1-3.1; awaiting Peter Ward's sign-off. The framing (a Choice over first/second/equal plus a Noul, both articles in one state) follows the Jev replication of DiGiuseppe & Flynn (jev-replication-2026/config/jev_design.json, Study 1). Jev reads `questions`; the vLLM coder reads `stance` plus `qwen_answer`. Changing any wording changes the questions hash.",
+  "contract": "kjyg-pairwise-v1",
+  "state_template": "1: {article1}\n\n2: {article2}",
+  "article_template": "제목: {title}\n{text}",
+  "stance": "You are an expert on the North Korean economy and on Kyongje Yongu, the DPRK economics journal, which is written in North Korean orthography. Two articles from the journal follow, labelled 1 and 2; each is a title and body, and a long body is cut at a fixed length (marked […]). Decide which article argues more for loosening the classical command economy: moving real economic authority, price-setting, trade decisions or material reward away from centralized plan administration toward enterprises and other units, toward negotiated or supply-and-demand prices, toward earned income and results-based reward, or toward production and supply outside the plan. The journal rarely calls reform reform. It presents it as improving socialist economic management (경제관리개선), as our own style (우리 식), or as operating under the state's central guidance, and that framing does not cancel a real devolution claim. Rank lower an article whose main assertion is that authority must flow from the top down (당의 령도와 국가의 중앙집권적지도 as the claim itself, not a frame around a devolution claim), that defends the unitary state price, detailed central planning or socialist ownership against loosening, or that names reform, liberalization or decentralization only to reject them; such an article ranks below one that takes no position. Articles about the leader, ideology, self-reliance or output campaigns, statistics or accounting method, or the use of science and technology to fix production, without any change in who decides or how prices and rewards form, take no position. Inbound foreign investment, special economic zones and joint ventures are a separate question; do not count them. Judge what each article argues, not its length and not how often words such as 개혁, 실리 or 독립채산제 appear. Do not infer the date or the author.",
+  "questions": {
+    "choice_pairwise": {
+      "type": "choice",
+      "instructions": "{stance}",
+      "criteria": {
+        "first": "Article 1 argues more for loosening the command economy than article 2.",
+        "second": "Article 2 argues more for loosening the command economy than article 1.",
+        "equal": "The two articles take the same stance, or neither argues for or against loosening."
+      }
+    },
+    "noul_pairwise": {
+      "type": "noul",
+      "instructions": "{stance} Does article 1 argue more for loosening the command economy than article 2?",
+      "criteria": {
+        "true": "Article 1 argues more for loosening the command economy than article 2.",
+        "false": "Article 1 argues less for loosening than article 2, or the two take the same stance."
+      }
+    }
+  },
+  "qwen_answer": "Answer with exactly one character: 1 if article 1 argues more for loosening the command economy, 2 if article 2 does. If they seem equal, choose the one you lean towards."
+}

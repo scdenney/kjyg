@@ -1,0 +1,79 @@
+{
+  "n": 392,
+  "model_a": "en",
+  "model_b": "ko",
+  "family_a": "exaone",
+  "family_b": "exaone",
+  "same_family": true,
+  "coverage": {
+    "n_a": 400,
+    "n_b": 400,
+    "n_merged": 400,
+    "n_empty_excluded": 8,
+    "n_scored_both": 392,
+    "dropped_blank": 0,
+    "ids_only_in_a": 0,
+    "ids_only_in_b": 0
+  },
+  "prompt_version_a": "v5-review-13fs",
+  "prompt_version_b": "v5-review-13fs",
+  "agreement": 0.8954,
+  "kappa": 0.8044,
+  "by_decade": {
+    "1980s": {
+      "n": 15,
+      "agreement": 1.0,
+      "kappa": 1.0
+    },
+    "1990s": {
+      "n": 90,
+      "agreement": 0.8778,
+      "kappa": 0.7716
+    },
+    "2000s": {
+      "n": 95,
+      "agreement": 0.9368,
+      "kappa": 0.8674
+    },
+    "2010s": {
+      "n": 178,
+      "agreement": 0.882,
+      "kappa": 0.7762
+    },
+    "2020s": {
+      "n": 14,
+      "agreement": 0.7857,
+      "kappa": 0.65
+    }
+  },
+  "confusion": {
+    "neither": {
+      "neither": 223,
+      "reform": 0,
+      "retrench": 0
+    },
+    "reform": {
+      "neither": 22,
+      "reform": 95,
+      "retrench": 2
+    },
+    "retrench": {
+      "neither": 17,
+      "reform": 0,
+      "retrench": 33
+    }
+  },
+  "dist_a": {
+    "neither": 262,
+    "reform": 95,
+    "retrench": 35
+  },
+  "dist_b": {
+    "neither": 223,
+    "reform": 119,
+    "retrench": 50
+  },
+  "warnings": [
+    "SAME-FAMILY comparison (exaone): agreement measures SHARED bias, not accuracy. Use a cross-family reference (e.g. qwen/llama) for a real check."
+  ]
+}

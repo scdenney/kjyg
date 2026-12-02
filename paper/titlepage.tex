@@ -1,0 +1,57 @@
+% titlepage.tex — standalone non-anonymous title page for journal submission (Governance).
+% Built via `make -C paper titlepage` or `make -C paper submission`.
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{ebgaramond}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{CJKutf8}
+\newcommand{\ko}[1]{\begin{CJK}{UTF8}{mj}#1\end{CJK}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\pagestyle{empty}
+
+\begin{document}
+\singlespacing
+
+\begin{center}
+{\Large\bfseries No Previews in Pyongyang: Reform Discourse and Policy Change in North Korea, 1987--2020\par}
+\vspace{12pt}
+{\large Steven Denney\textsuperscript{1} \qquad Peter Ward\textsuperscript{2}\par}
+\vspace{6pt}
+{\normalsize December 2026\par}
+\end{center}
+
+\vspace{4pt}
+\hrule
+\vspace{8pt}
+
+\small
+\textbf{Author affiliations and contact}\\
+\textsuperscript{1}Assistant Professor, Leiden University (\href{mailto:s.c.denney@hum.leidenuniv.nl}{s.c.denney@hum.leidenuniv.nl})\\
+\textsuperscript{2}Research Fellow, Sejong Institute (\href{mailto:pward89@sejong.org}{pward89@sejong.org})
+
+\textbf{Manuscript details}\\
+Word count: 8,712 words for main text, tables, and exhibit notes excluding references (8,840 including abstract; 10,505 including references). Abstract: 128 words. Figures: 6. Tables: 2. Accompanying anonymized files: main manuscript (31 pages) and Supplementary Information (29 pages).
+
+\textbf{Abstract}\\
+How are propaganda outlets used in the policy process of a closed autocracy? Beyond persuasion and intimidation, they can transmit policy information to those who implement it, writing about decisions before or after they are taken. We test this with every article in North Korea's main economics journal, \emph{Ky\u{o}ngje Y\u{o}ngu} (\ko{경제연구}), 1987--2020 ($N = 3{,}136$), matched to dated economic-policy measures. We find that reform vocabulary rises within the year after a domestic policy reform measure, and we detect no rise before one. We detect none after external opening or retrenchment, and the rise comes after the two broadest packages, of 2002 and 2014. The evidence indicates that the journal's reform discourse follows policy rather than preceding it, concentrating on explaining and justifying broad domestic marketization packages.
+
+\textbf{Keywords:} propaganda; policy information; North Korea; authoritarian politics; text as data; local projections
+
+\textbf{Data availability}\\
+The open corpus, including the extracted text of the 2026 supplement from library holdings, is available in Denney (2026; \url{https://github.com/scdenney/nlp_corpora}), and original archival scans are not redistributed. The replication code, stored language-model outputs and derived data are available at \url{https://github.com/scdenney/kjyg} (\texttt{REPRODUCE.md}).
+
+\textbf{Ethics, funding and conflicts of interest}\\
+The study uses published texts only and involves no human participants. The authors received no specific funding for this work and declare no conflicts of interest.
+
+\textbf{Use of language models}\\
+Language models were used as research instruments as described in the Methods and SI Sections~S1, S2 and~S7 to~S9. Claude (Anthropic) was used to write analysis code, and the authors checked all code, numbers and text.
+
+\end{document}

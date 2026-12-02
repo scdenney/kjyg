@@ -1,0 +1,16 @@
+,coder,p_justify,p_define,p_prescribe,p_mobilize,p_other
+p_justify,jev,1.0,-0.109,0.417,0.298,-0.448
+p_define,jev,-0.109,1.0,-0.163,-0.389,-0.352
+p_prescribe,jev,0.417,-0.163,1.0,0.274,-0.342
+p_mobilize,jev,0.298,-0.389,0.274,1.0,-0.167
+p_other,jev,-0.448,-0.352,-0.342,-0.167,1.0
+p_justify,vllm,1.0,-0.088,0.365,0.231,-0.431
+p_define,vllm,-0.088,1.0,-0.149,-0.264,-0.18
+p_prescribe,vllm,0.365,-0.149,1.0,0.417,-0.271
+p_mobilize,vllm,0.231,-0.264,0.417,1.0,-0.142
+p_other,vllm,-0.431,-0.18,-0.271,-0.142,1.0
+p_justify,sonnet,1.0,-0.208,0.116,0.124,-0.441
+p_define,sonnet,-0.208,1.0,-0.104,-0.363,-0.445
+p_prescribe,sonnet,0.116,-0.104,1.0,0.145,-0.437
+p_mobilize,sonnet,0.124,-0.363,0.145,1.0,-0.27
+p_other,sonnet,-0.441,-0.445,-0.437,-0.27,1.0

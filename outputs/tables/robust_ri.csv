@@ -1,0 +1,9 @@
+scheme,test,stat,p,draws
+random placement,"beta_3, two-sided",0.29822173537479063,0.010994502748625687,2000
+random placement,"beta_3, one-sided (positive)",0.29822173537479063,0.0029985007496251873,2000
+random placement,"window max |t| (h=1-4), two-sided",4.165283658445465,0.050974512743628186,2000
+random placement,"window max t (h=1-4), one-sided",4.165283658445465,0.029985007496251874,2000
+circular shift,"beta_3, two-sided",0.29822173537479063,0.007352941176470588,135
+circular shift,"beta_3, one-sided (positive)",0.29822173537479063,0.007352941176470588,135
+circular shift,"window max |t| (h=1-4), two-sided",4.165283658445465,0.051470588235294115,135
+circular shift,"window max t (h=1-4), one-sided",4.165283658445465,0.051470588235294115,135

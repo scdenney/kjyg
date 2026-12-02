@@ -1,0 +1,78 @@
+{
+  "n_labelled": 3035,
+  "parse_error_rate": 0.0003,
+  "oov_rate": 0.0003,
+  "reform_class_dist": {
+    "neither": 2356,
+    "reform": 405,
+    "retrench": 273,
+    "": 1
+  },
+  "reform_class_share": {
+    "neither": 0.7763,
+    "reform": 0.1334,
+    "retrench": 0.09,
+    "": 0.0003
+  },
+  "external_opening_n": 337,
+  "sector_dist": {
+    "general": 2487,
+    "industry": 236,
+    "agriculture": 164,
+    "services": 127,
+    "": 21
+  },
+  "confidence_dist": {
+    "high": 2947,
+    "low": 82,
+    "medium": 5,
+    "": 1
+  },
+  "subtype_counts": {
+    "incentives_distribution": 332,
+    "enterprise_autonomy": 165,
+    "finance_banking": 96,
+    "other": 30,
+    "price_marketization": 27,
+    "trade_decentralization": 5
+  },
+  "reform_share_by_decade": {
+    "1980s": 0.1724,
+    "1990s": 0.1421,
+    "2000s": 0.1071,
+    "2010s": 0.1318,
+    "2020s": 0.2589
+  },
+  "net_reform_by_decade": {
+    "1980s": 0.0862,
+    "1990s": -0.0068,
+    "2000s": -0.0308,
+    "2010s": 0.089,
+    "2020s": 0.2321
+  },
+  "baseline_n": 3035,
+  "baseline_agreement": 0.5288,
+  "baseline_kappa": 0.1775,
+  "baseline_confusion": {
+    "neither": {
+      "": 1,
+      "neither": 1233,
+      "reform": 104,
+      "retrench": 70
+    },
+    "reform": {
+      "": 0,
+      "neither": 918,
+      "reform": 281,
+      "retrench": 112
+    },
+    "retrench": {
+      "": 0,
+      "neither": 205,
+      "reform": 20,
+      "retrench": 91
+    }
+  },
+  "reform_binary_agreement": 0.6198,
+  "reform_binary_kappa": 0.1553
+}

@@ -1,0 +1,109 @@
+definition,era,theme,label,n_set,n,share
+main,all,1,State guidance and enterprise independence,2310,181,0.07835497835497836
+main,all,2,Pay according to work,2310,338,0.14632034632034632
+main,all,3,Workers as masters of management,2310,214,0.09264069264069263
+main,all,4,Leaders' instructions on economic management,2310,283,0.12251082251082251
+main,all,5,"Prices, costs and value",2310,255,0.11038961038961038
+main,all,6,Combined enterprises and two-tier accounting,2310,130,0.05627705627705628
+main,all,7,Farm accounting and ownership forms,2310,201,0.08701298701298701
+main,all,8,Enterprise funds and materials,2310,490,0.21212121212121213
+main,all,9,Enterprise responsibility management system,2310,218,0.09437229437229437
+main,KIS,1,State guidance and enterprise independence,667,67,0.10044977511244378
+main,KIS,2,Pay according to work,667,89,0.13343328335832083
+main,KIS,3,Workers as masters of management,667,66,0.09895052473763119
+main,KIS,4,Leaders' instructions on economic management,667,60,0.08995502248875563
+main,KIS,5,"Prices, costs and value",667,77,0.11544227886056972
+main,KIS,6,Combined enterprises and two-tier accounting,667,99,0.14842578710644677
+main,KIS,7,Farm accounting and ownership forms,667,75,0.11244377811094453
+main,KIS,8,Enterprise funds and materials,667,133,0.19940029985007496
+main,KIS,9,Enterprise responsibility management system,667,1,0.0014992503748125937
+main,KJI,1,State guidance and enterprise independence,878,79,0.08997722095671981
+main,KJI,2,Pay according to work,878,158,0.17995444191343962
+main,KJI,3,Workers as masters of management,878,47,0.05353075170842825
+main,KJI,4,Leaders' instructions on economic management,878,121,0.1378132118451025
+main,KJI,5,"Prices, costs and value",878,76,0.08656036446469248
+main,KJI,6,Combined enterprises and two-tier accounting,878,30,0.03416856492027335
+main,KJI,7,Farm accounting and ownership forms,878,118,0.13439635535307518
+main,KJI,8,Enterprise funds and materials,878,243,0.2767653758542141
+main,KJI,9,Enterprise responsibility management system,878,6,0.00683371298405467
+main,KJU,1,State guidance and enterprise independence,765,35,0.0457516339869281
+main,KJU,2,Pay according to work,765,91,0.11895424836601307
+main,KJU,3,Workers as masters of management,765,101,0.13202614379084968
+main,KJU,4,Leaders' instructions on economic management,765,102,0.13333333333333333
+main,KJU,5,"Prices, costs and value",765,102,0.13333333333333333
+main,KJU,6,Combined enterprises and two-tier accounting,765,1,0.00130718954248366
+main,KJU,7,Farm accounting and ownership forms,765,8,0.01045751633986928
+main,KJU,8,Enterprise funds and materials,765,114,0.14901960784313725
+main,KJU,9,Enterprise responsibility management system,765,211,0.2758169934640523
+v2,all,1,State guidance and enterprise independence,663,67,0.10105580693815988
+v2,all,2,Pay according to work,663,20,0.030165912518853696
+v2,all,3,Workers as masters of management,663,75,0.11312217194570136
+v2,all,4,Leaders' instructions on economic management,663,66,0.09954751131221719
+v2,all,5,"Prices, costs and value",663,78,0.11764705882352941
+v2,all,6,Combined enterprises and two-tier accounting,663,47,0.07088989441930618
+v2,all,7,Farm accounting and ownership forms,663,75,0.11312217194570136
+v2,all,8,Enterprise funds and materials,663,136,0.20512820512820512
+v2,all,9,Enterprise responsibility management system,663,99,0.1493212669683258
+v2,KIS,1,State guidance and enterprise independence,181,35,0.19337016574585636
+v2,KIS,2,Pay according to work,181,4,0.022099447513812154
+v2,KIS,3,Workers as masters of management,181,22,0.12154696132596685
+v2,KIS,4,Leaders' instructions on economic management,181,13,0.0718232044198895
+v2,KIS,5,"Prices, costs and value",181,21,0.11602209944751381
+v2,KIS,6,Combined enterprises and two-tier accounting,181,33,0.18232044198895028
+v2,KIS,7,Farm accounting and ownership forms,181,19,0.10497237569060773
+v2,KIS,8,Enterprise funds and materials,181,34,0.1878453038674033
+v2,KIS,9,Enterprise responsibility management system,181,0,0.0
+v2,KJI,1,State guidance and enterprise independence,232,24,0.10344827586206896
+v2,KJI,2,Pay according to work,232,9,0.03879310344827586
+v2,KJI,3,Workers as masters of management,232,18,0.07758620689655173
+v2,KJI,4,Leaders' instructions on economic management,232,30,0.12931034482758622
+v2,KJI,5,"Prices, costs and value",232,21,0.09051724137931035
+v2,KJI,6,Combined enterprises and two-tier accounting,232,14,0.0603448275862069
+v2,KJI,7,Farm accounting and ownership forms,232,49,0.21120689655172414
+v2,KJI,8,Enterprise funds and materials,232,65,0.2801724137931034
+v2,KJI,9,Enterprise responsibility management system,232,2,0.008620689655172414
+v2,KJU,1,State guidance and enterprise independence,250,8,0.032
+v2,KJU,2,Pay according to work,250,7,0.028
+v2,KJU,3,Workers as masters of management,250,35,0.14
+v2,KJU,4,Leaders' instructions on economic management,250,23,0.092
+v2,KJU,5,"Prices, costs and value",250,36,0.144
+v2,KJU,6,Combined enterprises and two-tier accounting,250,0,0.0
+v2,KJU,7,Farm accounting and ownership forms,250,7,0.028
+v2,KJU,8,Enterprise funds and materials,250,37,0.148
+v2,KJU,9,Enterprise responsibility management system,250,97,0.388
+v3,all,1,State guidance and enterprise independence,2995,239,0.07979966611018365
+v3,all,2,Pay according to work,2995,435,0.14524207011686144
+v3,all,3,Workers as masters of management,2995,250,0.08347245409015025
+v3,all,4,Leaders' instructions on economic management,2995,258,0.08614357262103506
+v3,all,5,"Prices, costs and value",2995,470,0.15692821368948248
+v3,all,6,Combined enterprises and two-tier accounting,2995,146,0.04874791318864775
+v3,all,7,Farm accounting and ownership forms,2995,214,0.07145242070116861
+v3,all,8,Enterprise funds and materials,2995,739,0.24674457429048413
+v3,all,9,Enterprise responsibility management system,2995,244,0.08146911519198664
+v3,KIS,1,State guidance and enterprise independence,808,76,0.09405940594059406
+v3,KIS,2,Pay according to work,808,133,0.1646039603960396
+v3,KIS,3,Workers as masters of management,808,79,0.09777227722772278
+v3,KIS,4,Leaders' instructions on economic management,808,52,0.06435643564356436
+v3,KIS,5,"Prices, costs and value",808,110,0.13613861386138615
+v3,KIS,6,Combined enterprises and two-tier accounting,808,103,0.12747524752475248
+v3,KIS,7,Farm accounting and ownership forms,808,72,0.0891089108910891
+v3,KIS,8,Enterprise funds and materials,808,183,0.2264851485148515
+v3,KIS,9,Enterprise responsibility management system,808,0,0.0
+v3,KJI,1,State guidance and enterprise independence,1191,104,0.0873215785054576
+v3,KJI,2,Pay according to work,1191,180,0.15113350125944586
+v3,KJI,3,Workers as masters of management,1191,62,0.052057094878253565
+v3,KJI,4,Leaders' instructions on economic management,1191,119,0.09991603694374475
+v3,KJI,5,"Prices, costs and value",1191,177,0.1486146095717884
+v3,KJI,6,Combined enterprises and two-tier accounting,1191,38,0.03190596137699412
+v3,KJI,7,Farm accounting and ownership forms,1191,130,0.109151973131822
+v3,KJI,8,Enterprise funds and materials,1191,376,0.3157010915197313
+v3,KJI,9,Enterprise responsibility management system,1191,5,0.0041981528127623844
+v3,KJU,1,State guidance and enterprise independence,996,59,0.05923694779116466
+v3,KJU,2,Pay according to work,996,122,0.12248995983935743
+v3,KJU,3,Workers as masters of management,996,109,0.10943775100401607
+v3,KJU,4,Leaders' instructions on economic management,996,87,0.08734939759036145
+v3,KJU,5,"Prices, costs and value",996,183,0.18373493975903615
+v3,KJU,6,Combined enterprises and two-tier accounting,996,5,0.0050200803212851405
+v3,KJU,7,Farm accounting and ownership forms,996,12,0.012048192771084338
+v3,KJU,8,Enterprise funds and materials,996,180,0.18072289156626506
+v3,KJU,9,Enterprise responsibility management system,996,239,0.2399598393574297

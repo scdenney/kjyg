@@ -1,0 +1,27 @@
+{
+  "_about": "Stage 6 pairwise question (kjyg-pairwise-v2, 2026-09-30): how much an article DISCUSSES domestic economic-management reform, the construct the paper measures (Methods: how much reform vocabulary the journal prints; the policy-information argument). Replaces v1 (net reform stance), archived in outputs/pairwise/archive_stance_2026-09-30/. Scope condensed from codebook/reform_definition.md sections 1-3.1; a domain input awaiting Peter Ward's sign-off. The framing (a Choice over first/second/equal plus a Noul, both articles in one state) follows the Jev replication of DiGiuseppe & Flynn (jev-replication-2026/config/jev_design.json, Study 1). Jev reads `questions`; the vLLM coder reads `construct` plus `qwen_answer`. Changing any wording changes the questions hash.",
+  "contract": "kjyg-pairwise-v2",
+  "state_template": "1: {article1}\n\n2: {article2}",
+  "article_template": "제목: {title}\n{text}",
+  "construct": "You are an expert on the North Korean economy and on Kyongje Yongu, the DPRK economics journal, which is written in North Korean orthography. Two articles from the journal follow, labelled 1 and 2; each is a title and body, and a long body is cut at a fixed length (marked […]). Decide which article contains more discussion of reform in domestic economic management: measures that move real economic authority, price-setting, trade decisions or material reward away from centralized plan administration, toward enterprises and other units, toward negotiated or supply-and-demand prices, toward earned income and results-based reward, or toward production and supply outside the plan. Count content that describes, explains, defines, justifies, or instructs how to apply such measures, whatever its tone. The journal rarely calls reform reform. It presents it as improving socialist economic management (경제관리개선), as our own style (우리 식), or as operating under the state's central guidance, and such content counts. Do not count: praise of the leader or ideology without such content; self-reliance or output campaigns; statistics or accounting method; the use of science and technology to fix production without any change in who decides or how prices and rewards form; criticism of capitalist economies; content that rejects such measures or defends central planning against them; inbound foreign investment, special economic zones and joint ventures. Judge how much of each article is about these measures, not the length of the article and not how often particular words appear. Do not infer the date or the author.",
+  "questions": {
+    "choice_pairwise": {
+      "type": "choice",
+      "instructions": "{construct}",
+      "criteria": {
+        "first": "Article 1 contains more discussion of domestic economic-management reform than article 2.",
+        "second": "Article 2 contains more discussion of domestic economic-management reform than article 1.",
+        "equal": "The two contain about the same amount, or neither discusses it."
+      }
+    },
+    "noul_pairwise": {
+      "type": "noul",
+      "instructions": "{construct} Does article 1 contain more discussion of domestic economic-management reform than article 2?",
+      "criteria": {
+        "true": "Article 1 contains more discussion of domestic economic-management reform than article 2.",
+        "false": "Article 1 contains less such discussion than article 2, or about the same amount."
+      }
+    }
+  },
+  "qwen_answer": "Answer with exactly one character: 1 if article 1 contains more discussion of domestic economic-management reform, 2 if article 2 does. If they seem equal, choose the one you lean towards."
+}

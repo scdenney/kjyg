@@ -1,0 +1,25 @@
+﻿scope,group,label,hits,tokens,share_breadth,share_intensity
+caseA,enterprise_autonomy,Enterprise autonomy,2,5,0.0233,0.0073
+caseA,price_marketization,Price / marketization,10,13,0.1163,0.0191
+caseA,incentives_distribution,Incentives / distribution,61,609,0.7093,0.893
+caseA,finance_banking,Finance / banking,7,30,0.0814,0.044
+caseA,trade_decentralization,Trade decentralization,2,5,0.0233,0.0073
+caseA,other,Other reform,4,20,0.0465,0.0293
+caseB,enterprise_autonomy,Enterprise autonomy,10,28,0.1064,0.0675
+caseB,price_marketization,Price / marketization,14,34,0.1489,0.0819
+caseB,incentives_distribution,Incentives / distribution,58,317,0.617,0.7639
+caseB,finance_banking,Finance / banking,9,30,0.0957,0.0723
+caseB,trade_decentralization,Trade decentralization,2,2,0.0213,0.0048
+caseB,other,Other reform,1,4,0.0106,0.0096
+caseC,enterprise_autonomy,Enterprise autonomy,2,2,0.027,0.0037
+caseC,price_marketization,Price / marketization,15,25,0.2027,0.0466
+caseC,incentives_distribution,Incentives / distribution,47,403,0.6351,0.7505
+caseC,finance_banking,Finance / banking,5,84,0.0676,0.1564
+caseC,trade_decentralization,Trade decentralization,2,4,0.027,0.0074
+caseC,other,Other reform,3,19,0.0405,0.0354
+aggregate,enterprise_autonomy,Enterprise autonomy,19,43,0.05,0.0217
+aggregate,price_marketization,Price / marketization,79,350,0.2079,0.1766
+aggregate,incentives_distribution,Incentives / distribution,234,1393,0.6158,0.7028
+aggregate,finance_banking,Finance / banking,33,157,0.0868,0.0792
+aggregate,trade_decentralization,Trade decentralization,8,13,0.0211,0.0066
+aggregate,other,Other reform,7,26,0.0184,0.0131

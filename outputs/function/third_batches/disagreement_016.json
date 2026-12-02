@@ -1,0 +1,282 @@
+{
+ "6d55297a216eb077_008": {
+  "justify": 0.2,
+  "define": 0.6,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.3
+ },
+ "6af8b3f4d46079e9_007": {
+  "justify": 0.1,
+  "define": 0.15,
+  "prescribe": 0.1,
+  "mobilize": 0.75,
+  "other": 0.1
+ },
+ "31b1952ce997eca1_020": {
+  "justify": 0.15,
+  "define": 0.5,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.35
+ },
+ "1c84400baa12d3dc_015": {
+  "justify": 0.3,
+  "define": 0.05,
+  "prescribe": 0.05,
+  "mobilize": 0.7,
+  "other": 0.15
+ },
+ "c477d6ca453ac108_015": {
+  "justify": 0.25,
+  "define": 0.45,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.35
+ },
+ "8d380693038d2f27_012": {
+  "justify": 0.55,
+  "define": 0.3,
+  "prescribe": 0.05,
+  "mobilize": 0.05,
+  "other": 0.2
+ },
+ "2512ed21b8bbc356_012": {
+  "justify": 0.3,
+  "define": 0.3,
+  "prescribe": 0.5,
+  "mobilize": 0.1,
+  "other": 0.15
+ },
+ "37ee44b251f1c9ac_010": {
+  "justify": 0.6,
+  "define": 0.15,
+  "prescribe": 0.05,
+  "mobilize": 0.1,
+  "other": 0.2
+ },
+ "8f056559416a2f56_004": {
+  "justify": 0.25,
+  "define": 0.1,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.65
+ },
+ "650f85351e6e9f46_012": {
+  "justify": 0.55,
+  "define": 0.2,
+  "prescribe": 0.02,
+  "mobilize": 0.05,
+  "other": 0.25
+ },
+ "346cdaa4b9890e77_003": {
+  "justify": 0.35,
+  "define": 0.5,
+  "prescribe": 0.2,
+  "mobilize": 0.02,
+  "other": 0.15
+ },
+ "6a7f4e7223e2cfe5_014": {
+  "justify": 0.35,
+  "define": 0.05,
+  "prescribe": 0.05,
+  "mobilize": 0.65,
+  "other": 0.15
+ },
+ "8122ad383a76d7aa_024": {
+  "justify": 0.15,
+  "define": 0.35,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.5
+ },
+ "a70a60f30126d01d_014": {
+  "justify": 0.25,
+  "define": 0.5,
+  "prescribe": 0.25,
+  "mobilize": 0.2,
+  "other": 0.2
+ },
+ "1e56e7bd4fb5119b_001": {
+  "justify": 0.1,
+  "define": 0.75,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.15
+ },
+ "714d4c9883b04ff0_020": {
+  "justify": 0.15,
+  "define": 0.05,
+  "prescribe": 0.05,
+  "mobilize": 0.02,
+  "other": 0.75
+ },
+ "35b7dd7d6e2d7bed_005": {
+  "justify": 0.2,
+  "define": 0.25,
+  "prescribe": 0.55,
+  "mobilize": 0.1,
+  "other": 0.15
+ },
+ "49e69ce26b852f66_010": {
+  "justify": 0.5,
+  "define": 0.2,
+  "prescribe": 0.05,
+  "mobilize": 0.02,
+  "other": 0.3
+ },
+ "3d118c2bc25110e3_020": {
+  "justify": 0.1,
+  "define": 0.05,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.8
+ },
+ "6e60b0cef82ba30c_030": {
+  "justify": 0.15,
+  "define": 0.5,
+  "prescribe": 0.02,
+  "mobilize": 0.1,
+  "other": 0.35
+ },
+ "eadc03c5f677f7ae_014": {
+  "justify": 0.3,
+  "define": 0.55,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.25
+ },
+ "0ffc8fc31aeee717_027": {
+  "justify": 0.2,
+  "define": 0.45,
+  "prescribe": 0.3,
+  "mobilize": 0.15,
+  "other": 0.15
+ },
+ "138b0fb66901c41e_013": {
+  "justify": 0.15,
+  "define": 0.1,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.75
+ },
+ "f199d6cf1a7b43ac_007": {
+  "justify": 0.3,
+  "define": 0.4,
+  "prescribe": 0.05,
+  "mobilize": 0.02,
+  "other": 0.35
+ },
+ "36fee395a01e5552_013": {
+  "justify": 0.15,
+  "define": 0.1,
+  "prescribe": 0.05,
+  "mobilize": 0.55,
+  "other": 0.35
+ },
+ "bf3408b56cc06a67_004": {
+  "justify": 0.35,
+  "define": 0.45,
+  "prescribe": 0.1,
+  "mobilize": 0.05,
+  "other": 0.25
+ },
+ "5c1a768f441a7c6a_005": {
+  "justify": 0.3,
+  "define": 0.4,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.35
+ },
+ "79555a2091c9650b_018": {
+  "justify": 0.15,
+  "define": 0.05,
+  "prescribe": 0.05,
+  "mobilize": 0.6,
+  "other": 0.3
+ },
+ "27fa8941cbfbfb2a_000": {
+  "justify": 0.15,
+  "define": 0.45,
+  "prescribe": 0.55,
+  "mobilize": 0.3,
+  "other": 0.15
+ },
+ "7e4118c18e2f6393_000": {
+  "justify": 0.15,
+  "define": 0.1,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.75
+ },
+ "b00cb07fb08d172c_012": {
+  "justify": 0.1,
+  "define": 0.05,
+  "prescribe": 0.02,
+  "mobilize": 0.6,
+  "other": 0.35
+ },
+ "d3896628d8909dfa_004": {
+  "justify": 0.45,
+  "define": 0.25,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.35
+ },
+ "63a76a406315793d_013": {
+  "justify": 0.2,
+  "define": 0.45,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.4
+ },
+ "a364464f1f3fc5b3_023": {
+  "justify": 0.55,
+  "define": 0.1,
+  "prescribe": 0.05,
+  "mobilize": 0.6,
+  "other": 0.15
+ },
+ "e85bb0bd6d8aad97_001": {
+  "justify": 0.3,
+  "define": 0.4,
+  "prescribe": 0.35,
+  "mobilize": 0.05,
+  "other": 0.2
+ },
+ "1fdadac7f8802bc2_000": {
+  "justify": 0.55,
+  "define": 0.15,
+  "prescribe": 0.05,
+  "mobilize": 0.02,
+  "other": 0.3
+ },
+ "c450873dc7a2a1f8_017": {
+  "justify": 0.35,
+  "define": 0.45,
+  "prescribe": 0.02,
+  "mobilize": 0.02,
+  "other": 0.3
+ },
+ "a39695b5fb3f92d0_010": {
+  "justify": 0.4,
+  "define": 0.15,
+  "prescribe": 0.5,
+  "mobilize": 0.15,
+  "other": 0.15
+ },
+ "ba60d7f51cf9c604_009": {
+  "justify": 0.15,
+  "define": 0.6,
+  "prescribe": 0.1,
+  "mobilize": 0.02,
+  "other": 0.25
+ },
+ "f81e97130206682a_007": {
+  "justify": 0.35,
+  "define": 0.15,
+  "prescribe": 0.55,
+  "mobilize": 0.5,
+  "other": 0.1
+ }
+}

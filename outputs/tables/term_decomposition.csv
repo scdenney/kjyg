@@ -1,0 +1,163 @@
+outcome,h,part,quarter,contribution
+count,3,실리 family,1993-12,0.0
+count,3,실리 family,1996,0.0
+count,3,실리 family,1998-09,0.007156421460878698
+count,3,실리 family,2001-10,0.039633401515735654
+count,3,실리 family,2002-07,0.14753301454600862
+count,3,실리 family,2003-03,0.049557353764287625
+count,3,실리 family,2012-06,0.03912404609599415
+count,3,실리 family,2014 + 2014-05,0.18972699832267956
+count,3,실리 family,all other quarters,-0.23211501544330787
+count,3,group: enterprise_autonomy,1993-12,0.0
+count,3,group: enterprise_autonomy,1996,0.009503295193865878
+count,3,group: enterprise_autonomy,1998-09,0.0
+count,3,group: enterprise_autonomy,2001-10,0.0
+count,3,group: enterprise_autonomy,2002-07,0.0
+count,3,group: enterprise_autonomy,2003-03,0.0
+count,3,group: enterprise_autonomy,2012-06,0.00652067434933236
+count,3,group: enterprise_autonomy,2014 + 2014-05,0.04743174958066989
+count,3,group: enterprise_autonomy,all other quarters,-0.09319985945754691
+count,3,group: finance_banking,1993-12,0.0
+count,3,group: finance_banking,1996,0.0
+count,3,group: finance_banking,1998-09,0.003578210730439349
+count,3,group: finance_banking,2001-10,0.006605566919289276
+count,3,group: finance_banking,2002-07,0.008678412620353447
+count,3,group: finance_banking,2003-03,0.005506372640476402
+count,3,group: finance_banking,2012-06,0.00652067434933236
+count,3,group: finance_banking,2014 + 2014-05,0.04743174958066989
+count,3,group: finance_banking,all other quarters,-0.07211877753341574
+count,3,group: incentives_distribution,1993-12,0.017358856503965594
+count,3,group: incentives_distribution,1996,0.003167765064621959
+count,3,group: incentives_distribution,1998-09,0.014312842921757395
+count,3,group: incentives_distribution,2001-10,0.026422267677157104
+count,3,group: incentives_distribution,2002-07,0.08678412620353448
+count,3,group: incentives_distribution,2003-03,0.011012745280952804
+count,3,group: incentives_distribution,2012-06,0.016301685873330897
+count,3,group: incentives_distribution,2014 + 2014-05,0.05691809949680386
+count,3,group: incentives_distribution,all other quarters,-0.18770226978083945
+count,3,group: other,1993-12,0.0
+count,3,group: other,1996,0.0
+count,3,group: other,1998-09,0.0
+count,3,group: other,2001-10,0.0
+count,3,group: other,2002-07,0.017356825240706895
+count,3,group: other,2003-03,0.0
+count,3,group: other,2012-06,0.0
+count,3,group: other,2014 + 2014-05,0.0
+count,3,group: other,all other quarters,-0.0054535117277105805
+count,3,group: price_marketization,1993-12,0.021698570629956993
+count,3,group: price_marketization,1996,0.03167765064621959
+count,3,group: price_marketization,1998-09,0.014312842921757395
+count,3,group: price_marketization,2001-10,0.019816700757867827
+count,3,group: price_marketization,2002-07,0.04339206310176724
+count,3,group: price_marketization,2003-03,0.022025490561905607
+count,3,group: price_marketization,2012-06,0.032603371746661794
+count,3,group: price_marketization,2014 + 2014-05,0.06640444941293784
+count,3,group: price_marketization,all other quarters,-0.21404135154942938
+count,3,group: trade_decentralization,1993-12,0.0
+count,3,group: trade_decentralization,1996,0.0
+count,3,group: trade_decentralization,1998-09,0.0
+count,3,group: trade_decentralization,2001-10,0.0
+count,3,group: trade_decentralization,2002-07,0.008678412620353447
+count,3,group: trade_decentralization,2003-03,0.005506372640476402
+count,3,group: trade_decentralization,2012-06,0.00326033717466618
+count,3,group: trade_decentralization,2014 + 2014-05,0.0
+count,3,group: trade_decentralization,all other quarters,-0.010789641448742004
+count,3,retrenchment markers,1993-12,-0.030377998881939795
+count,3,retrenchment markers,1996,-0.028509885581597633
+count,3,retrenchment markers,1998-09,-0.01789105365219674
+count,3,retrenchment markers,2001-10,-0.033027834596446384
+count,3,retrenchment markers,2002-07,-0.08678412620353448
+count,3,retrenchment markers,2003-03,-0.03854460848333482
+count,3,retrenchment markers,2012-06,-0.019562023047997076
+count,3,retrenchment markers,2014 + 2014-05,-0.06640444941293784
+count,3,retrenchment markers,all other quarters,0.3012247240283567
+count,5,실리 family,1993-12,0.004637757252658092
+count,5,실리 family,1996,0.0
+count,5,실리 family,1998-09,0.0094499331823842
+count,5,실리 family,2001-10,0.061211033131053576
+count,5,실리 family,2002-07,0.07818988226132093
+count,5,실리 family,2003-03,0.028897511183368568
+count,5,실리 family,2012-06,0.02211305151310665
+count,5,실리 family,2014 + 2014-05,0.04602399076847133
+count,5,실리 family,all other quarters,-0.25399048714566913
+count,5,group: enterprise_autonomy,1993-12,0.004637757252658092
+count,5,group: enterprise_autonomy,1996,0.0
+count,5,group: enterprise_autonomy,1998-09,0.0
+count,5,group: enterprise_autonomy,2001-10,0.0
+count,5,group: enterprise_autonomy,2002-07,0.0
+count,5,group: enterprise_autonomy,2003-03,0.0
+count,5,group: enterprise_autonomy,2012-06,0.0
+count,5,group: enterprise_autonomy,2014 + 2014-05,0.04602399076847133
+count,5,group: enterprise_autonomy,all other quarters,-0.09975069541048635
+count,5,group: finance_banking,1993-12,0.004637757252658092
+count,5,group: finance_banking,1996,0.006391356442901121
+count,5,group: finance_banking,1998-09,0.0062999554549228
+count,5,group: finance_banking,2001-10,0.020403677710351193
+count,5,group: finance_banking,2002-07,0.008687764695702324
+count,5,group: finance_banking,2003-03,0.005779502236673714
+count,5,group: finance_banking,2012-06,0.01263602943606094
+count,5,group: finance_banking,2014 + 2014-05,0.0
+count,5,group: finance_banking,all other quarters,-0.06782010018254561
+count,5,group: incentives_distribution,1993-12,0.04637757252658092
+count,5,group: incentives_distribution,1996,0.009587034664351683
+count,5,group: incentives_distribution,1998-09,0.0283497995471526
+count,5,group: incentives_distribution,2001-10,0.030605516565526788
+count,5,group: incentives_distribution,2002-07,0.01737552939140465
+count,5,group: incentives_distribution,2003-03,0.034677013420042285
+count,5,group: incentives_distribution,2012-06,0.02527205887212188
+count,5,group: incentives_distribution,2014 + 2014-05,0.027614394461082797
+count,5,group: incentives_distribution,all other quarters,-0.18453597596279747
+count,5,group: other,1993-12,0.0
+count,5,group: other,1996,0.0
+count,5,group: other,1998-09,0.0
+count,5,group: other,2001-10,0.005100919427587798
+count,5,group: other,2002-07,0.0
+count,5,group: other,2003-03,0.0
+count,5,group: other,2012-06,0.0
+count,5,group: other,2014 + 2014-05,0.0
+count,5,group: other,all other quarters,-0.009020013376495382
+count,5,group: price_marketization,1993-12,0.04173981527392283
+count,5,group: price_marketization,1996,0.015978391107252802
+count,5,group: price_marketization,1998-09,0.0125999109098456
+count,5,group: price_marketization,2001-10,0.015302758282763394
+count,5,group: price_marketization,2002-07,0.0347510587828093
+count,5,group: price_marketization,2003-03,0.017338506710021143
+count,5,group: price_marketization,2012-06,0.018954044154091413
+count,5,group: price_marketization,2014 + 2014-05,0.018409596307388528
+count,5,group: price_marketization,all other quarters,-0.21680688819054447
+count,5,group: trade_decentralization,1993-12,0.0
+count,5,group: trade_decentralization,1996,0.0
+count,5,group: trade_decentralization,1998-09,0.0
+count,5,group: trade_decentralization,2001-10,0.005100919427587798
+count,5,group: trade_decentralization,2002-07,0.008687764695702324
+count,5,group: trade_decentralization,2003-03,0.005779502236673714
+count,5,group: trade_decentralization,2012-06,0.0
+count,5,group: trade_decentralization,2014 + 2014-05,0.0
+count,5,group: trade_decentralization,all other quarters,-0.008861819110194857
+count,5,retrenchment markers,1993-12,-0.051015329779239005
+count,5,retrenchment markers,1996,-0.012782712885802242
+count,5,retrenchment markers,1998-09,-0.044099688184459605
+count,5,retrenchment markers,2001-10,-0.02550459713793899
+count,5,retrenchment markers,2002-07,-0.06081435286991628
+count,5,retrenchment markers,2003-03,-0.046236017893389714
+count,5,retrenchment markers,2012-06,-0.009477022077045706
+count,5,retrenchment markers,2014 + 2014-05,-0.1288671741517197
+count,5,retrenchment markers,all other quarters,0.2937753575366775
+mean share,5,mean share,1993-12,0.05656829255398904
+mean share,5,mean share,1996,0.022709781225571428
+mean share,5,mean share,1998-09,0.033521253845026494
+mean share,5,mean share,2001-10,0.0016232149050757294
+mean share,5,mean share,2002-07,-0.0019364446316170473
+mean share,5,mean share,2003-03,-0.0035654930285898686
+mean share,5,mean share,2012-06,-0.0258166786062288
+mean share,5,mean share,2014 + 2014-05,0.24353008908842044
+mean share,5,mean share,all other quarters,0.0312498194605931
+mean share,3,mean share,1993-12,0.021100468510890806
+mean share,3,mean share,1996,-0.013376625709202386
+mean share,3,mean share,1998-09,-0.009584633153803312
+mean share,3,mean share,2001-10,-0.05815876952511359
+mean share,3,mean share,2002-07,0.0324460743272895
+mean share,3,mean share,2003-03,-0.0012564875514827086
+mean share,3,mean share,2012-06,-0.03590449889407714
+mean share,3,mean share,2014 + 2014-05,0.07238350097794903
+mean share,3,mean share,all other quarters,-0.003558275204947666

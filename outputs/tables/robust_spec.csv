@@ -1,0 +1,19 @@
+group,variant,beta,se,p,n
+headline,"headline (scope-weighted, HAC)",0.2982,0.0716,3.109656838923143e-05,132
+coding,policy coded as event count,0.451,0.2082,0.030300204456130936,132
+coding,policy coded binary (any event),0.4304,0.2777,0.12119341574789032,132
+coding,same-quarter events collapsed to max scope,0.3547,0.1071,0.0009274131889474724,132
+controls,no linear trend,0.2577,0.0733,0.0004357955941385156,132
+controls,no era fixed effects,0.2952,0.0793,0.00019738271343354788,132
+controls,no lagged discourse,0.2847,0.0699,4.584642519106521e-05,133
+controls,two lags of discourse,0.2945,0.0721,4.410366401148123e-05,131
+errors,HAC with 0 lags,0.2982,0.092,0.0011892511562373352,132
+errors,HAC with 6 lags,0.2982,0.0578,2.514875471728476e-07,132
+errors,OLS (classical) standard errors,0.2982,0.116,0.011272559648566617,132
+errors,HC3 standard errors,0.2982,0.1107,0.007078276349138368,132
+lexicon,"drop the practical-benefit family (실리, 경제적실리, 실리주의)",0.0628,0.0609,0.30240203551724043,132
+lexicon,drop practical benefit (실리) only,0.1706,0.0627,0.006549373947541225,132
+lexicon,"de-nested anchors (drop 경제적실리, 실리주의, 번수입지표)",0.2368,0.0681,0.0005021000793152124,132
+lexicon,drop the party-leadership marker (당의 령도),0.3047,0.0695,1.1703014568428552e-05,132
+corpus,exclude OCR rows (97),0.3102,0.0701,9.735084978840283e-06,130
+corpus,exclude all 2026 supplement rows (181),0.3102,0.0702,9.935380005210393e-06,127

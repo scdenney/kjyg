@@ -1,0 +1,14 @@
+direction,h,beta,p,n
+pre-trend: z_{t-1} on P_t,-1,0.15115679142675245,0.2502543942729091,134
+pre-trend: z_{t-2} on P_t,-2,-0.01788486845965468,0.6618606458937941,133
+pre-trend: z_{t-3} on P_t,-3,0.11865687080599123,0.091249772898714,132
+pre-trend: z_{t-4} on P_t,-4,0.03966718046616085,0.7665862281115862,131
+reverse (reverse: reform discourse -> policy),0,0.0269759902065519,0.5490529574380483,135
+reverse (reverse: reform discourse -> policy),1,0.0651678741073108,0.207596724185582,134
+reverse (reverse: reform discourse -> policy),2,-0.0347549403370484,0.1854435058218257,133
+reverse (reverse: reform discourse -> policy),3,0.0440983124464196,0.2121973043715345,132
+reverse (reverse: reform discourse -> policy),4,-0.0010486322815573,0.9837869823050374,131
+reverse (reverse: reform discourse -> policy),5,0.0505141485367366,0.2777416540118221,130
+reverse (reverse: reform discourse -> policy),6,-0.0071799288344766,0.9170203215867986,129
+reverse (reverse: reform discourse -> policy),7,-0.0796384409724764,0.1185102078440095,128
+reverse (reverse: reform discourse -> policy),8,-0.011361205880849,0.867394993902092,127

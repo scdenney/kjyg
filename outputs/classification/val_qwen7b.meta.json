@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-24T11:18:48",
+  "model_id": "qwen2.5:7b",
+  "model_label": "qwen2_5:7b",
+  "backend": "ollama",
+  "prompt_version": "v5-review-13fs",
+  "prompt_lang": "en",
+  "format_json": true,
+  "num_ctx": 32768,
+  "system_prompt_hash": "75aa3c12b79f",
+  "fewshot_n": 13,
+  "fewshot_hash": "abecca525b84",
+  "temperature": 0.0,
+  "seed": 42,
+  "corpus_path": "/zfsstore/user/denneysc/projects/kjyg/data/corpus/kjyg.parquet",
+  "n_corpus": 3035,
+  "n_new_this_run": 265,
+  "labels_path": "outputs/classification/val_qwen7b.jsonl"
+}

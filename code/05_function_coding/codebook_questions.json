@@ -1,0 +1,48 @@
+{
+  "schema_version": "kjyg-function-questions-v0.1",
+  "contract": "kjyg-function-v1",
+  "codebook": "00_codebook.md",
+  "preamble": "You are coding one passage (about four sentences) from Kyongje Yongu, the DPRK economics journal, written in North Korean orthography. Decide what the passage DOES rhetorically, not what it is about. Judge the predicate of the sentences, not the vocabulary: words such as 사회주의, 당의 령도, 실리, 독립채산제 occur in every function. Several acts can be present at once; answer each question on its own. A leader quotation (《...》 after 교시하시였다/지적하시였다/말씀하시였다) is a warrant when the author uses it to license a claim, but the quoted sentence also counts for what it itself does (a quoted definition defines, a quoted instruction prescribes). Use the previous passage only as context. Do not infer the date or the author.",
+  "questions": {
+    "justify": {
+      "type": "noul",
+      "instructions": "Does the passage supply a warrant, that is, a reason why a practice, category, or change is legitimate, necessary, correct, or superior? Count: a leader's instruction or Party line invoked to license a claim; showing that a practice accords with socialist principle, collectivism, or 주체 (including the wrapper 국가의 중앙집권적지도밑에 placed around a claim that units act 자체로); claims of necessity or superiority (현실발전의 요구, 과도적성격, 우월성, 절실한 요구), and ...때문이다 / 그러므로 reasoning that concludes a practice is right; and pre-empting an objection (...결코 ...를 의미하는것이 아니며). Do NOT count: a bare description of a mechanism with no evaluative conclusion; an instruction given without a reason; praise of the leader when no practice is being licensed; a sentence that merely affirms central control or unity of action without defending any practice.",
+      "criteria": {
+        "true": "At least one sentence gives a reason or authority for why a practice, category, or change is legitimate, necessary, correct, or superior.",
+        "false": "No sentence warrants a practice; the passage only describes, defines, instructs, exhorts, narrates, or praises."
+      }
+    },
+    "define": {
+      "type": "noul",
+      "instructions": "Does the passage state what a category, institution, indicator, or mechanism IS, what its features or components are, or how it operates, in expository terms? Count: definitional frames (X는/란 ...이다, ...을 말한다, ...을 의미한다, ...의 본질은 ...데 있다, 중요특징은 ...); enumeration of rights, elements, or steps; how funds, prices, or inputs are formed; the meaning or computation of an indicator (번수입, 국가기업리득금, 자체충당금, 원가). Defining the administrative machinery of the planned economy (독립채산제, 기업소기금, 지방예산제) counts. Do NOT count: a claim that something is important, correct, or a requirement (that is a warrant); an instruction; a chronicle of events or figures.",
+      "criteria": {
+        "true": "At least one sentence defines a category or explains how a mechanism, institution, or indicator works.",
+        "false": "No sentence defines or explains; the passage only warrants, instructs, exhorts, narrates, or reports."
+      }
+    },
+    "prescribe": {
+      "type": "noul",
+      "instructions": "Does the passage lay down an operational rule, procedure, allocation of authority or responsibility, or a condition that actors must observe? Count: deontic sentences WITH an operational object (...하여야 한다, ...해야 할것이다, ...하여서는 안된다, ...을 원칙으로 한다, ...에 따라 ...하도록 한다) that say who decides, who pays, what is split how, in what order or at what rate; a leader quotation whose quoted sentence is itself an instruction (...하여야 합니다). Do NOT count: exhortation with no operational object (힘있게 다그쳐나가야 한다, 총력을 집중하여야 한다); a stated requirement that is really an argument that the practice is right; a definition of how something works when nothing is being required.",
+      "criteria": {
+        "true": "At least one sentence requires or forbids a specific action, procedure, or allocation of authority or resources.",
+        "false": "No sentence prescribes an operational rule; the passage only defines, warrants, exhorts, narrates, or reports."
+      }
+    },
+    "mobilize": {
+      "type": "noul",
+      "instructions": "Does the passage call on actors to intensify effort, speed, loyalty, or struggle, without specifying an operational rule? Count: 힘있게/힘차게 다그쳐(나가야 한다), 박차를 가하여, 총력을 집중, 투쟁, 떨쳐나서, 결정적전환/돌파, campaign and speed language (속도전, 증산), and appeals to raise revolutionary zeal or creativity as the thing itself to be raised. Do NOT count: an instruction with an operational object; an argument that effort matters because of a principle; a statement that a granted right will raise creativity (that is a warrant of superiority).",
+      "criteria": {
+        "true": "At least one sentence exhorts actors to greater effort, speed, struggle, or commitment without an operational rule.",
+        "false": "No sentence exhorts; any imperative present has a specific operational object or the passage only defines, warrants, narrates, or reports."
+      }
+    },
+    "other": {
+      "type": "noul",
+      "instructions": "Is the passage ONLY report, narration, description of conditions or history, statistics, description of foreign practice, praise or commemoration, or headings and transitions, with NO sentence that warrants a practice, defines or explains a mechanism, prescribes an operational rule, or exhorts effort? Answer true only when none of the four acts is present anywhere in the passage.",
+      "criteria": {
+        "true": "None of the four rhetorical acts (warrant, definition/explanation, operational prescription, exhortation) occurs in any sentence.",
+        "false": "At least one sentence warrants, defines, prescribes, or exhorts."
+      }
+    }
+  }
+}

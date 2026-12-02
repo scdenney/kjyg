@@ -1,0 +1,121 @@
+﻿scope,anchor_ko,mr,neighbor,cosine,nb_is_anchor,nb_in_framing
+aggregate,실리,silli,실리란,0.8963,1,0
+aggregate,실리,silli,실리보장,0.8268,1,0
+aggregate,실리,silli,실리와,0.8203,1,0
+aggregate,실리,silli,실리는,0.8079,1,0
+aggregate,실리,silli,실리보장의,0.7743,1,0
+aggregate,실리,silli,실리를,0.7692,1,0
+aggregate,실리,silli,실리보장이,0.7674,1,0
+aggregate,실리,silli,실리도,0.767,1,0
+aggregate,실리,silli,실리보장을,0.766,1,0
+aggregate,실리,silli,실리가,0.7654,1,0
+aggregate,실리,silli,실리보장은,0.7633,1,0
+aggregate,실리,silli,실리있게,0.7528,1,0
+aggregate,실리,silli,실리의,0.7503,1,0
+aggregate,실리,silli,실리성의,0.7502,1,0
+aggregate,실리,silli,실리로,0.7436,1,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적실리는,0.9513,1,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적실리로,0.9484,1,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적실리의,0.9468,1,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적실리가,0.9437,1,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적실리를,0.919,1,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적실리보장의,0.9024,1,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제실리는,0.8003,1,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제실리를,0.7903,1,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적효과,0.7869,0,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적효과와,0.784,0,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적효과를,0.7707,0,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적효과가,0.766,0,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적효과의,0.7638,0,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적효과에,0.7631,0,0
+aggregate,경제적실리,kyŏngjejŏk silli,경제적리득이,0.7593,0,0
+aggregate,생활비,saenghwalbi,생활비와,0.9016,1,0
+aggregate,생활비,saenghwalbi,생활비도,0.8795,1,0
+aggregate,생활비,saenghwalbi,생활비는,0.8697,1,0
+aggregate,생활비,saenghwalbi,생활비몫을,0.868,1,0
+aggregate,생활비,saenghwalbi,생활비로,0.8539,1,0
+aggregate,생활비,saenghwalbi,생활비외에,0.8495,1,0
+aggregate,생활비,saenghwalbi,생활비의,0.8492,1,0
+aggregate,생활비,saenghwalbi,생활비에,0.8399,1,0
+aggregate,생활비,saenghwalbi,생활비가,0.837,1,0
+aggregate,생활비,saenghwalbi,생활비를,0.8287,1,0
+aggregate,생활비,saenghwalbi,생활비등급을,0.8168,1,0
+aggregate,생활비,saenghwalbi,생활비기준은,0.816,1,0
+aggregate,생활비,saenghwalbi,생활비자금의,0.7932,1,0
+aggregate,생활비,saenghwalbi,생활비자금은,0.7927,1,0
+aggregate,생활비,saenghwalbi,생활비등급제와,0.7899,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간인,0.9815,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간과,0.9726,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간이,0.9603,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간은,0.9553,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간의,0.9519,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간들에,0.9477,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간에는,0.947,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간을,0.9464,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간들이,0.9404,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간들의,0.9327,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간들은,0.9326,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간리용의,0.9167,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간이다,0.9129,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간이라는,0.9126,1,0
+aggregate,경제적공간,kyŏngjejŏk konggan,경제적공간들을,0.9116,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극도,0.9736,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극만을,0.9714,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극이,0.9711,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극에,0.9704,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극은,0.9612,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극의,0.9564,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극과,0.9551,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극공간을,0.9418,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극을,0.9362,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,물질적자극수단으로,0.8891,1,0
+aggregate,물질적자극,muljiljŏk chagŭk,정치도덕적자극과,0.8605,0,0
+aggregate,물질적자극,muljiljŏk chagŭk,정치도덕적자극에,0.8494,0,0
+aggregate,물질적자극,muljiljŏk chagŭk,정치도덕적자극의,0.849,0,0
+aggregate,물질적자극,muljiljŏk chagŭk,정치도덕적자극이,0.8484,0,0
+aggregate,물질적자극,muljiljŏk chagŭk,정치도덕적자극은,0.8386,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙이,0.986,1,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙에,0.9808,1,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙의,0.9807,1,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙은,0.9802,1,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배원칙을,0.9765,1,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의분배법칙의,0.9354,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적분배원칙을,0.9148,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,분배원칙을,0.8489,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적분배의,0.8315,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의로동보수제를,0.8248,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의로동보수제의,0.821,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적로동보수제를,0.8172,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적분배를,0.8161,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적로동보수제가,0.8094,0,0
+aggregate,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,사회주의적로동보수제의,0.807,0,0
+aggregate,수요와공급,suyowa konggŭp,수요와,0.8931,1,0
+aggregate,수요와공급,suyowa konggŭp,수요량,0.8637,0,0
+aggregate,수요와공급,suyowa konggŭp,수요,0.8558,1,0
+aggregate,수요와공급,suyowa konggŭp,공급량,0.821,0,0
+aggregate,수요와공급,suyowa konggŭp,수요량과,0.8118,0,0
+aggregate,수요와공급,suyowa konggŭp,공급의,0.8004,0,0
+aggregate,수요와공급,suyowa konggŭp,수요타산,0.7929,0,0
+aggregate,수요와공급,suyowa konggŭp,수공급의,0.7839,0,0
+aggregate,수요와공급,suyowa konggŭp,수요량을,0.7826,0,0
+aggregate,수요와공급,suyowa konggŭp,공급,0.7821,1,0
+aggregate,수요와공급,suyowa konggŭp,공급간의,0.7742,0,0
+aggregate,수요와공급,suyowa konggŭp,공급사이,0.7672,0,0
+aggregate,수요와공급,suyowa konggŭp,수요보장을,0.7616,0,0
+aggregate,수요와공급,suyowa konggŭp,수요규모와,0.7593,0,0
+aggregate,수요와공급,suyowa konggŭp,수요구조,0.7586,0,0
+aggregate,실리주의,sillijuŭi,실리주의의,0.902,1,0
+aggregate,실리주의,sillijuŭi,실리주의로,0.8805,1,0
+aggregate,실리주의,sillijuŭi,실리주의는,0.8199,1,0
+aggregate,실리주의,sillijuŭi,실리주의원칙을,0.8057,1,0
+aggregate,실리주의,sillijuŭi,실리보장의,0.8034,1,0
+aggregate,실리주의,sillijuŭi,실리보장,0.7964,1,0
+aggregate,실리주의,sillijuŭi,실리성의,0.7958,1,0
+aggregate,실리주의,sillijuŭi,실리주의원칙에서,0.7756,1,0
+aggregate,실리주의,sillijuŭi,실리란,0.7742,1,0
+aggregate,실리주의,sillijuŭi,실리,0.7741,1,0
+aggregate,실리주의,sillijuŭi,실리보장을,0.7644,1,0
+aggregate,실리주의,sillijuŭi,실리보장이,0.762,1,0
+aggregate,실리주의,sillijuŭi,실리보장은,0.7454,1,0
+aggregate,실리주의,sillijuŭi,경제적실리보장의,0.7435,1,0
+aggregate,실리주의,sillijuŭi,실리의,0.7341,1,0

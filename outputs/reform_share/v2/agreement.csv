@@ -1,0 +1,11 @@
+item,coder,value
+"passages at or above 0.5, v1",qwen,3945.0
+"passages at or above 0.5, v2",qwen,663.0
+"passage correlation, v2 with v1",qwen,0.5151024851052589
+"quarterly correlation of the share, v2 with v1",qwen,0.7165812077976585
+quarterly correlation of the v2 share with the count,qwen,0.1423130015227171
+"article Spearman rho, v2 share with the anchor count",qwen,0.4160367863816859
+"article Spearman rho, v1 share with the anchor count",qwen,0.45611492400406084
+"reform passages, v1 (mean of three coders at or above 0.5)",mean,2310.0
+"reform passages, v2 (at or above 0.5)",mean,663.0
+v2 reform passages that are also v1 reform passages,mean,592.0

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the paper and the corpus."
+title: "No Previews in Pyongyang: Reform Discourse and Policy Change in North Korea, 1987–2020 — replication package"
+authors:
+  - family-names: Denney
+    given-names: Steven
+    affiliation: "Leiden University"
+  - family-names: Ward
+    given-names: Peter
+    affiliation: "Sejong Institute"
+type: software
+license: "MIT AND CC-BY-4.0"
+repository-code: "https://github.com/scdenney/kjyg"
+year: 2026
+references:
+  - type: data
+    title: "Kyŏngje Yŏngu (경제연구) corpus, 1987–2020"
+    authors:
+      - family-names: Denney
+        given-names: Steven
+    year: 2026
+    repository-code: "https://github.com/scdenney/nlp_corpora"
+    notes: "data/kyongje_yongu/ — the published corpus this package analyzes."

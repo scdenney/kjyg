@@ -1,0 +1,304 @@
+\documentclass[12pt]{article}
+\input{preamble}
+\usepackage{placeins}
+\title{{\bfseries Extended Replication Material\\[0.3em]
+{\large No Previews in Pyongyang: Reform Discourse and Policy Change in North Korea, 1987--2020\par}}}
+\renewcommand{\thesection}{R\arabic{section}}
+\renewcommand{\thetable}{R\arabic{table}}
+\renewcommand{\thefigure}{R\arabic{figure}}
+\makeatletter
+\patchcmd{\l@section}{1.0em}{0.3em}{}{}
+\patchcmd{\@maketitle}{\vskip 2em}{\vskip -1.5em}{}{}
+\patchcmd{\@maketitle}{\vskip 1.5em}{\vskip 0.6em}{}{}
+\newcommand{\reptoc}{\@starttoc{toc}}
+\makeatother
+\begin{document}
+{\setstretch{1}\maketitle}
+\vspace{-1.2em}
+\noindent{\small This document collects secondary diagnostics and detailed inventories omitted from the submission SI (Sections R1--R7).\par}
+\vspace{0.3em}
+{\setstretch{1}\footnotesize\setcounter{tocdepth}{2}\reptoc}
+\newpage
+\section{Corpus, lexicon and provenance}
+\label{rep:inputs}
+The submission SI gives the count and the 50 canonical terms. The inventories below add the 27 reform-adjacent terms, romanizations, term provenance and the passage coders' readings of anchor-bearing passages. The density and alternative-measure tables document earlier descriptive views of the count. Sources are \path{codebook/seed_terms.csv}, \path{codebook/anchor_provenance.csv} and \path{outputs/tables/term_series.csv}.
+\begin{table}[!htbp]\centering
+{\small\input{tables/density_decade}}
+\figcap{Vocabulary by decade}{Article-weighted means, with 1987--89 and 2020 as partial decades.}
+\label{tab:si-density}
+\end{table}
+
+\begin{table}[!htbp]\centering
+{\small\input{tables/measures_appendix}}
+\figcap{Alternative versions of the count}{Forward projection at three quarters, with Newey--West inference.}
+\label{tab:si-measures-appendix}
+\end{table}
+
+\input{tables/lexicon}
+{\setlength{\tabcolsep}{5pt}\input{tables/si_anchors}}
+
+
+\section{Additional timing diagnostics}\label{rep:timing}
+\begin{table}[!htbp]\centering
+{\small\input{tables/robustness}}
+\figcap{Full specification sensitivity}{Stored variants of the projection, including horizon-specific inference. The submission SI gives the consequential sensitivities and the first-year search.}
+\label{tab:rep-robustness}
+\end{table}
+
+\subsection{The count in raw event time}
+\Cref{fig:si-eventstudy} draws the raw series around each of the eight event quarters, with their average. The average is above the series mean at $\tau=+3$ ($+0.44$) but also at $\tau=+1$ and $+6$ and nearly as high at $\tau=-1$, so it does not single out the third quarter. The single event quarters show where the average comes from. At $\tau=+3$ the count stands at $+2.27$ SD after the July 2002 measures and at $+1.84$ after the measures of 2014, which is $1.42$ and $1.62$ above each one's average over the four quarters before the measure. After the June 2012 measures it stands at $+0.81$, which is $0.60$ above its pre-measure average but below its level in the quarter of the measure ($+1.05$). For the other five event quarters the difference from the pre-measure average lies between $-0.66$ and $+0.01$. The two event quarters under Kim Jong-un average $+1.32$ at $\tau=+3$, against $+0.44$ for all eight. The windows of 2001-4, 2002-3 and 2003-1 overlap: the quarter 2003-2, three quarters after the July 2002 measures, is also $\tau=+6$ of the first and $\tau=+1$ of the third (\path{code/03_timeseries/12_event_study.py}, \path{eventstudy_events.csv}).
+
+\begin{figure}[!t]\centering
+\includegraphics[width=.78\textwidth]{08_eventstudy.pdf}
+\figcap{Net reform density around domestic measures in event time}{The standardized count around each of the eight event quarters, centered on $\tau=0$, and their average (black). The colored lines are the event quarter of the July 2002 measures and the two under Kim Jong-un, and the other five are gray. The windows of 2001-4, 2002-3 and 2003-1 overlap, so one quarter (2003-2) is the high point of three lines, at $\tau=+6$, $+3$ and $+1$. No band is drawn.}
+\label{fig:si-eventstudy}
+\end{figure}
+
+\subsection{VAR and Granger}
+A bivariate VAR on the differenced series, with two lags chosen by the Schwarz criterion, gives omnibus Granger $p=0.33$ from policy to discourse and $p=0.55$ from discourse to policy; with four lags the $p$ values are $0.04$ and $0.64$. The omnibus test misses the response for two reasons. It tests four lags of policy jointly, which dilutes a response concentrated at one lag, and the bivariate test omits era and trend. On the series in levels the joint F-test of four policy lags has $p=0.18$, and $p=0.09$ with era and trend added, while the third lag alone has $p=0.016$ (\path{outputs/tables/granger_decomp.csv}).
+
+\subsection{The classifier series}\label{si:classifier}
+EXAONE-3.5 (32B) labels 17, 11 and 16 percent of the 2,953 labeled articles as reform under the three leaders. The quarterly share it labels reform correlates with the count at $r\approx0.12$, and the classifier's net series (the share labeled reform minus the share labeled retrench) gives no timing response ($\beta_3=+0.04$, Newey--West $p=0.35$). EXAONE's prompt, the fifth version, shows the model 13 labeled articles from the corpus. One of them (2003-1) falls in the first year after the July~1 measures, and three come from the quarter of the 2014 measures or the quarter before it.
+
+\section{Kinds of measure and era diagnostics}\label{rep:eras}
+\subsection{The fall in opening vocabulary}
+\Cref{tab:si-opening} examines the $h=3$ fall after opening measures (\path{code/03_timeseries/24_opening_dip.py}). The fall lasts for one quarter only, a fall of the same size appears three quarters before a measure, and the vocabulary is higher at $h=4$ and $h=6$. Only 252 of the 3,135 articles (8\%) contain an opening term, and 16 of the 32 issues from 1987 to 1994 contain none. Three quarters after an opening measure, four of the nine issues (1992-3, 1993-3, 2003-2, 2003-3) contain no article with an opening term. Many articles with the joint-venture terms (\ko{합영}, \ko{합작}) criticize foreign or South Korean economies (\path{opening_dip_titles.csv}).
+
+\begin{table}[htbp]\centering
+{\small\input{tables/si_opening}}
+\figcap{The opening vocabulary before and after opening measures}{\emph{Panel A}: the opening vocabulary of submission SI Section~S5 on the scope of the opening measures, with the headline controls; $h<0$ uses the pre-trend specification of submission SI Section~S4. \emph{Panel B}: randomization $p$ from 1,000 placements of the opening measures' own policy values and 135 circular shifts; event-quarter jackknife; the opening and domestic kinds estimated together; and the exact split of $\beta_3$ by term group.}
+\label{tab:si-opening}
+\end{table}
+
+\subsection{Era windows}
+\Cref{fig:si-era-forest} re-estimates $\beta_3$ on nested era windows. It is $+0.30$ on all eras, $+0.25$ from 2003 (Newey--West $p<0.001$), $+0.31$ under Kim Jong-un ($p<0.001$), $+0.28$ under Kim Jong-il ($p=0.11$) and $+0.30$ before Kim Jong-un ($p=0.10$; \path{outputs/tables/leadlag_by_era.csv}). Each window includes fixed effects for the eras it contains. Before 2012 the estimate depends on the July 2002 measures; without them the Kim Jong-il window gives $-0.18$ (Newey--West $p=0.19$) and the window before Kim Jong-un $-0.11$ (Newey--West $p=0.30$). The raw series shows the same: of the six event quarters before 2012, only 2002-3 is followed by a rise at $\tau=+3$ (\cref{fig:si-eventstudy}). The window from 2003 has $p=0.17$ with HC3 errors.
+
+\begin{figure}[!t]\centering
+\includegraphics[width=.9\textwidth]{06_era_forest.pdf}
+\figcap{The response in nested era windows}{The $h=3$ projection of main-text Figure~3 re-estimated on nested windows, with Newey--West 95\% intervals. Each label gives the quarters in the regression and the measures inside the window. The Kim Jong-un row rests on three measures in two quarters, where these intervals understate the uncertainty. Within 2012--2020 the largest first-year rise has randomization $p=0.020$, and within 1987--2011 randomization $p=0.19$ (SI Section~S6).}
+\label{fig:si-era-forest}
+\end{figure}
+
+\subsection{The era split by word family}
+\Cref{tab:si-era-split} gives the projections drawn in \cref{fig:si-era-split} (the passage share is not drawn there), estimated separately on 1987--2011 and 2012--2020 with each series standardized over 1987--2020, the exact split of the count's $\beta_3$ by word family within each window, and randomization $p$ for the largest rise in the first year and over $h=0$--$8$, with each window's own policy values placed in random quarters of the window (1,000 draws; \path{code/03_timeseries/23_era_split.py}). Before Kim Jong-un the other anchors weighted equally rise at $h=4$ ($+0.62$, first-year $p=0.034$); removing any one of the six event quarters leaves that coefficient between $+0.48$ and $+0.72$ (\path{era_split_jackknife.csv}, which gives every series at its peak horizon and at $h=3$ and $4$). \path{era_split_anchors.csv} lists each anchor's share of articles three quarters after the 2002-3 and 2014-2 event quarters against its era mean.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{21_era_split.pdf}
+\figcap{The response before and under Kim Jong-un, by word family}{The projection of main-text Figure~3 at $h=0$--$8$, estimated separately on 1987--2011 (left, six event quarters) and 2012--2020 (right, two event quarters). Red: the three practical-benefit anchors. Black: the other 37 anchors, net of the retrenchment markers. Standardized over 1987--2020, with Newey--West 95\% intervals, which understate the uncertainty with two event quarters. Before Kim Jong-un the largest first-year rise is at $h=1$.}
+\label{fig:si-era-split}
+\end{figure}
+
+\begin{table}[htbp]\centering
+{\footnotesize\setlength{\tabcolsep}{2pt}\input{tables/si_era_split}}
+\figcap{The projection before and under Kim Jong-un}{$\beta_h$ with Newey--West $p$ in parentheses, and the randomization $p$ for the largest rise in the first year and over $h=0$--$8$, with the horizon of the latter. Before Kim Jong-un: six event quarters, with era, trend and lagged-outcome controls. Kim Jong-un: two event quarters, with trend and lagged outcome; its Newey--West $p$ understate the uncertainty.}
+\label{tab:si-era-split}
+\end{table}
+
+Before Kim Jong-un the other anchors, estimated as a series of their own net of the markers, show no rise three quarters after a measure ($+0.02$, Newey--West $p=0.87$). Weighted equally, so that a rare anchor counts as much as a common one, they do rise one quarter later ($+0.62$ at $h=4$), and the rise remains when each quarter with a measure is removed in turn ($+0.48$ to $+0.72$). The count's largest first-year rise in this period is in the first quarter after a measure ($+0.42$), not the third, and so is the family's ($+0.45$). Under Kim Jong-un the other anchors rise at $h=3$ both when summed ($+0.20$) and when weighted equally ($+0.17$, Newey--West $p<0.001$ for both).
+
+\subsection{Within-era randomization}
+Randomization within each era, across many tests, gives a mixed picture. Under Kim Jong-un the count's first-year rise is distinguishable from chance ($p=0.020$, and $0.088$ over two years), but the rise of the other anchors is not ($0.14$ counted together, $0.16$ weighted equally). Before Kim Jong-un the count's rise is not distinguishable from chance ($0.19$), but the rises of the practical-benefit family ($0.030$) and of the other anchors weighted equally ($0.034$) are.
+
+\subsection{Breadth by period}
+Issues of the Kim Jong-un era use a greater variety of anchors other than practical benefit (10.0 distinct per issue in 2012--2020 against 7.4 in 2002--2011, though issues are larger, and 0.50 against 0.46 per article), and practical benefit is a smaller part of their reform vocabulary (38 percent of anchor occurrences in articles, against 49 percent; \path{outputs/tables/era_breadth.csv}).
+
+\section{Measurement diagnostics}\label{rep:measurement}
+\subsection{Pairwise comparison}
+Following \citet{digiuseppe2026scaling}, each of 3,134 articles draws eight random opponents (25,038 pairs), and the coder says which article discusses reform more. Jev returns a three-way choice and sees every pair in both orders; Qwen3.6 answers 1 or 2. We fit ridge-penalized Bradley--Terry models \citep{bradley1952rank} and check their ability to predict a held-out tenth of pairs \citep{ornstein2026textscale}. The scale predicts 95.5\% (Jev) and 85\% (Qwen3.6) of held-out judgments, and a fit on half the pairs gives nearly the same quarterly series ($r=0.99$ and $0.97$; \path{outputs/pairwise/bt_diagnostics.csv}). Across articles the scale ranks articles as the reform-anchor count does ($\rho=0.50$ and $0.44$), and less closely as the net count does; within era across quarters the agreement is weaker (\cref{tab:si-pairwise-validity}). The 87 critiques of capitalism that contain anchors have low scores on the scale (median percentile 6 and 11, against 53 for other articles with anchors); if they are removed, $\beta_3=+0.31$. Over time we detect no rise in the pairwise series at $h=3$ ($+0.12$, $+0.08$); it peaks at $h=5$ ($+0.23$ and $+0.18$, Newey--West $p=0.007$ and $0.036$), but its largest rise has randomization $p=0.26$ and $0.43$, and $0.55$ and $0.71$ in the first year (\cref{tab:rep-ri}).
+
+\begin{table}[htbp]\centering
+{\small\input{tables/pairwise_validity}}
+\figcap{The pairwise scale against the count}{Articles: Spearman correlations with the reform-anchor count and the net count. Quarters: Pearson correlations of the quarterly mean score with the lexical series, in levels and within era.}
+\label{tab:si-pairwise-validity}
+\end{table}
+
+\subsection{The joint test}\label{si:joint}
+Submission SI Section~S4 records when the test was specified (\path{code/07_reform_share/06_joint.py}). For each measure of discourse, $R$ is the largest $t$ statistic of the forward projection over $h=1$--$8$ and $B$ the largest $t$ of the pre-trend specification over the four quarters before a measure. $J_{\text{order}}=\min(R_{\text{count}}-B_{\text{count}},\,R_{\text{share}}-B_{\text{share}})$, and its $p$ is the share of draws in which both margins reach the observed value. The margins are 2.48 for the count and 3.14 for the mean share (2.64 to 3.68 by coder), so the observed $J_{\text{order}}$ is the count's margin in every pairing. Under random placement $J_{\text{order}}$ has $p=0.026$ with the mean share and 0.020 to 0.023 by coder; under circular shifts 0.074 and 0.059 to 0.118 (\cref{tab:si-joint}). Each margin alone is weaker ($p=0.133$ count, $0.061$ mean share). A positive margin in both, whatever its size, occurs in 50.5\% of random placements. With 10,000 placements $p$ is 0.021. It stays between 0.008 and 0.027 when the quarter of the measure is counted among the horizons after it, when eight quarters before a measure are used, or when negative pre-measure statistics are set to zero, and on the coefficient scale it is 0.068 (0.044 under shifts; \path{outputs/reform_share/dep_joint.csv}). The test fails without either of the two broadest packages: with the measures of 2002-3 removed $p=0.29$, and with those of 2014-2 removed $p=0.59$ (submission SI Section~S7). The statistics were re-implemented independently from a written specification and agree.
+
+\begin{table}[htbp]\centering
+{\small\input{tables/reform_share_joint}}
+\figcap{The joint test}{Observed statistics (Newey--West $t$) and one-sided randomization $p$ under 1,000 random placements and 135 circular shifts. The last row of each panel is the share of draws in which both margins are positive, not a $p$-value.}
+\label{tab:si-joint}
+\end{table}\begin{table}[!htbp]\centering
+{\footnotesize\input{tables/si_ri}}
+\figcap{Inference for all measurement variants}{First-year and two-year searches under random placement and circular shifts, with 10,000-placement checks for the two-year search.}
+\label{tab:rep-ri}
+\end{table}
+
+\begin{table}[!htbp]\centering
+{\footnotesize\input{tables/reform_share_horizons}}
+\figcap{Passage-share diagnostics}{Full horizon paths, cluster and later-policy controls, differences and averages.}
+\label{tab:rep-share-horizons}
+\end{table}
+
+\begin{table}[!htbp]\centering
+{\small\input{tables/reform_share_windows}}
+\figcap{Anchor-bearing passages}{First-year windows against same-era baselines; article-cluster bootstrap errors.}
+\label{tab:rep-share-windows}
+\end{table}
+
+\begin{table}[!htbp]\centering\footnotesize
+\begin{tabular}{@{}p{0.18\textwidth} >{\raggedright\arraybackslash}p{0.78\textwidth}@{}}
+\toprule
+Version & Exact prompt text (\path{code/07_reform_share/question.json}, \path{question_v2.json}) \\
+\midrule
+Shared preamble & You are reading one passage (about four sentences) from Kyongje Yongu, the DPRK economics journal, written in North Korean orthography. Decide what the passage is about. Use the previous passage only as context. Do not infer the date or the author. \\
+\addlinespace[4pt]
+Original question (v1, retained) & \textbf{Question:} Does this passage discuss reform in domestic economic management: measures that move real economic authority, price-setting, trade decisions or material reward away from centralized plan administration, toward enterprises and other units, toward negotiated or supply-and-demand prices, toward earned income and results-based reward, or toward production and supply outside the plan? It counts whether the passage describes, explains, defines, justifies, or instructs how to apply such a measure, whatever its tone, including when it presents the measure as improving socialist economic management (\ko{경제관리개선}), as our own style (\ko{우리 식}), or as operating under the state's central guidance. \textbf{Yes:} The passage is about such a measure: it describes, explains, defines, justifies, or instructs how to apply it. \textbf{No:} The passage is about something else: the leader or ideology, self-reliance or output campaigns, statistics or accounting method, science and technology used to fix production without changing who decides or how prices and rewards form, criticism of capitalist economies, rejection of such measures or defence of central planning against them, or foreign investment, special economic zones and joint ventures. \\
+\addlinespace[4pt]
+Narrower discretion question (v2, check) & \textbf{Question:} Does this passage discuss a loosening of central plan administration in domestic economic management: an arrangement under which enterprises, farms, work teams or local units themselves decide something the state plan otherwise decides (what to produce, contract for or sell, including trading abroad directly; how to use their own funds or earned income; how to pay their workers), or under which prices are agreed between buyer and seller or follow supply and demand, or under which production, sale or income outside the state plan is permitted? It counts whether the passage describes, explains, defines, justifies, or instructs how to apply such an arrangement, whatever its tone, including when it presents the arrangement as improving socialist economic management (\ko{경제관리개선}), as our own style (\ko{우리 식}), or as operating under the state's central guidance. \textbf{Yes:} The passage states or clearly presupposes that discretion over plans, contracts, sales, funds, pay or prices moves to the unit, or that activity outside the state plan is permitted. \textbf{No:} The passage is about something else, or it only describes the standing institutions of the planned economy without saying that units gain any such discretion: enterprise cost accounting (independent accounting) as such, combined enterprises and other organizational forms, enterprise funds, prices set by the state, wage scales, work norms and bonuses, distribution according to work, local budgets, state procurement; general calls for better management; leader or ideology; campaigns; statistics or planning method; science and technology; criticism of capitalism; defence of central planning; or foreign investment, special economic zones and joint ventures. \\
+\bottomrule
+\end{tabular}
+\figcap{Exact questions for the passage-share readings}{Both versions pass the article title, previous passage and current passage without date or author (\cref{tab:rep-share-horizons,tab:rep-share-windows}). The third reading appends 24 hand-coded passages and rationales as worked examples to v1 across three cross-fitted sets.}
+\label{tab:rep-share-questions}
+\end{table}
+
+
+
+\section{Term and event detail}\label{rep:terms}
+\subsection{Each measure's own terms}
+Before running this check, we listed for each measure the anchors it named, introduced, or took as its watchword (\path{codebook/measure_terms.csv}, with the basis of each match). Two measures (1993, 1996) have no matched anchor. For each event quarter, each anchor's quarterly share of articles is standardized, and the change from the four quarters before the event to the eight after it is compared for matched and unmatched anchors. \Cref{tab:si-matched} gives the mean over event quarters and each event quarter. The null distributions draw random term sets of the same size for each event (2,000 draws) or place the events in random quarters with a full window (2,000 draws).
+
+\begin{table}[htbp]\centering
+{\footnotesize\setlength{\tabcolsep}{3pt}\input{tables/si_matched}}
+\figcap{A measure's own terms against the other anchors}{Matched minus unmatched anchors, mean standardized change from $\tau=-4..-1$ to $\tau=+1..+8$. Where two measures share an event quarter, their matched terms are pooled.}
+\label{tab:si-matched}
+\end{table}
+
+Practical benefit names no measure, so dropping the anchors that do leaves the count's rise in place ($+0.33$, $p=0.014$ in the first year and $0.029$ over two years).
+
+\section{Detailed content inventories}\label{rep:content}
+The tables and figure below describe the reform passages across the three leaders' periods. They were part of the submission SI's content section until November 18, 2026, when that section was refocused on the issues after the two broadest packages.
+
+The journal repeatedly discusses who controls the resources, income and decisions of the enterprise, and the institutional terms through which it does so change (\cref{tab:eras}). Under Kim Il-sung they include combined enterprises, contractual relations and household and sideline work teams. Under Kim Jong-il the writing concerns ownership and independent accounting, and the funds an enterprise can retain and use, including self-financed reserves and earned income. Under Kim Jong-un the enterprise responsibility management system becomes prominent, alongside management rights, acting on one's own initiative and order contracts. The narrower readings are assigned to the same themes rather than fitted anew (\cref{fig:si-content-themes,tab:si-content-readings}). Enterprise funds remains the largest theme (21, 21 and 25\%), and the enterprise responsibility system leads under Kim Jong-un (28, 39 and 24\%). Pay according to work falls from 15\% to 3\% under the narrower question. The coders excluded foreign investment, special economic zones and technical fixes to production, so this description cannot assess those subjects.
+
+\begin{table}[!htbp]\centering
+{\footnotesize\input{tables/reform_content_eras}}
+\figcap{What distinguishes each era's reform writing}{Up to twelve terms most overrepresented in each era's reform passages against those of the other two eras (signed log-likelihood $G^2$, among terms in at least 1 percent of the era's reform passages and at least ten of them), grouped by subject, with plural forms merged into the singular. Forms of address, set phrases and the journal's ``keywords'' label are left out. Glosses and groups were drafted with a language model and checked against the terms.}
+\label{tab:eras}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.98\textwidth]{19_reform_content.pdf}
+\figcap{The themes of reform writing by era}{Share of each era's reform passages assigned to each of nine themes. Reform passages are those with a mean coder probability of at least 0.5. Theme labels were drafted with a language model and checked against each theme's top terms. Assignment to a theme named for a later institution does not establish that the institution existed in earlier periods.}
+\label{fig:si-content-themes}
+\end{figure}
+
+\begin{table}[!htbp]\centering
+{\scriptsize\input{tables/reform_content_readings}}
+\figcap{Themes under the readings and the human answers}{Theme shares (\%) for all years and Kim Jong-un (KJU), using the original fitted themes. The last columns give the human coder\textquotesingle s accepted passages among the 81 inside the original reform set, and among the 44 marked sure.}
+\label{tab:si-content-readings}
+\end{table}
+
+\begin{table}[htbp]\centering
+{\footnotesize\input{tables/reform_content_keyness}}
+\figcap{The terms that most distinguish reform passages}{2,310 reform passages against all others; Dunning's $G^2$ and the log ratio. ``Anchor'' and ``adjacent'' mark the canonical and reform-adjacent terms.}
+\label{tab:si-content-keyness}
+\end{table}
+
+\begin{table}[htbp]\centering
+{\footnotesize\input{tables/reform_content_themes}}
+\figcap{Themes of the reform passages}{Non-negative matrix factorization of TF-IDF weights, fitted to the 2,310 reform passages; each passage is assigned its largest-weight theme. Labels were drafted with a language model and checked against the top terms.}
+\label{tab:si-content-themes}
+\end{table}
+
+\begin{table}[htbp]\centering
+{\small\input{tables/reform_content_periods}}
+\figcap{The reform passages, period by period}{Reform passages: mean coder probability at least 0.5 (2,310 of 49,546). Anchor and system-name rows are shares of reform passages containing the term; the system names are the socialist enterprise responsibility management system (\ko{사회주의기업책임관리제}), the our-style economic management method (\ko{우리식경제관리방법}), the field-responsibility system (\ko{포전담당책임제}) and the sub-work-team management system (\ko{분조관리제}). Themes are those of \cref{tab:si-content-themes}, each passage assigned its largest theme; labels were drafted with a language model and checked against the top terms.}
+\label{tab:si-periods}
+\end{table}\begin{figure}[htbp]\centering
+\includegraphics[width=.9\textwidth]{13_vocab_split.pdf}
+\figcap{The names of the Kim Jong-un era's systems}{Mean distinct reform anchors per article by year: the 38 other anchors (gray) and the two system names that enter under Kim Jong-un (red): the socialist enterprise responsibility management system (\ko{사회주의기업책임관리제}), first printed in 2015, the year after the May~30 measures it names, and our-style economic management method (\ko{우리식경제관리방법}), first matched in 2014. The lexicon ignores spacing, and the slogan in its spaced form is older (see text). Either name appears in 22 articles in 2016 and in one article in six by 2019, with no further measure in the series (\texttt{vocab\_split.csv}).}
+\label{fig:si-vocab}
+\end{figure}
+
+The period table (\cref{tab:si-periods}) and the era comparison in \cref{tab:eras} (\path{code/08_reform_content/02_by_era.py}) use the same reform passages and themes. \Cref{tab:eras} sets each era's reform passages against those of the other two eras, and \cref{fig:si-vocab} follows the two system names that enter under Kim Jong-un; \path{era_keyness.csv} lists the top 40 terms per era. Among the distinctive terms of the Kim Jong-un period are those of the leader-quotation formula (\ko{경애하는 최고령도자 김정은동지께서는 \ldots\ 말씀하시였다}), just as the equivalent formula with Kim Jong-il's name was in his period. The journal's article ``keywords'' label (\ko{실마리어}), printed atop articles from the 2010s, is excluded. Submission SI Section~S9 quotes a 2015 passage on the integration of production and export.
+
+The examples of timing in SI Section~S8 come from the corpus (\path{docs/rewrite_2026-10-07/first_year/qual_evidence.md}). Earned income (\ko{번수입}) is in no article from 2001-3 to 2002-3 and first heads an article in 2002-4 (\ko{「공장, 기업소에서 번수입의 본질과 그 분배에서 나서는 원칙적요구」}). The socialist enterprise responsibility management system (\ko{사회주의기업책임관리제}) first appears in 2015-1, in two articles, and first heads an article in 2016-3. Practical benefit heads articles in 2000-3, 2001-1, 2001-4 and 2002-2. The spaced slogan ``our-style method of economic management'' (\ko{우리 식의 경제관리방법}) appears in 1998-1 (as \ko{우리식의 경제관리방법}, attributed to Kim Il-sung), 2003-4, 2011-2 (in a sentence repeated from 2003-4), 2013-1, 2013-3, 2014-1 and 2014-2, the last in an article on its essential features, and, with or without the particle \ko{의}, in 50 articles from 2014-4 to 2020. The lexicon matches text stripped of spaces, so its anchor (\ko{우리식경제관리방법}) matches the spaced slogan, first in 2014-2, and the unspaced string itself is printed in no article.
+
+\subsection{The first year after the two broadest packages}\label{rep:firstyear}
+An earlier version of submission SI Section~S8 compared all articles of the first year after each of the two broadest packages (the issues of 2002-4 to 2003-3 and of 2014-3 to 2015-2) with the other issues of the same leader's period, leaving out the issue of every domestic measure and the four after it: 83 and 136 articles against 993 and 1,049. The design, including the rule for calling an act different (both coders' intervals excluding zero in the same direction), was written before the comparisons were computed. The submission SI now describes the reform-term passages of the two peak issues instead, and these results are kept here. Intervals come from 2,000 bootstrap draws of articles, with their passages for the themes, stratified by window and package.
+
+\Cref{tab:si-package-words} splits the difference in the count between each window and its comparison issues into four parts: the practical-benefit family, the package's own terms (those listed for its measures for the matched-term check of submission SI Section~S7, practical benefit apart), the other anchors and the retrenchment markers. After July 2002 the count is $0.38$ higher. Practical benefit supplies $0.20$ and the package's own terms $0.16$: earned income, the socialist distribution principle and improvement of economic management. After 2014 the count is $0.10$ higher, and practical benefit supplies $0.19$. The package's own terms are rarer in the window than in the comparison issues, most of which come later, when the enterprise responsibility system had become part of the journal's vocabulary. Panel B gives each term's share of articles in the year before, the first year and the comparison issues, and submission SI Figure~S1 follows the two groups issue by issue.
+
+\begin{table}[!htbp]\centering
+{\scriptsize\setlength{\tabcolsep}{2.8pt}\input{tables/package_words}}
+\figcap{Words in the first year after the two broadest packages}{Panel A: mean number of distinct terms per article in the four first-year issues and in the other issues of the same leader's period (leaving out the issue of every domestic measure and the four after it), and their difference with a 95\% interval from 2,000 article-bootstrap draws. The four parts sum to the count, with markers entering negatively. Panel B: percentage of articles using each term in the year before the package, the first year and the other issues.}
+\label{tab:si-package-words}
+\end{table}
+
+\Cref{tab:si-package-themes} compares the themes of the reform passages in the two windows (159 passages) with those of the comparison issues (1,281). Three differences have intervals that exclude zero. More passages draw on the leaders' instructions on economic management, passages built on quotations of Kim Jong-il or Kim Jong-un on improving it, in both windows ($+10$ points). Fewer concern farm accounting, after 2002. None concerns the enterprise responsibility management system in the year after 2014, against a third of the reform passages in the other issues of Kim Jong-un's period, most of which come later. The hand coder accepts few sampled passages on the leaders' instructions as reform writing (1 of 8), against 9 of 16 on enterprise funds and 4 of 6 on prices. The coders' broad reading includes the standing institutions of the planned economy, and the hand coding separates that wider discussion of economic management from reform in a narrower sense. These small counts describe the hand-coded answers, not acceptance rates.
+
+\begin{table}[!htbp]\centering
+{\scriptsize\input{tables/package_themes}}
+\figcap{Themes of the reform passages in the first year after the two broadest packages}{Share of reform passages in each theme in the eight first-year issues (159 passages) and in the other issues of the same periods (1,281), pooled with weights by the windows' passages. The difference is in percentage points, with a 95\% interval from 2,000 article-cluster bootstrap draws, followed by the difference for each package. Last column: sampled passages of the theme that the hand coder accepts as reform writing, of those coded.}
+\label{tab:si-package-themes}
+\end{table}
+
+\Cref{tab:si-package-acts} gives the differences in the four acts. Pooled over both packages (panel A), both coders give definition a lower probability in the first-year issues ($-0.022$ and $-0.031$), with intervals that exclude zero, and we detect no difference in justification, prescription or mobilization. By the rule set in advance, only definition differs. After each package alone all intervals include zero. In reform-dense articles (panel D) the signs are the same and the intervals for definition touch zero. Among the 23 reform-dense articles after 2002 alone (panel E), both coders give prescription a higher probability ($+0.11$) and definition a lower one, with intervals that exclude zero. Among the 36 after 2014 (panel F) neither differs. The rule set in advance applied to the pooled comparison, so this split by package is exploratory.
+
+\begin{table}[!htbp]\centering
+{\footnotesize\input{tables/package_acts}}
+\figcap{Rhetorical acts in the first year after the two broadest packages}{Mean act probability (article means of passage probabilities) in the first-year issues minus the other issues of the same leader's period, with 95\% intervals from 2,000 article-bootstrap draws holding the coders' scores fixed. Reform-dense articles have at least two anchors and a positive net count. Panels E and F split panel D by package and are exploratory.}
+\label{tab:si-package-acts}
+\end{table}
+
+% ============================================================================
+\FloatBarrier
+
+\section{Additional acts comparisons}\label{rep:acts}
+
+\subsection{Measurement history}
+An earlier exercise counted hand-written cue strings after removing spaces, in three overlapping groups for ideological justification, technical information and mobilization. The strings included socialism and leader names, terms such as concept and method, and exhortatory expressions. Each group's reported share was its cue hits divided by the total hits across the three groups, rather than a proportion of text or passages performing an act. Those vocabulary counts could not establish that a passage justified a practice or explained a rule. The script was retired (\texttt{08\_function\_register.py}, formerly Stage 4), and its outputs remain in \path{outputs/legitimation_text/function/} for the record.
+
+The present evidence uses the separate passage-level questions of submission SI S9, answered by Jev and Qwen3.6 over all 49,546 passages. The old cue counts are neither combined with these scores nor used in the current estimates. Word matching still selects the article groups compared below, which differs from using cue hits to assign rhetorical acts. The full question wording and the absence of human act validation are reported in S9.
+
+\subsection{Agreement}
+Jev and Qwen3.6 correlate at 0.90 for justification and prescription, 0.85 for mobilization and 0.83 for definition ($\kappa$ 0.80, 0.76, 0.60, 0.52; submission SI Section~S9). Sonnet ranks passages as the others do but applies a stricter threshold between yes and no, so its $\kappa$ with Jev is low for justification (0.18) and definition (0.34), although the correlations are 0.66 and 0.74. Raw thresholded shares therefore depend on the coder's cutoff, whereas rankings and comparisons within each coder hold that cutoff fixed. On the 1,000 passages where Jev and Qwen3.6 most disagree, Sonnet's probabilities correlate more closely with Jev's than with Qwen3.6's for every act (0.60 to 0.84 against 0.38 to 0.80), although on definition its yes-or-no answers side with Qwen3.6 more often (\path{outputs/tables/function_adjudication.csv}). Models that answer the same questions can share blind spots, so this agreement shows that the coders read alike, not that they read correctly.
+
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.98\textwidth]{09_function_profile.pdf}
+\figcap{The mix of acts around measures}{Same-era baseline comparisons, with the first and second full-corpus coders and article-bootstrap intervals. This is a window comparison rather than the local projection in \cref{tab:si-function-lp}.}
+\label{fig:rep-function}
+\end{figure}
+
+\subsection{Comparisons and timing}\label{rep:acts-timing}
+\Cref{fig:si-acts} compares, over all years, the 628 articles with at least two anchors and a positive net count with 449 other economic-management articles, those with at least two reform-adjacent terms, reweighted to the reform-dense articles' era mix. Only prescription clearly differs for both coders, as reform-dense writing prescribes more and justifies, defines and mobilizes about as much as other economic-management writing. Justification's interval excludes zero narrowly for Jev but includes it for Qwen3.6. Against all other articles, a less comparable group, both coders give differences in justification, definition and prescription. \Cref{tab:si-function-comparators} gives all comparisons and \cref{tab:si-function-xs} the era levels. These vocabulary-defined article groups differ from the 2,310 model-selected reform passages used for the themes.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\textwidth]{27_function_comparison.pdf}
+\figcap{Rhetorical acts in economic-management writing, 1987--2020}{Panels A and C plot mean passage probability (averaged within article then over articles) for the 628 reform-dense articles (with at least two anchors and a positive net count) and the 449 other articles from the economic management domain (with at least two adjacent terms) reweighted to the same distribution of eras for Jev (panel A) and Qwen3.6 (panel C), respectively. Panels B and D plot the difference (reform dense minus comparator) along with 95\% intervals obtained from 2,000 draws of article bootstraps that hold the coders' scores fixed. (The intervals do not account for multiple comparisons or classification error. Acts may overlap.)}
+\label{fig:si-acts}
+\end{figure}
+
+The quarterly means of act probabilities are included in the same standardized projection as the count. We detect no $h=3$ response by either coder (two-sided randomization $p>0.15$ on the coefficient, as with all of the acts). The share of definition is lower at $h=2$ for both coders, but after Holm adjustment only the Qwen3.6 estimate is below 0.05 (\cref{tab:si-function-lp}). That there is no detected response means that new content can be expressed in the form of familiar rhetoric. This does not imply an absence of policy justification or policy transmission following measures.
+
+\begin{table}[!htbp]\centering
+{\small\input{tables/function_lp_all}}
+\figcap{Acts at every horizon}{Each cell gives the standardized forward coefficient, with two-sided randomization $p$ on the coefficient below (1,000 placements). The dagger marks uncorrected $p<0.05$. Holm correction over horizons leaves definition at $h=2$ below 0.05 for Qwen3.6 only.}
+\label{tab:si-function-lp}
+\end{table}
+
+\subsection{Reform writing against other writing}\label{si:comparators}
+\Cref{tab:si-function-comparators} compares the articles dense in reform vocabulary, which the tables call reform-intense (at least two distinct anchors and a positive net count, 628 articles), with other groups (\path{code/05_function_coding/08_comparators.py}). Against all other articles their passages have a higher mean probability of prescribing (by 0.13 and 0.15 for the two coders), of justifying (0.09 and 0.11) and of defining (0.05 and 0.07). Most of that is the difference between writing on economic management and everything else. Against the 449 articles that are not dense in reform vocabulary but contain two or more reform-adjacent terms, only prescription clearly differs for both coders (0.06 and 0.07, or 0.03 and 0.04 with the era mix held equal). The table also sets them against articles with a retrenchment marker and a net count of zero or less (475), and, within the reform-intense articles, compares reform passages with the other passages and reform passages with an anchor with those without. The intervals come from 2,000 bootstrap draws of articles and do not account for multiple comparisons.
+
+Prescription is more common under Kim Jong-un in every kind of article (\cref{tab:si-function-xs}). In the reform-intense articles its mean probability is 0.53, against 0.40 under each predecessor, for the first coder (0.61 against 0.45 and 0.46 for the second). In all other articles it is 0.39, against 0.29 and 0.28 (0.46 against 0.34 and 0.32). The growth is therefore not specific to reform writing.
+
+\begin{table}[htbp]\centering
+{\footnotesize\setlength{\tabcolsep}{4pt}\input{tables/function_comparators}}
+\figcap{Reform writing against other writing}{Difference in mean probability of each act, reform-intense articles (or reform passages) minus the comparison named, pooled over eras, with 95\% bootstrap intervals beneath. Panel A: Jev. Panel B: Qwen3.6.}
+\label{tab:si-function-comparators}
+\end{table}
+
+\begin{table}[htbp]\centering
+{\small\emph{A. Jev}\\[3pt]
+\input{tables/function_crosssection}\\[10pt]
+\emph{B. Qwen3.6}\\[3pt]
+\input{tables/function_crosssection_qwen}}
+\figcap{What reform writing does, by era}{Mean probability of each act over an article's passages, then over articles. ``Reform-intense'' articles have at least two distinct anchors and a positive net count. ``Other'' in the first column is a passage that only reports, narrates or praises.}
+\label{tab:si-function-xs}
+\end{table}
+\FloatBarrier
+\printbibliography
+\end{document}

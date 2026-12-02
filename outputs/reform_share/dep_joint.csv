@@ -1,0 +1,376 @@
+share,variant,scale,scheme,statistic,observed,p,mc_se,draws
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_order,2.476441972724345,0.0206979302069793,0.0014237108516874594,10000
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_after,3.3010760322356547,0.023297670232976703,0.0015084723661602877,10000
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_count,2.476441972724345,0.11918808119188082,0.003240096950612411,10000
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_share,3.1361276185276847,0.0655934406559344,0.0024757007331026666,10000
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",order_freq,1.0,0.5064,,10000
+mean3,"committed (after h=1-8, before k=1-4)",t,circular shift,J_order,2.476441972724345,0.07352941176470588,0.022463606347822747,135
+mean3,"committed (after h=1-8, before k=1-4)",t,circular shift,J_after,3.3010760322356547,0.125,0.02846375212766555,135
+mean3,"committed (after h=1-8, before k=1-4)",t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+mean3,"committed (after h=1-8, before k=1-4)",t,circular shift,M_share,3.1361276185276847,0.09558823529411764,0.02530570490027511,135
+mean3,"committed (after h=1-8, before k=1-4)",t,circular shift,order_freq,1.0,0.5333333333333333,,135
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_order,2.476441972724345,0.025974025974025976,0.005029848501568074,1000
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_after,3.3010760322356547,0.024975024975024976,0.0049347009131782095,1000
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_count,2.476441972724345,0.13286713286713286,0.01073375320523071,1000
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_share,3.1361276185276847,0.060939060939060936,0.007564753253803217,1000
+mean3,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",order_freq,1.0,0.505,,1000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_order,0.14706494394803765,0.05419458054194581,0.002264012543733545,10000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_after,0.2982217353747903,0.0064993500649935,0.0008035613550766469,10000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_count,0.14706494394803765,0.15828417158284172,0.0036500725007755017,10000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_share,0.34354126743322116,0.022897710228977103,0.0014957742174287836,10000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",order_freq,1.0,0.455,,10000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_order,0.14706494394803765,0.04411764705882353,0.017674270958156813,135
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_after,0.2982217353747903,0.014705882352941176,0.010360044107285854,135
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_count,0.14706494394803765,0.25,0.037267799624996496,135
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_share,0.34354126743322116,0.051470588235294115,0.019016828177716494,135
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,order_freq,1.0,0.5185185185185185,,135
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_order,0.14706494394803765,0.06793206793206794,0.007957216980737728,1000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_after,0.2982217353747903,0.00999000999000999,0.0031448703773620766,1000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_count,0.14706494394803765,0.18181818181818182,0.012196734422726126,1000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_share,0.34354126743322116,0.026973026973026972,0.005123034529352631,1000
+mean3,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",order_freq,1.0,0.474,,1000
+mean3,after h=0-8,t,"random placement (10,000)",J_order,2.476441972724345,0.023497650234976502,0.0015147775634861778,10000
+mean3,after h=0-8,t,"random placement (10,000)",J_after,3.3010760322356547,0.026697330266973303,0.0016119734124230912,10000
+mean3,after h=0-8,t,"random placement (10,000)",M_count,2.476441972724345,0.1317868213178682,0.003382588580433637,10000
+mean3,after h=0-8,t,"random placement (10,000)",M_share,3.1361276185276847,0.0700929907009299,0.0025530366890338507,10000
+mean3,after h=0-8,t,"random placement (10,000)",order_freq,1.0,0.5398,,10000
+mean3,after h=0-8,t,circular shift,J_order,2.476441972724345,0.07352941176470588,0.022463606347822747,135
+mean3,after h=0-8,t,circular shift,J_after,3.3010760322356547,0.13970588235294118,0.02983760351673177,135
+mean3,after h=0-8,t,circular shift,M_count,2.476441972724345,0.20588235294117646,0.03480046931235069,135
+mean3,after h=0-8,t,circular shift,M_share,3.1361276185276847,0.10294117647058823,0.026154001274139672,135
+mean3,after h=0-8,t,circular shift,order_freq,1.0,0.5777777777777777,,135
+mean3,after h=0-8,t,"random placement (1,000)",J_order,2.476441972724345,0.026973026973026972,0.005123034529352631,1000
+mean3,after h=0-8,t,"random placement (1,000)",J_after,3.3010760322356547,0.026973026973026972,0.005123034529352631,1000
+mean3,after h=0-8,t,"random placement (1,000)",M_count,2.476441972724345,0.13786213786213786,0.010902117629443316,1000
+mean3,after h=0-8,t,"random placement (1,000)",M_share,3.1361276185276847,0.06393606393606394,0.007736164661150089,1000
+mean3,after h=0-8,t,"random placement (1,000)",order_freq,1.0,0.531,,1000
+mean3,before k=1-8,t,"random placement (10,000)",J_order,2.476441972724345,0.0065993400659934,0.0008096782556476848,10000
+mean3,before k=1-8,t,"random placement (10,000)",J_after,3.3010760322356547,0.023297670232976703,0.0015084723661602877,10000
+mean3,before k=1-8,t,"random placement (10,000)",M_count,2.476441972724345,0.06329367063293671,0.002434904143713794,10000
+mean3,before k=1-8,t,"random placement (10,000)",M_share,3.1361276185276847,0.033996600339966,0.0018122039483813798,10000
+mean3,before k=1-8,t,"random placement (10,000)",order_freq,1.0,0.3138,,10000
+mean3,before k=1-8,t,circular shift,J_order,2.476441972724345,0.029411764705882353,0.014541565660971888,135
+mean3,before k=1-8,t,circular shift,J_after,3.3010760322356547,0.125,0.02846375212766555,135
+mean3,before k=1-8,t,circular shift,M_count,2.476441972724345,0.1323529411764706,0.02916563682479121,135
+mean3,before k=1-8,t,circular shift,M_share,3.1361276185276847,0.058823529411764705,0.020250893313502834,135
+mean3,before k=1-8,t,circular shift,order_freq,1.0,0.35555555555555557,,135
+mean3,before k=1-8,t,"random placement (1,000)",J_order,2.476441972724345,0.007992007992007992,0.0028156945502422087,1000
+mean3,before k=1-8,t,"random placement (1,000)",J_after,3.3010760322356547,0.024975024975024976,0.0049347009131782095,1000
+mean3,before k=1-8,t,"random placement (1,000)",M_count,2.476441972724345,0.07292707292707293,0.008222451882581151,1000
+mean3,before k=1-8,t,"random placement (1,000)",M_share,3.1361276185276847,0.03196803196803197,0.005562919817876476,1000
+mean3,before k=1-8,t,"random placement (1,000)",order_freq,1.0,0.323,,1000
+mean3,before floored at 0,t,"random placement (10,000)",J_order,2.476441972724345,0.017598240175982403,0.0013148590083613848,10000
+mean3,before floored at 0,t,"random placement (10,000)",J_after,3.3010760322356547,0.023297670232976703,0.0015084723661602877,10000
+mean3,before floored at 0,t,"random placement (10,000)",M_count,2.476441972724345,0.11458854114588542,0.0031852473590593105,10000
+mean3,before floored at 0,t,"random placement (10,000)",M_share,3.1361276185276847,0.055594440555944404,0.002291368559075907,10000
+mean3,before floored at 0,t,"random placement (10,000)",order_freq,1.0,0.5058,,10000
+mean3,before floored at 0,t,circular shift,J_order,2.476441972724345,0.07352941176470588,0.022463606347822747,135
+mean3,before floored at 0,t,circular shift,J_after,3.3010760322356547,0.125,0.02846375212766555,135
+mean3,before floored at 0,t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+mean3,before floored at 0,t,circular shift,M_share,3.1361276185276847,0.08823529411764706,0.02441156783919359,135
+mean3,before floored at 0,t,circular shift,order_freq,1.0,0.5333333333333333,,135
+mean3,before floored at 0,t,"random placement (1,000)",J_order,2.476441972724345,0.022977022977022976,0.004738045946604605,1000
+mean3,before floored at 0,t,"random placement (1,000)",J_after,3.3010760322356547,0.024975024975024976,0.0049347009131782095,1000
+mean3,before floored at 0,t,"random placement (1,000)",M_count,2.476441972724345,0.12887112887112886,0.010595440576710803,1000
+mean3,before floored at 0,t,"random placement (1,000)",M_share,3.1361276185276847,0.04995004995004995,0.006888762041182542,1000
+mean3,before floored at 0,t,"random placement (1,000)",order_freq,1.0,0.505,,1000
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_order,2.476441972724345,0.0193980601939806,0.0013791945277839275,10000
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_after,3.737415382764968,0.007699230076992301,0.0008740681857391813,10000
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_count,2.476441972724345,0.11918808119188082,0.003240096950612411,10000
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_share,3.683180616667288,0.034996500349965,0.0018377090442510179,10000
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",order_freq,1.0,0.5063,,10000
+share_jev,"committed (after h=1-8, before k=1-4)",t,circular shift,J_order,2.476441972724345,0.0661764705882353,0.021395247885093328,135
+share_jev,"committed (after h=1-8, before k=1-4)",t,circular shift,J_after,3.737415382764968,0.058823529411764705,0.020250893313502834,135
+share_jev,"committed (after h=1-8, before k=1-4)",t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+share_jev,"committed (after h=1-8, before k=1-4)",t,circular shift,M_share,3.683180616667288,0.0661764705882353,0.021395247885093328,135
+share_jev,"committed (after h=1-8, before k=1-4)",t,circular shift,order_freq,1.0,0.5555555555555556,,135
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_order,2.476441972724345,0.01998001998001998,0.004425021896173846,1000
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_after,3.737415382764968,0.011988011988011988,0.0034415548167343302,1000
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_count,2.476441972724345,0.13286713286713286,0.01073375320523071,1000
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_share,3.683180616667288,0.03196803196803197,0.005562919817876476,1000
+share_jev,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",order_freq,1.0,0.512,,1000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_order,0.14706494394803765,0.04889511048895111,0.0021564873906244936,10000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_after,0.2982217353747903,0.004999500049995001,0.000705301711981837,10000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_count,0.14706494394803765,0.15828417158284172,0.0036500725007755017,10000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_share,0.32242729153260014,0.021997800219978002,0.001466761637262849,10000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",order_freq,1.0,0.4396,,10000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_order,0.14706494394803765,0.04411764705882353,0.017674270958156813,135
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_after,0.2982217353747903,0.014705882352941176,0.010360044107285854,135
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_count,0.14706494394803765,0.25,0.037267799624996496,135
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_share,0.32242729153260014,0.051470588235294115,0.019016828177716494,135
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,order_freq,1.0,0.45185185185185184,,135
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_order,0.14706494394803765,0.06693306693306693,0.007902723042344361,1000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_after,0.2982217353747903,0.006993006993006993,0.002635166948449898,1000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_count,0.14706494394803765,0.18181818181818182,0.012196734422726126,1000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_share,0.32242729153260014,0.02097902097902098,0.0045319865023831195,1000
+share_jev,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",order_freq,1.0,0.442,,1000
+share_jev,after h=0-8,t,"random placement (10,000)",J_order,2.476441972724345,0.0217978202179782,0.001460228586616592,10000
+share_jev,after h=0-8,t,"random placement (10,000)",J_after,3.737415382764968,0.008899110088991101,0.0009391440746027798,10000
+share_jev,after h=0-8,t,"random placement (10,000)",M_count,2.476441972724345,0.1317868213178682,0.003382588580433637,10000
+share_jev,after h=0-8,t,"random placement (10,000)",M_share,3.683180616667288,0.0365963403659634,0.001877686029073603,10000
+share_jev,after h=0-8,t,"random placement (10,000)",order_freq,1.0,0.5386,,10000
+share_jev,after h=0-8,t,circular shift,J_order,2.476441972724345,0.0661764705882353,0.021395247885093328,135
+share_jev,after h=0-8,t,circular shift,J_after,3.737415382764968,0.058823529411764705,0.020250893313502834,135
+share_jev,after h=0-8,t,circular shift,M_count,2.476441972724345,0.20588235294117646,0.03480046931235069,135
+share_jev,after h=0-8,t,circular shift,M_share,3.683180616667288,0.0661764705882353,0.021395247885093328,135
+share_jev,after h=0-8,t,circular shift,order_freq,1.0,0.6,,135
+share_jev,after h=0-8,t,"random placement (1,000)",J_order,2.476441972724345,0.01998001998001998,0.004425021896173846,1000
+share_jev,after h=0-8,t,"random placement (1,000)",J_after,3.737415382764968,0.011988011988011988,0.0034415548167343302,1000
+share_jev,after h=0-8,t,"random placement (1,000)",M_count,2.476441972724345,0.13786213786213786,0.010902117629443316,1000
+share_jev,after h=0-8,t,"random placement (1,000)",M_share,3.683180616667288,0.03296703296703297,0.005646256078534123,1000
+share_jev,after h=0-8,t,"random placement (1,000)",order_freq,1.0,0.534,,1000
+share_jev,before k=1-8,t,"random placement (10,000)",J_order,2.476441972724345,0.0051994800519948,0.0007191971537195979,10000
+share_jev,before k=1-8,t,"random placement (10,000)",J_after,3.737415382764968,0.007699230076992301,0.0008740681857391813,10000
+share_jev,before k=1-8,t,"random placement (10,000)",M_count,2.476441972724345,0.06329367063293671,0.002434904143713794,10000
+share_jev,before k=1-8,t,"random placement (10,000)",M_share,3.683180616667288,0.0178982101789821,0.0013258153812417128,10000
+share_jev,before k=1-8,t,"random placement (10,000)",order_freq,1.0,0.3159,,10000
+share_jev,before k=1-8,t,circular shift,J_order,2.476441972724345,0.029411764705882353,0.014541565660971888,135
+share_jev,before k=1-8,t,circular shift,J_after,3.737415382764968,0.058823529411764705,0.020250893313502834,135
+share_jev,before k=1-8,t,circular shift,M_count,2.476441972724345,0.1323529411764706,0.02916563682479121,135
+share_jev,before k=1-8,t,circular shift,M_share,3.683180616667288,0.04411764705882353,0.017674270958156813,135
+share_jev,before k=1-8,t,circular shift,order_freq,1.0,0.3925925925925926,,135
+share_jev,before k=1-8,t,"random placement (1,000)",J_order,2.476441972724345,0.004995004995004995,0.002229361998443696,1000
+share_jev,before k=1-8,t,"random placement (1,000)",J_after,3.737415382764968,0.011988011988011988,0.0034415548167343302,1000
+share_jev,before k=1-8,t,"random placement (1,000)",M_count,2.476441972724345,0.07292707292707293,0.008222451882581151,1000
+share_jev,before k=1-8,t,"random placement (1,000)",M_share,3.683180616667288,0.01998001998001998,0.004425021896173846,1000
+share_jev,before k=1-8,t,"random placement (1,000)",order_freq,1.0,0.336,,1000
+share_jev,before floored at 0,t,"random placement (10,000)",J_order,2.476441972724345,0.0165983401659834,0.0012776085186675026,10000
+share_jev,before floored at 0,t,"random placement (10,000)",J_after,3.737415382764968,0.007699230076992301,0.0008740681857391813,10000
+share_jev,before floored at 0,t,"random placement (10,000)",M_count,2.476441972724345,0.11458854114588542,0.0031852473590593105,10000
+share_jev,before floored at 0,t,"random placement (10,000)",M_share,3.683180616667288,0.029797020297970205,0.001700269328057545,10000
+share_jev,before floored at 0,t,"random placement (10,000)",order_freq,1.0,0.5051,,10000
+share_jev,before floored at 0,t,circular shift,J_order,2.476441972724345,0.0661764705882353,0.021395247885093328,135
+share_jev,before floored at 0,t,circular shift,J_after,3.737415382764968,0.058823529411764705,0.020250893313502834,135
+share_jev,before floored at 0,t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+share_jev,before floored at 0,t,circular shift,M_share,3.683180616667288,0.058823529411764705,0.020250893313502834,135
+share_jev,before floored at 0,t,circular shift,order_freq,1.0,0.5555555555555556,,135
+share_jev,before floored at 0,t,"random placement (1,000)",J_order,2.476441972724345,0.017982017982017984,0.004202221437681785,1000
+share_jev,before floored at 0,t,"random placement (1,000)",J_after,3.737415382764968,0.011988011988011988,0.0034415548167343302,1000
+share_jev,before floored at 0,t,"random placement (1,000)",M_count,2.476441972724345,0.12887112887112886,0.010595440576710803,1000
+share_jev,before floored at 0,t,"random placement (1,000)",M_share,3.683180616667288,0.027972027972027972,0.005214364162883146,1000
+share_jev,before floored at 0,t,"random placement (1,000)",order_freq,1.0,0.512,,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_order,2.476441972724345,0.021597840215978402,0.0014536634243862458,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_after,4.132286871665552,0.0044995500449955,0.0006692760338147543,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_count,2.476441972724345,0.11918808119188082,0.003240096950612411,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_share,3.621380836238574,0.04279572042795721,0.0020239626167745622,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",order_freq,1.0,0.4994,,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,J_order,2.476441972724345,0.11764705882352941,0.027729677693590096,135
+share_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,J_after,4.132286871665552,0.0661764705882353,0.021395247885093328,135
+share_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+share_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,M_share,3.621380836238574,0.125,0.02846375212766555,135
+share_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,order_freq,1.0,0.5333333333333333,,135
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_order,2.476441972724345,0.022977022977022976,0.004738045946604605,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_after,4.132286871665552,0.004995004995004995,0.002229361998443696,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_count,2.476441972724345,0.13286713286713286,0.01073375320523071,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_share,3.621380836238574,0.03496503496503497,0.005808827876166486,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",order_freq,1.0,0.483,,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_order,0.14706494394803765,0.052394760523947606,0.0022282178886631754,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_after,0.2982217353747903,0.0071992800719928,0.0008454259540869211,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_count,0.14706494394803765,0.15828417158284172,0.0036500725007755017,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_share,0.2957792653775416,0.0522947705229477,0.002226208155112633,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",order_freq,1.0,0.4525,,10000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_order,0.14706494394803765,0.0661764705882353,0.021395247885093328,135
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_after,0.2982217353747903,0.014705882352941176,0.010360044107285854,135
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_count,0.14706494394803765,0.25,0.037267799624996496,135
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_share,0.2957792653775416,0.08823529411764706,0.02441156783919359,135
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,order_freq,1.0,0.4962962962962963,,135
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_order,0.14706494394803765,0.056943056943056944,0.007328065584384239,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_after,0.2982217353747903,0.00999000999000999,0.0031448703773620766,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_count,0.14706494394803765,0.18181818181818182,0.012196734422726126,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_share,0.2957792653775416,0.04495504495504495,0.0065524109218008325,1000
+share_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",order_freq,1.0,0.468,,1000
+share_qwen,after h=0-8,t,"random placement (10,000)",J_order,2.476441972724345,0.024797520247975203,0.001555075664960598,10000
+share_qwen,after h=0-8,t,"random placement (10,000)",J_after,4.132286871665552,0.004999500049995001,0.000705301711981837,10000
+share_qwen,after h=0-8,t,"random placement (10,000)",M_count,2.476441972724345,0.1317868213178682,0.003382588580433637,10000
+share_qwen,after h=0-8,t,"random placement (10,000)",M_share,3.621380836238574,0.044995500449955005,0.0020729424832641426,10000
+share_qwen,after h=0-8,t,"random placement (10,000)",order_freq,1.0,0.533,,10000
+share_qwen,after h=0-8,t,circular shift,J_order,2.476441972724345,0.125,0.02846375212766555,135
+share_qwen,after h=0-8,t,circular shift,J_after,4.132286871665552,0.0661764705882353,0.021395247885093328,135
+share_qwen,after h=0-8,t,circular shift,M_count,2.476441972724345,0.20588235294117646,0.03480046931235069,135
+share_qwen,after h=0-8,t,circular shift,M_share,3.621380836238574,0.125,0.02846375212766555,135
+share_qwen,after h=0-8,t,circular shift,order_freq,1.0,0.5777777777777777,,135
+share_qwen,after h=0-8,t,"random placement (1,000)",J_order,2.476441972724345,0.022977022977022976,0.004738045946604605,1000
+share_qwen,after h=0-8,t,"random placement (1,000)",J_after,4.132286871665552,0.004995004995004995,0.002229361998443696,1000
+share_qwen,after h=0-8,t,"random placement (1,000)",M_count,2.476441972724345,0.13786213786213786,0.010902117629443316,1000
+share_qwen,after h=0-8,t,"random placement (1,000)",M_share,3.621380836238574,0.03596403596403597,0.005888176634681869,1000
+share_qwen,after h=0-8,t,"random placement (1,000)",order_freq,1.0,0.51,,1000
+share_qwen,before k=1-8,t,"random placement (10,000)",J_order,2.476441972724345,0.0066993300669933005,0.0008157480642727128,10000
+share_qwen,before k=1-8,t,"random placement (10,000)",J_after,4.132286871665552,0.0044995500449955,0.0006692760338147543,10000
+share_qwen,before k=1-8,t,"random placement (10,000)",M_count,2.476441972724345,0.06329367063293671,0.002434904143713794,10000
+share_qwen,before k=1-8,t,"random placement (10,000)",M_share,3.621380836238574,0.020897910208979104,0.0014304260749118268,10000
+share_qwen,before k=1-8,t,"random placement (10,000)",order_freq,1.0,0.3037,,10000
+share_qwen,before k=1-8,t,circular shift,J_order,2.476441972724345,0.058823529411764705,0.020250893313502834,135
+share_qwen,before k=1-8,t,circular shift,J_after,4.132286871665552,0.0661764705882353,0.021395247885093328,135
+share_qwen,before k=1-8,t,circular shift,M_count,2.476441972724345,0.1323529411764706,0.02916563682479121,135
+share_qwen,before k=1-8,t,circular shift,M_share,3.621380836238574,0.058823529411764705,0.020250893313502834,135
+share_qwen,before k=1-8,t,circular shift,order_freq,1.0,0.37037037037037035,,135
+share_qwen,before k=1-8,t,"random placement (1,000)",J_order,2.476441972724345,0.007992007992007992,0.0028156945502422087,1000
+share_qwen,before k=1-8,t,"random placement (1,000)",J_after,4.132286871665552,0.004995004995004995,0.002229361998443696,1000
+share_qwen,before k=1-8,t,"random placement (1,000)",M_count,2.476441972724345,0.07292707292707293,0.008222451882581151,1000
+share_qwen,before k=1-8,t,"random placement (1,000)",M_share,3.621380836238574,0.013986013986013986,0.0037135435097487425,1000
+share_qwen,before k=1-8,t,"random placement (1,000)",order_freq,1.0,0.311,,1000
+share_qwen,before floored at 0,t,"random placement (10,000)",J_order,2.476441972724345,0.0184981501849815,0.001347440856762009,10000
+share_qwen,before floored at 0,t,"random placement (10,000)",J_after,4.132286871665552,0.0044995500449955,0.0006692760338147543,10000
+share_qwen,before floored at 0,t,"random placement (10,000)",M_count,2.476441972724345,0.11458854114588542,0.0031852473590593105,10000
+share_qwen,before floored at 0,t,"random placement (10,000)",M_share,3.621380836238574,0.036696330366963306,0.0018801518477123593,10000
+share_qwen,before floored at 0,t,"random placement (10,000)",order_freq,1.0,0.4991,,10000
+share_qwen,before floored at 0,t,circular shift,J_order,2.476441972724345,0.11764705882352941,0.027729677693590096,135
+share_qwen,before floored at 0,t,circular shift,J_after,4.132286871665552,0.0661764705882353,0.021395247885093328,135
+share_qwen,before floored at 0,t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+share_qwen,before floored at 0,t,circular shift,M_share,3.621380836238574,0.11764705882352941,0.027729677693590096,135
+share_qwen,before floored at 0,t,circular shift,order_freq,1.0,0.5333333333333333,,135
+share_qwen,before floored at 0,t,"random placement (1,000)",J_order,2.476441972724345,0.02097902097902098,0.0045319865023831195,1000
+share_qwen,before floored at 0,t,"random placement (1,000)",J_after,4.132286871665552,0.004995004995004995,0.002229361998443696,1000
+share_qwen,before floored at 0,t,"random placement (1,000)",M_count,2.476441972724345,0.12887112887112886,0.010595440576710803,1000
+share_qwen,before floored at 0,t,"random placement (1,000)",M_share,3.621380836238574,0.028971028971028972,0.005303933300050895,1000
+share_qwen,before floored at 0,t,"random placement (1,000)",order_freq,1.0,0.483,,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_order,2.476441972724345,0.020397960203979604,0.001413572899552636,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_after,2.466495843647985,0.09819018098190181,0.0029757162052293086,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_count,2.476441972724345,0.11918808119188082,0.003240096950612411,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_share,2.637594791846403,0.09519048095190481,0.002934778582585914,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",order_freq,1.0,0.5096,,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,circular shift,J_order,2.476441972724345,0.058823529411764705,0.020250893313502834,135
+share_gemma,"committed (after h=1-8, before k=1-4)",t,circular shift,J_after,2.466495843647985,0.16911764705882354,0.03226245019651021,135
+share_gemma,"committed (after h=1-8, before k=1-4)",t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+share_gemma,"committed (after h=1-8, before k=1-4)",t,circular shift,M_share,2.637594791846403,0.08088235294117647,0.023466350680302405,135
+share_gemma,"committed (after h=1-8, before k=1-4)",t,circular shift,order_freq,1.0,0.4888888888888889,,135
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_order,2.476441972724345,0.02197802197802198,0.004636268815325052,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_after,2.466495843647985,0.0959040959040959,0.009311632525659176,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_count,2.476441972724345,0.13286713286713286,0.01073375320523071,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_share,2.637594791846403,0.08191808191808192,0.008672226344655929,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",order_freq,1.0,0.513,,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_order,0.14706494394803765,0.06369363063693631,0.0024420637185221406,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_after,0.2982217353747903,0.007499250074992501,0.0008627288869224924,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_count,0.14706494394803765,0.15828417158284172,0.0036500725007755017,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_share,0.3826595168223834,0.018598140185981403,0.0013510088588756177,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",order_freq,1.0,0.4574,,10000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_order,0.14706494394803765,0.0661764705882353,0.021395247885093328,135
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_after,0.2982217353747903,0.007352941176470588,0.007352941176470588,135
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_count,0.14706494394803765,0.25,0.037267799624996496,135
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_share,0.3826595168223834,0.03676470588235294,0.01619626438039135,135
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,order_freq,1.0,0.48148148148148145,,135
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_order,0.14706494394803765,0.06893106893106893,0.00801121567972609,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_after,0.2982217353747903,0.01098901098901099,0.003296703296703297,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_count,0.14706494394803765,0.18181818181818182,0.012196734422726126,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_share,0.3826595168223834,0.01898101898101898,0.004315175535185235,1000
+share_gemma,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",order_freq,1.0,0.468,,1000
+share_gemma,after h=0-8,t,"random placement (10,000)",J_order,2.476441972724345,0.022997700229977002,0.001498959839825908,10000
+share_gemma,after h=0-8,t,"random placement (10,000)",J_after,2.466495843647985,0.11198880111988802,0.0031535267486358536,10000
+share_gemma,after h=0-8,t,"random placement (10,000)",M_count,2.476441972724345,0.1317868213178682,0.003382588580433637,10000
+share_gemma,after h=0-8,t,"random placement (10,000)",M_share,2.637594791846403,0.10138986101389862,0.0030184425967289975,10000
+share_gemma,after h=0-8,t,"random placement (10,000)",order_freq,1.0,0.5417,,10000
+share_gemma,after h=0-8,t,circular shift,J_order,2.476441972724345,0.058823529411764705,0.020250893313502834,135
+share_gemma,after h=0-8,t,circular shift,J_after,2.466495843647985,0.18382352941176472,0.0333369375214104,135
+share_gemma,after h=0-8,t,circular shift,M_count,2.476441972724345,0.20588235294117646,0.03480046931235069,135
+share_gemma,after h=0-8,t,circular shift,M_share,2.637594791846403,0.08088235294117647,0.023466350680302405,135
+share_gemma,after h=0-8,t,circular shift,order_freq,1.0,0.5259259259259259,,135
+share_gemma,after h=0-8,t,"random placement (1,000)",J_order,2.476441972724345,0.026973026973026972,0.005123034529352631,1000
+share_gemma,after h=0-8,t,"random placement (1,000)",J_after,2.466495843647985,0.10989010989010989,0.00989010989010989,1000
+share_gemma,after h=0-8,t,"random placement (1,000)",M_count,2.476441972724345,0.13786213786213786,0.010902117629443316,1000
+share_gemma,after h=0-8,t,"random placement (1,000)",M_share,2.637594791846403,0.08691308691308691,0.008908378204607452,1000
+share_gemma,after h=0-8,t,"random placement (1,000)",order_freq,1.0,0.533,,1000
+share_gemma,before k=1-8,t,"random placement (10,000)",J_order,2.384742518137866,0.007699230076992301,0.0008740681857391813,10000
+share_gemma,before k=1-8,t,"random placement (10,000)",J_after,2.466495843647985,0.09819018098190181,0.0029757162052293086,10000
+share_gemma,before k=1-8,t,"random placement (10,000)",M_count,2.476441972724345,0.06329367063293671,0.002434904143713794,10000
+share_gemma,before k=1-8,t,"random placement (10,000)",M_share,2.384742518137866,0.06729327067293271,0.0025052921265806935,10000
+share_gemma,before k=1-8,t,"random placement (10,000)",order_freq,1.0,0.3146,,10000
+share_gemma,before k=1-8,t,circular shift,J_order,2.384742518137866,0.03676470588235294,0.01619626438039135,135
+share_gemma,before k=1-8,t,circular shift,J_after,2.466495843647985,0.16911764705882354,0.03226245019651021,135
+share_gemma,before k=1-8,t,circular shift,M_count,2.476441972724345,0.1323529411764706,0.02916563682479121,135
+share_gemma,before k=1-8,t,circular shift,M_share,2.384742518137866,0.11764705882352941,0.027729677693590096,135
+share_gemma,before k=1-8,t,circular shift,order_freq,1.0,0.2518518518518518,,135
+share_gemma,before k=1-8,t,"random placement (1,000)",J_order,2.384742518137866,0.007992007992007992,0.0028156945502422087,1000
+share_gemma,before k=1-8,t,"random placement (1,000)",J_after,2.466495843647985,0.0959040959040959,0.009311632525659176,1000
+share_gemma,before k=1-8,t,"random placement (1,000)",M_count,2.476441972724345,0.07292707292707293,0.008222451882581151,1000
+share_gemma,before k=1-8,t,"random placement (1,000)",M_share,2.384742518137866,0.055944055944055944,0.007267346045743541,1000
+share_gemma,before k=1-8,t,"random placement (1,000)",order_freq,1.0,0.327,,1000
+share_gemma,before floored at 0,t,"random placement (10,000)",J_order,2.466495843647985,0.017298270172982702,0.0013038036670452034,10000
+share_gemma,before floored at 0,t,"random placement (10,000)",J_after,2.466495843647985,0.09819018098190181,0.0029757162052293086,10000
+share_gemma,before floored at 0,t,"random placement (10,000)",M_count,2.476441972724345,0.11458854114588542,0.0031852473590593105,10000
+share_gemma,before floored at 0,t,"random placement (10,000)",M_share,2.466495843647985,0.0973902609739026,0.0029648844503848333,10000
+share_gemma,before floored at 0,t,"random placement (10,000)",order_freq,1.0,0.509,,10000
+share_gemma,before floored at 0,t,circular shift,J_order,2.466495843647985,0.051470588235294115,0.019016828177716494,135
+share_gemma,before floored at 0,t,circular shift,J_after,2.466495843647985,0.16911764705882354,0.03226245019651021,135
+share_gemma,before floored at 0,t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+share_gemma,before floored at 0,t,circular shift,M_share,2.466495843647985,0.11764705882352941,0.027729677693590096,135
+share_gemma,before floored at 0,t,circular shift,order_freq,1.0,0.4888888888888889,,135
+share_gemma,before floored at 0,t,"random placement (1,000)",J_order,2.466495843647985,0.01998001998001998,0.004425021896173846,1000
+share_gemma,before floored at 0,t,"random placement (1,000)",J_after,2.466495843647985,0.0959040959040959,0.009311632525659176,1000
+share_gemma,before floored at 0,t,"random placement (1,000)",M_count,2.476441972724345,0.12887112887112886,0.010595440576710803,1000
+share_gemma,before floored at 0,t,"random placement (1,000)",M_share,2.466495843647985,0.08091908091908091,0.0086238728690938,1000
+share_gemma,before floored at 0,t,"random placement (1,000)",order_freq,1.0,0.513,,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_order,2.476441972724345,0.0206979302069793,0.0014237108516874594,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",J_after,3.9241084539045126,0.0057994200579942,0.0007593277806708467,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_count,2.476441972724345,0.11918808119188082,0.003240096950612411,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",M_share,3.631862676401918,0.039696030396960305,0.0019524409227345116,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (10,000)",order_freq,1.0,0.5039,,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,J_order,2.476441972724345,0.10294117647058823,0.026154001274139672,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,J_after,3.9241084539045126,0.08088235294117647,0.023466350680302405,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,M_share,3.631862676401918,0.09558823529411764,0.02530570490027511,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,circular shift,order_freq,1.0,0.5407407407407407,,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_order,2.476441972724345,0.02197802197802198,0.004636268815325052,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",J_after,3.9241084539045126,0.005994005994005994,0.002440917427146976,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_count,2.476441972724345,0.13286713286713286,0.01073375320523071,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",M_share,3.631862676401918,0.03596403596403597,0.005888176634681869,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",t,"random placement (1,000)",order_freq,1.0,0.497,,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_order,0.14706494394803765,0.049595040495950406,0.0021710682267988596,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",J_after,0.2982217353747903,0.006299370062993701,0.0007911819006905529,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_count,0.14706494394803765,0.15828417158284172,0.0036500725007755017,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",M_share,0.3113868777342014,0.0337966203379662,0.0018070530925154793,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (10,000)",order_freq,1.0,0.4467,,10000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_order,0.14706494394803765,0.04411764705882353,0.017674270958156813,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,J_after,0.2982217353747903,0.014705882352941176,0.010360044107285854,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_count,0.14706494394803765,0.25,0.037267799624996496,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,M_share,0.3113868777342014,0.058823529411764705,0.020250893313502834,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,circular shift,order_freq,1.0,0.4962962962962963,,135
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_order,0.14706494394803765,0.061938061938061936,0.007622449633905018,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",J_after,0.2982217353747903,0.008991008991008992,0.002984990912604691,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_count,0.14706494394803765,0.18181818181818182,0.012196734422726126,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",M_share,0.3113868777342014,0.030969030969030968,0.00547813381452755,1000
+mean_jev_qwen,"committed (after h=1-8, before k=1-4)",coefficient,"random placement (1,000)",order_freq,1.0,0.47,,1000
+mean_jev_qwen,after h=0-8,t,"random placement (10,000)",J_order,2.476441972724345,0.024197580241975804,0.0015366215328573574,10000
+mean_jev_qwen,after h=0-8,t,"random placement (10,000)",J_after,3.9241084539045126,0.0065993400659934,0.0008096782556476848,10000
+mean_jev_qwen,after h=0-8,t,"random placement (10,000)",M_count,2.476441972724345,0.1317868213178682,0.003382588580433637,10000
+mean_jev_qwen,after h=0-8,t,"random placement (10,000)",M_share,3.631862676401918,0.04179582041795821,0.0020012228714850326,10000
+mean_jev_qwen,after h=0-8,t,"random placement (10,000)",order_freq,1.0,0.5369,,10000
+mean_jev_qwen,after h=0-8,t,circular shift,J_order,2.476441972724345,0.11029411764705882,0.02696078431372549,135
+mean_jev_qwen,after h=0-8,t,circular shift,J_after,3.9241084539045126,0.08088235294117647,0.023466350680302405,135
+mean_jev_qwen,after h=0-8,t,circular shift,M_count,2.476441972724345,0.20588235294117646,0.03480046931235069,135
+mean_jev_qwen,after h=0-8,t,circular shift,M_share,3.631862676401918,0.09558823529411764,0.02530570490027511,135
+mean_jev_qwen,after h=0-8,t,circular shift,order_freq,1.0,0.5851851851851851,,135
+mean_jev_qwen,after h=0-8,t,"random placement (1,000)",J_order,2.476441972724345,0.02197802197802198,0.004636268815325052,1000
+mean_jev_qwen,after h=0-8,t,"random placement (1,000)",J_after,3.9241084539045126,0.005994005994005994,0.002440917427146976,1000
+mean_jev_qwen,after h=0-8,t,"random placement (1,000)",M_count,2.476441972724345,0.13786213786213786,0.010902117629443316,1000
+mean_jev_qwen,after h=0-8,t,"random placement (1,000)",M_share,3.631862676401918,0.03696303696303696,0.005966302947513319,1000
+mean_jev_qwen,after h=0-8,t,"random placement (1,000)",order_freq,1.0,0.521,,1000
+mean_jev_qwen,before k=1-8,t,"random placement (10,000)",J_order,2.476441972724345,0.0059994000599940004,0.0007722310055232271,10000
+mean_jev_qwen,before k=1-8,t,"random placement (10,000)",J_after,3.9241084539045126,0.0057994200579942,0.0007593277806708467,10000
+mean_jev_qwen,before k=1-8,t,"random placement (10,000)",M_count,2.476441972724345,0.06329367063293671,0.002434904143713794,10000
+mean_jev_qwen,before k=1-8,t,"random placement (10,000)",M_share,3.631862676401918,0.0192980701929807,0.0013757054437563113,10000
+mean_jev_qwen,before k=1-8,t,"random placement (10,000)",order_freq,1.0,0.3118,,10000
+mean_jev_qwen,before k=1-8,t,circular shift,J_order,2.476441972724345,0.03676470588235294,0.01619626438039135,135
+mean_jev_qwen,before k=1-8,t,circular shift,J_after,3.9241084539045126,0.08088235294117647,0.023466350680302405,135
+mean_jev_qwen,before k=1-8,t,circular shift,M_count,2.476441972724345,0.1323529411764706,0.02916563682479121,135
+mean_jev_qwen,before k=1-8,t,circular shift,M_share,3.631862676401918,0.04411764705882353,0.017674270958156813,135
+mean_jev_qwen,before k=1-8,t,circular shift,order_freq,1.0,0.37037037037037035,,135
+mean_jev_qwen,before k=1-8,t,"random placement (1,000)",J_order,2.476441972724345,0.004995004995004995,0.002229361998443696,1000
+mean_jev_qwen,before k=1-8,t,"random placement (1,000)",J_after,3.9241084539045126,0.005994005994005994,0.002440917427146976,1000
+mean_jev_qwen,before k=1-8,t,"random placement (1,000)",M_count,2.476441972724345,0.07292707292707293,0.008222451882581151,1000
+mean_jev_qwen,before k=1-8,t,"random placement (1,000)",M_share,3.631862676401918,0.016983016983016984,0.004085901873169684,1000
+mean_jev_qwen,before k=1-8,t,"random placement (1,000)",order_freq,1.0,0.325,,1000
+mean_jev_qwen,before floored at 0,t,"random placement (10,000)",J_order,2.476441972724345,0.0178982101789821,0.0013258153812417128,10000
+mean_jev_qwen,before floored at 0,t,"random placement (10,000)",J_after,3.9241084539045126,0.0057994200579942,0.0007593277806708467,10000
+mean_jev_qwen,before floored at 0,t,"random placement (10,000)",M_count,2.476441972724345,0.11458854114588542,0.0031852473590593105,10000
+mean_jev_qwen,before floored at 0,t,"random placement (10,000)",M_share,3.631862676401918,0.033596640335966405,0.0018018852930778396,10000
+mean_jev_qwen,before floored at 0,t,"random placement (10,000)",order_freq,1.0,0.5031,,10000
+mean_jev_qwen,before floored at 0,t,circular shift,J_order,2.476441972724345,0.10294117647058823,0.026154001274139672,135
+mean_jev_qwen,before floored at 0,t,circular shift,J_after,3.9241084539045126,0.08088235294117647,0.023466350680302405,135
+mean_jev_qwen,before floored at 0,t,circular shift,M_count,2.476441972724345,0.18382352941176472,0.0333369375214104,135
+mean_jev_qwen,before floored at 0,t,circular shift,M_share,3.631862676401918,0.08823529411764706,0.02441156783919359,135
+mean_jev_qwen,before floored at 0,t,circular shift,order_freq,1.0,0.5407407407407407,,135
+mean_jev_qwen,before floored at 0,t,"random placement (1,000)",J_order,2.476441972724345,0.01898101898101898,0.004315175535185235,1000
+mean_jev_qwen,before floored at 0,t,"random placement (1,000)",J_after,3.9241084539045126,0.005994005994005994,0.002440917427146976,1000
+mean_jev_qwen,before floored at 0,t,"random placement (1,000)",M_count,2.476441972724345,0.12887112887112886,0.010595440576710803,1000
+mean_jev_qwen,before floored at 0,t,"random placement (1,000)",M_share,3.631862676401918,0.030969030969030968,0.00547813381452755,1000
+mean_jev_qwen,before floored at 0,t,"random placement (1,000)",order_freq,1.0,0.497,,1000

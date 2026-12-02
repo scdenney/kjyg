@@ -1,0 +1,15 @@
+{
+  "_about": "Stage 7 passage question (kjyg-reformshare-v1): does this passage discuss domestic economic-management reform, whatever its tone. Same construct and scope as code/06_pairwise/questions.json (v2), condensed from codebook/reform_definition.md sections 1-3.1; a domain input awaiting Peter Ward's sign-off. Same file shape as code/05_function_coding/codebook_questions.json so the Stage 5 clients read it.",
+  "contract": "kjyg-reformshare-v1",
+  "preamble": "You are reading one passage (about four sentences) from Kyongje Yongu, the DPRK economics journal, written in North Korean orthography. Decide what the passage is about. Use the previous passage only as context. Do not infer the date or the author.",
+  "questions": {
+    "reform": {
+      "type": "noul",
+      "instructions": "Does this passage discuss reform in domestic economic management: measures that move real economic authority, price-setting, trade decisions or material reward away from centralized plan administration, toward enterprises and other units, toward negotiated or supply-and-demand prices, toward earned income and results-based reward, or toward production and supply outside the plan? It counts whether the passage describes, explains, defines, justifies, or instructs how to apply such a measure, whatever its tone, including when it presents the measure as improving socialist economic management (경제관리개선), as our own style (우리 식), or as operating under the state's central guidance.",
+      "criteria": {
+        "true": "The passage is about such a measure: it describes, explains, defines, justifies, or instructs how to apply it.",
+        "false": "The passage is about something else: the leader or ideology, self-reliance or output campaigns, statistics or accounting method, science and technology used to fix production without changing who decides or how prices and rewards form, criticism of capitalist economies, rejection of such measures or defence of central planning against them, or foreign investment, special economic zones and joint ventures."
+      }
+    }
+  }
+}

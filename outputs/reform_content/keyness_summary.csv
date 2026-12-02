@@ -1,0 +1,9 @@
+definition,scope,n_reform,n_comparison,min_doc_freq,n_candidates,top30_is_anchor,top30_is_or_part_of_anchor,top30_adjacent_tier,top30_shared_with_main_overall
+main,all,2310,47236,24,776,5,11,5,30
+main,KIS,667,9161,10,572,0,7,6,19
+main,KJI,878,23690,10,777,3,6,6,17
+main,KJU,765,14385,10,661,4,11,0,15
+all3,all,1500,48046,15,843,4,8,6,25
+jev,all,2116,47430,22,784,4,9,7,26
+v2,all,663,48883,10,611,2,7,6,18
+v3,all,2995,46551,30,794,6,11,5,25

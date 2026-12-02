@@ -1,0 +1,321 @@
+definition,passages,era,group,label,n_passages,n_with,share
+main,reform,all,enterprise_autonomy,Enterprise autonomy,2310,321,0.13896103896103895
+main,reform,all,price_marketization,Price / marketization,2310,228,0.0987012987012987
+main,reform,all,incentives_distribution,Incentives / distribution,2310,537,0.23246753246753246
+main,reform,all,finance_banking,Finance / banking,2310,67,0.029004329004329005
+main,reform,all,trade_decentralization,Trade decentralization,2310,20,0.008658008658008658
+main,reform,all,other,Other reform,2310,32,0.013852813852813853
+main,reform,all,any_anchor,any anchor,2310,1032,0.44675324675324674
+main,reform,all,no_anchor,no anchor,2310,1278,0.5532467532467532
+main,reform,KIS,enterprise_autonomy,Enterprise autonomy,667,15,0.022488755622188907
+main,reform,KIS,price_marketization,Price / marketization,667,53,0.07946026986506746
+main,reform,KIS,incentives_distribution,Incentives / distribution,667,111,0.1664167916041979
+main,reform,KIS,finance_banking,Finance / banking,667,5,0.0074962518740629685
+main,reform,KIS,trade_decentralization,Trade decentralization,667,17,0.025487256371814093
+main,reform,KIS,other,Other reform,667,23,0.034482758620689655
+main,reform,KIS,any_anchor,any anchor,667,204,0.3058470764617691
+main,reform,KIS,no_anchor,no anchor,667,463,0.6941529235382309
+main,reform,KJI,enterprise_autonomy,Enterprise autonomy,878,63,0.07175398633257403
+main,reform,KJI,price_marketization,Price / marketization,878,95,0.1082004555808656
+main,reform,KJI,incentives_distribution,Incentives / distribution,878,280,0.31890660592255127
+main,reform,KJI,finance_banking,Finance / banking,878,41,0.04669703872437358
+main,reform,KJI,trade_decentralization,Trade decentralization,878,2,0.002277904328018223
+main,reform,KJI,other,Other reform,878,8,0.009111617312072893
+main,reform,KJI,any_anchor,any anchor,878,412,0.46924829157175396
+main,reform,KJI,no_anchor,no anchor,878,466,0.530751708428246
+main,reform,KJU,enterprise_autonomy,Enterprise autonomy,765,243,0.3176470588235294
+main,reform,KJU,price_marketization,Price / marketization,765,80,0.10457516339869281
+main,reform,KJU,incentives_distribution,Incentives / distribution,765,146,0.19084967320261437
+main,reform,KJU,finance_banking,Finance / banking,765,21,0.027450980392156862
+main,reform,KJU,trade_decentralization,Trade decentralization,765,1,0.00130718954248366
+main,reform,KJU,other,Other reform,765,1,0.00130718954248366
+main,reform,KJU,any_anchor,any anchor,765,416,0.5437908496732026
+main,reform,KJU,no_anchor,no anchor,765,349,0.4562091503267974
+main,comparison,all,enterprise_autonomy,Enterprise autonomy,47236,164,0.0034719281903632824
+main,comparison,all,price_marketization,Price / marketization,47236,984,0.020831569142179693
+main,comparison,all,incentives_distribution,Incentives / distribution,47236,2151,0.04553730205775256
+main,comparison,all,finance_banking,Finance / banking,47236,367,0.007769497840630028
+main,comparison,all,trade_decentralization,Trade decentralization,47236,78,0.0016512829198069268
+main,comparison,all,other,Other reform,47236,96,0.0020323482089931407
+main,comparison,all,any_anchor,any anchor,47236,3661,0.07750444576170717
+main,comparison,all,no_anchor,no anchor,47236,43575,0.9224955542382929
+main,comparison,KIS,enterprise_autonomy,Enterprise autonomy,9161,4,0.00043663355528872393
+main,comparison,KIS,price_marketization,Price / marketization,9161,176,0.019211876432703855
+main,comparison,KIS,incentives_distribution,Incentives / distribution,9161,162,0.01768365898919332
+main,comparison,KIS,finance_banking,Finance / banking,9161,34,0.0037113852199541536
+main,comparison,KIS,trade_decentralization,Trade decentralization,9161,3,0.00032747516646654295
+main,comparison,KIS,other,Other reform,9161,58,0.006331186551686497
+main,comparison,KIS,any_anchor,any anchor,9161,422,0.04606484008296038
+main,comparison,KIS,no_anchor,no anchor,9161,8739,0.9539351599170396
+main,comparison,KJI,enterprise_autonomy,Enterprise autonomy,23690,44,0.0018573237653018151
+main,comparison,KJI,price_marketization,Price / marketization,23690,565,0.023849725622625582
+main,comparison,KJI,incentives_distribution,Incentives / distribution,23690,1206,0.05090755593077248
+main,comparison,KJI,finance_banking,Finance / banking,23690,183,0.007724778387505277
+main,comparison,KJI,trade_decentralization,Trade decentralization,23690,50,0.002110595187842972
+main,comparison,KJI,other,Other reform,23690,30,0.001266357112705783
+main,comparison,KJI,any_anchor,any anchor,23690,1979,0.08353735753482482
+main,comparison,KJI,no_anchor,no anchor,23690,21711,0.9164626424651752
+main,comparison,KJU,enterprise_autonomy,Enterprise autonomy,14385,116,0.008063955509210984
+main,comparison,KJU,price_marketization,Price / marketization,14385,243,0.016892596454640252
+main,comparison,KJU,incentives_distribution,Incentives / distribution,14385,783,0.05443169968717414
+main,comparison,KJU,finance_banking,Finance / banking,14385,150,0.010427528675703858
+main,comparison,KJU,trade_decentralization,Trade decentralization,14385,25,0.001737921445950643
+main,comparison,KJU,other,Other reform,14385,8,0.0005561348627042057
+main,comparison,KJU,any_anchor,any anchor,14385,1260,0.08759124087591241
+main,comparison,KJU,no_anchor,no anchor,14385,13125,0.9124087591240876
+all3,reform,all,enterprise_autonomy,Enterprise autonomy,1500,268,0.17866666666666667
+all3,reform,all,price_marketization,Price / marketization,1500,158,0.10533333333333333
+all3,reform,all,incentives_distribution,Incentives / distribution,1500,355,0.23666666666666666
+all3,reform,all,finance_banking,Finance / banking,1500,48,0.032
+all3,reform,all,trade_decentralization,Trade decentralization,1500,18,0.012
+all3,reform,all,other,Other reform,1500,18,0.012
+all3,reform,all,any_anchor,any anchor,1500,729,0.486
+all3,reform,all,no_anchor,no anchor,1500,771,0.514
+all3,reform,KIS,enterprise_autonomy,Enterprise autonomy,437,14,0.032036613272311214
+all3,reform,KIS,price_marketization,Price / marketization,437,37,0.08466819221967964
+all3,reform,KIS,incentives_distribution,Incentives / distribution,437,84,0.19221967963386727
+all3,reform,KIS,finance_banking,Finance / banking,437,4,0.009153318077803204
+all3,reform,KIS,trade_decentralization,Trade decentralization,437,15,0.034324942791762014
+all3,reform,KIS,other,Other reform,437,16,0.036613272311212815
+all3,reform,KIS,any_anchor,any anchor,437,155,0.35469107551487417
+all3,reform,KIS,no_anchor,no anchor,437,282,0.6453089244851259
+all3,reform,KJI,enterprise_autonomy,Enterprise autonomy,589,56,0.09507640067911714
+all3,reform,KJI,price_marketization,Price / marketization,589,67,0.11375212224108659
+all3,reform,KJI,incentives_distribution,Incentives / distribution,589,178,0.30220713073005095
+all3,reform,KJI,finance_banking,Finance / banking,589,30,0.050933786078098474
+all3,reform,KJI,trade_decentralization,Trade decentralization,589,2,0.003395585738539898
+all3,reform,KJI,other,Other reform,589,1,0.001697792869269949
+all3,reform,KJI,any_anchor,any anchor,589,277,0.4702886247877759
+all3,reform,KJI,no_anchor,no anchor,589,312,0.5297113752122241
+all3,reform,KJU,enterprise_autonomy,Enterprise autonomy,474,198,0.4177215189873418
+all3,reform,KJU,price_marketization,Price / marketization,474,54,0.11392405063291139
+all3,reform,KJU,incentives_distribution,Incentives / distribution,474,93,0.1962025316455696
+all3,reform,KJU,finance_banking,Finance / banking,474,14,0.029535864978902954
+all3,reform,KJU,trade_decentralization,Trade decentralization,474,1,0.002109704641350211
+all3,reform,KJU,other,Other reform,474,1,0.002109704641350211
+all3,reform,KJU,any_anchor,any anchor,474,297,0.6265822784810127
+all3,reform,KJU,no_anchor,no anchor,474,177,0.37341772151898733
+all3,comparison,all,enterprise_autonomy,Enterprise autonomy,48046,217,0.004516505016026308
+all3,comparison,all,price_marketization,Price / marketization,48046,1054,0.021937310077842068
+all3,comparison,all,incentives_distribution,Incentives / distribution,48046,2333,0.04855763226907547
+all3,comparison,all,finance_banking,Finance / banking,48046,386,0.008033967447862465
+all3,comparison,all,trade_decentralization,Trade decentralization,48046,80,0.0016650709736502518
+all3,comparison,all,other,Other reform,48046,110,0.0022894725887690963
+all3,comparison,all,any_anchor,any anchor,48046,3964,0.08250426674436998
+all3,comparison,all,no_anchor,no anchor,48046,44082,0.91749573325563
+all3,comparison,KIS,enterprise_autonomy,Enterprise autonomy,9391,5,0.0005324246619103397
+all3,comparison,KIS,price_marketization,Price / marketization,9391,192,0.020445107017357043
+all3,comparison,KIS,incentives_distribution,Incentives / distribution,9391,189,0.02012565222021084
+all3,comparison,KIS,finance_banking,Finance / banking,9391,35,0.003726972633372378
+all3,comparison,KIS,trade_decentralization,Trade decentralization,9391,5,0.0005324246619103397
+all3,comparison,KIS,other,Other reform,9391,65,0.006921520604834416
+all3,comparison,KIS,any_anchor,any anchor,9391,471,0.050154403151954
+all3,comparison,KIS,no_anchor,no anchor,9391,8920,0.949845596848046
+all3,comparison,KJI,enterprise_autonomy,Enterprise autonomy,23979,51,0.0021268610033779558
+all3,comparison,KJI,price_marketization,Price / marketization,23979,593,0.024729972058884858
+all3,comparison,KJI,incentives_distribution,Incentives / distribution,23979,1308,0.054547729263105214
+all3,comparison,KJI,finance_banking,Finance / banking,23979,194,0.008090412444222027
+all3,comparison,KJI,trade_decentralization,Trade decentralization,23979,50,0.0020851578464489763
+all3,comparison,KJI,other,Other reform,23979,37,0.0015430168063722423
+all3,comparison,KJI,any_anchor,any anchor,23979,2114,0.08816047374786272
+all3,comparison,KJI,no_anchor,no anchor,23979,21865,0.9118395262521373
+all3,comparison,KJU,enterprise_autonomy,Enterprise autonomy,14676,161,0.010970291632597438
+all3,comparison,KJU,price_marketization,Price / marketization,14676,269,0.018329245025892615
+all3,comparison,KJU,incentives_distribution,Incentives / distribution,14676,836,0.05696375034069229
+all3,comparison,KJU,finance_banking,Finance / banking,14676,157,0.010697737803216135
+all3,comparison,KJU,trade_decentralization,Trade decentralization,14676,25,0.0017034614336331425
+all3,comparison,KJU,other,Other reform,14676,8,0.0005451076587626056
+all3,comparison,KJU,any_anchor,any anchor,14676,1379,0.09396293267920414
+all3,comparison,KJU,no_anchor,no anchor,14676,13297,0.9060370673207958
+jev,reform,all,enterprise_autonomy,Enterprise autonomy,2116,297,0.14035916824196598
+jev,reform,all,price_marketization,Price / marketization,2116,222,0.10491493383742911
+jev,reform,all,incentives_distribution,Incentives / distribution,2116,451,0.21313799621928167
+jev,reform,all,finance_banking,Finance / banking,2116,62,0.02930056710775047
+jev,reform,all,trade_decentralization,Trade decentralization,2116,21,0.00992438563327032
+jev,reform,all,other,Other reform,2116,44,0.020793950850661626
+jev,reform,all,any_anchor,any anchor,2116,939,0.44376181474480153
+jev,reform,all,no_anchor,no anchor,2116,1177,0.5562381852551985
+jev,reform,KIS,enterprise_autonomy,Enterprise autonomy,631,15,0.02377179080824089
+jev,reform,KIS,price_marketization,Price / marketization,631,56,0.08874801901743265
+jev,reform,KIS,incentives_distribution,Incentives / distribution,631,113,0.179080824088748
+jev,reform,KIS,finance_banking,Finance / banking,631,5,0.00792393026941363
+jev,reform,KIS,trade_decentralization,Trade decentralization,631,17,0.02694136291600634
+jev,reform,KIS,other,Other reform,631,39,0.061806656101426306
+jev,reform,KIS,any_anchor,any anchor,631,222,0.3518225039619651
+jev,reform,KIS,no_anchor,no anchor,631,409,0.6481774960380349
+jev,reform,KJI,enterprise_autonomy,Enterprise autonomy,817,63,0.07711138310893513
+jev,reform,KJI,price_marketization,Price / marketization,817,86,0.10526315789473684
+jev,reform,KJI,incentives_distribution,Incentives / distribution,817,220,0.2692778457772338
+jev,reform,KJI,finance_banking,Finance / banking,817,38,0.046511627906976744
+jev,reform,KJI,trade_decentralization,Trade decentralization,817,3,0.0036719706242350062
+jev,reform,KJI,other,Other reform,817,3,0.0036719706242350062
+jev,reform,KJI,any_anchor,any anchor,817,346,0.423500611995104
+jev,reform,KJI,no_anchor,no anchor,817,471,0.576499388004896
+jev,reform,KJU,enterprise_autonomy,Enterprise autonomy,668,219,0.3278443113772455
+jev,reform,KJU,price_marketization,Price / marketization,668,80,0.11976047904191617
+jev,reform,KJU,incentives_distribution,Incentives / distribution,668,118,0.17664670658682635
+jev,reform,KJU,finance_banking,Finance / banking,668,19,0.02844311377245509
+jev,reform,KJU,trade_decentralization,Trade decentralization,668,1,0.0014970059880239522
+jev,reform,KJU,other,Other reform,668,2,0.0029940119760479044
+jev,reform,KJU,any_anchor,any anchor,668,371,0.5553892215568862
+jev,reform,KJU,no_anchor,no anchor,668,297,0.44461077844311375
+jev,comparison,all,enterprise_autonomy,Enterprise autonomy,47430,188,0.0039637360320472275
+jev,comparison,all,price_marketization,Price / marketization,47430,990,0.020872865275142316
+jev,comparison,all,incentives_distribution,Incentives / distribution,47430,2237,0.04716424204090238
+jev,comparison,all,finance_banking,Finance / banking,47430,372,0.00784313725490196
+jev,comparison,all,trade_decentralization,Trade decentralization,47430,77,0.0016234450769555134
+jev,comparison,all,other,Other reform,47430,84,0.0017710309930423782
+jev,comparison,all,any_anchor,any anchor,47430,3754,0.0791482184271558
+jev,comparison,all,no_anchor,no anchor,47430,43676,0.9208517815728442
+jev,comparison,KIS,enterprise_autonomy,Enterprise autonomy,9197,4,0.0004349244318799609
+jev,comparison,KIS,price_marketization,Price / marketization,9197,173,0.01881048167880831
+jev,comparison,KIS,incentives_distribution,Incentives / distribution,9197,160,0.017396977275198434
+jev,comparison,KIS,finance_banking,Finance / banking,9197,34,0.0036968576709796672
+jev,comparison,KIS,trade_decentralization,Trade decentralization,9197,3,0.00032619332390997064
+jev,comparison,KIS,other,Other reform,9197,42,0.004566706534739589
+jev,comparison,KIS,any_anchor,any anchor,9197,404,0.04392736761987605
+jev,comparison,KIS,no_anchor,no anchor,9197,8793,0.956072632380124
+jev,comparison,KJI,enterprise_autonomy,Enterprise autonomy,23751,44,0.0018525535766915078
+jev,comparison,KJI,price_marketization,Price / marketization,23751,574,0.024167403477748307
+jev,comparison,KJI,incentives_distribution,Incentives / distribution,23751,1266,0.0533030188202602
+jev,comparison,KJI,finance_banking,Finance / banking,23751,186,0.007831249210559556
+jev,comparison,KJI,trade_decentralization,Trade decentralization,23751,49,0.00206307102858827
+jev,comparison,KJI,other,Other reform,23751,35,0.0014736221632773356
+jev,comparison,KJI,any_anchor,any anchor,23751,2045,0.08610163782577576
+jev,comparison,KJI,no_anchor,no anchor,23751,21706,0.9138983621742243
+jev,comparison,KJU,enterprise_autonomy,Enterprise autonomy,14482,140,0.009667173042397458
+jev,comparison,KJU,price_marketization,Price / marketization,14482,243,0.016779450352161305
+jev,comparison,KJU,incentives_distribution,Incentives / distribution,14482,811,0.05600055240988814
+jev,comparison,KJU,finance_banking,Finance / banking,14482,152,0.010495787874602956
+jev,comparison,KJU,trade_decentralization,Trade decentralization,14482,25,0.0017262809004281177
+jev,comparison,KJU,other,Other reform,14482,7,0.00048335865211987294
+jev,comparison,KJU,any_anchor,any anchor,14482,1305,0.09011186300234775
+jev,comparison,KJU,no_anchor,no anchor,14482,13177,0.9098881369976523
+v2,reform,all,enterprise_autonomy,Enterprise autonomy,663,136,0.20512820512820512
+v2,reform,all,price_marketization,Price / marketization,663,94,0.14177978883861236
+v2,reform,all,incentives_distribution,Incentives / distribution,663,92,0.138763197586727
+v2,reform,all,finance_banking,Finance / banking,663,12,0.01809954751131222
+v2,reform,all,trade_decentralization,Trade decentralization,663,17,0.02564102564102564
+v2,reform,all,other,Other reform,663,21,0.03167420814479638
+v2,reform,all,any_anchor,any anchor,663,309,0.4660633484162896
+v2,reform,all,no_anchor,no anchor,663,354,0.5339366515837104
+v2,reform,KIS,enterprise_autonomy,Enterprise autonomy,181,10,0.055248618784530384
+v2,reform,KIS,price_marketization,Price / marketization,181,30,0.16574585635359115
+v2,reform,KIS,incentives_distribution,Incentives / distribution,181,10,0.055248618784530384
+v2,reform,KIS,finance_banking,Finance / banking,181,1,0.0055248618784530384
+v2,reform,KIS,trade_decentralization,Trade decentralization,181,15,0.08287292817679558
+v2,reform,KIS,other,Other reform,181,21,0.11602209944751381
+v2,reform,KIS,any_anchor,any anchor,181,77,0.425414364640884
+v2,reform,KIS,no_anchor,no anchor,181,104,0.574585635359116
+v2,reform,KJI,enterprise_autonomy,Enterprise autonomy,232,16,0.06896551724137931
+v2,reform,KJI,price_marketization,Price / marketization,232,31,0.1336206896551724
+v2,reform,KJI,incentives_distribution,Incentives / distribution,232,42,0.1810344827586207
+v2,reform,KJI,finance_banking,Finance / banking,232,7,0.03017241379310345
+v2,reform,KJI,trade_decentralization,Trade decentralization,232,1,0.004310344827586207
+v2,reform,KJI,other,Other reform,232,0,0.0
+v2,reform,KJI,any_anchor,any anchor,232,77,0.33189655172413796
+v2,reform,KJI,no_anchor,no anchor,232,155,0.6681034482758621
+v2,reform,KJU,enterprise_autonomy,Enterprise autonomy,250,110,0.44
+v2,reform,KJU,price_marketization,Price / marketization,250,33,0.132
+v2,reform,KJU,incentives_distribution,Incentives / distribution,250,40,0.16
+v2,reform,KJU,finance_banking,Finance / banking,250,4,0.016
+v2,reform,KJU,trade_decentralization,Trade decentralization,250,1,0.004
+v2,reform,KJU,other,Other reform,250,0,0.0
+v2,reform,KJU,any_anchor,any anchor,250,155,0.62
+v2,reform,KJU,no_anchor,no anchor,250,95,0.38
+v2,comparison,all,enterprise_autonomy,Enterprise autonomy,48883,349,0.007139496348423788
+v2,comparison,all,price_marketization,Price / marketization,48883,1118,0.022870936726469324
+v2,comparison,all,incentives_distribution,Incentives / distribution,48883,2596,0.05310639690690015
+v2,comparison,all,finance_banking,Finance / banking,48883,422,0.008632858048810425
+v2,comparison,all,trade_decentralization,Trade decentralization,48883,81,0.0016570177771413374
+v2,comparison,all,other,Other reform,48883,107,0.0021889000265941125
+v2,comparison,all,any_anchor,any anchor,48883,4384,0.0896835300615756
+v2,comparison,all,no_anchor,no anchor,48883,44499,0.9103164699384244
+v2,comparison,KIS,enterprise_autonomy,Enterprise autonomy,9647,9,0.0009329325178812066
+v2,comparison,KIS,price_marketization,Price / marketization,9647,199,0.02062817456204001
+v2,comparison,KIS,incentives_distribution,Incentives / distribution,9647,263,0.027262361355861926
+v2,comparison,KIS,finance_banking,Finance / banking,9647,38,0.0039390484088317615
+v2,comparison,KIS,trade_decentralization,Trade decentralization,9647,5,0.000518295843267337
+v2,comparison,KIS,other,Other reform,9647,60,0.006219550119208044
+v2,comparison,KIS,any_anchor,any anchor,9647,549,0.0569088835907536
+v2,comparison,KIS,no_anchor,no anchor,9647,9098,0.9430911164092464
+v2,comparison,KJI,enterprise_autonomy,Enterprise autonomy,24336,91,0.0037393162393162395
+v2,comparison,KJI,price_marketization,Price / marketization,24336,629,0.02584648257725181
+v2,comparison,KJI,incentives_distribution,Incentives / distribution,24336,1444,0.05933596318211703
+v2,comparison,KJI,finance_banking,Finance / banking,24336,217,0.008916831032215647
+v2,comparison,KJI,trade_decentralization,Trade decentralization,24336,51,0.002095660749506903
+v2,comparison,KJI,other,Other reform,24336,38,0.0015614727153188692
+v2,comparison,KJI,any_anchor,any anchor,24336,2314,0.09508547008547008
+v2,comparison,KJI,no_anchor,no anchor,24336,22022,0.9049145299145299
+v2,comparison,KJU,enterprise_autonomy,Enterprise autonomy,14900,249,0.016711409395973154
+v2,comparison,KJU,price_marketization,Price / marketization,14900,290,0.019463087248322148
+v2,comparison,KJU,incentives_distribution,Incentives / distribution,14900,889,0.05966442953020134
+v2,comparison,KJU,finance_banking,Finance / banking,14900,167,0.011208053691275168
+v2,comparison,KJU,trade_decentralization,Trade decentralization,14900,25,0.0016778523489932886
+v2,comparison,KJU,other,Other reform,14900,9,0.0006040268456375838
+v2,comparison,KJU,any_anchor,any anchor,14900,1521,0.10208053691275168
+v2,comparison,KJU,no_anchor,no anchor,14900,13379,0.8979194630872483
+v3,reform,all,enterprise_autonomy,Enterprise autonomy,2995,342,0.11419031719532555
+v3,reform,all,price_marketization,Price / marketization,2995,291,0.09716193656093489
+v3,reform,all,incentives_distribution,Incentives / distribution,2995,637,0.21268781302170284
+v3,reform,all,finance_banking,Finance / banking,2995,108,0.03606010016694491
+v3,reform,all,trade_decentralization,Trade decentralization,2995,26,0.008681135225375626
+v3,reform,all,other,Other reform,2995,60,0.02003338898163606
+v3,reform,all,any_anchor,any anchor,2995,1256,0.41936560934891487
+v3,reform,all,no_anchor,no anchor,2995,1739,0.5806343906510851
+v3,reform,KIS,enterprise_autonomy,Enterprise autonomy,808,15,0.018564356435643563
+v3,reform,KIS,price_marketization,Price / marketization,808,63,0.07797029702970297
+v3,reform,KIS,incentives_distribution,Incentives / distribution,808,135,0.1670792079207921
+v3,reform,KIS,finance_banking,Finance / banking,808,8,0.009900990099009901
+v3,reform,KIS,trade_decentralization,Trade decentralization,808,17,0.02103960396039604
+v3,reform,KIS,other,Other reform,808,54,0.06683168316831684
+v3,reform,KIS,any_anchor,any anchor,808,263,0.3254950495049505
+v3,reform,KIS,no_anchor,no anchor,808,545,0.6745049504950495
+v3,reform,KJI,enterprise_autonomy,Enterprise autonomy,1191,68,0.05709487825356843
+v3,reform,KJI,price_marketization,Price / marketization,1191,123,0.10327455919395466
+v3,reform,KJI,incentives_distribution,Incentives / distribution,1191,314,0.26364399664147775
+v3,reform,KJI,finance_banking,Finance / banking,1191,62,0.052057094878253565
+v3,reform,KJI,trade_decentralization,Trade decentralization,1191,7,0.005877413937867338
+v3,reform,KJI,other,Other reform,1191,4,0.0033585222502099076
+v3,reform,KJI,any_anchor,any anchor,1191,485,0.4072208228379513
+v3,reform,KJI,no_anchor,no anchor,1191,706,0.5927791771620488
+v3,reform,KJU,enterprise_autonomy,Enterprise autonomy,996,259,0.2600401606425703
+v3,reform,KJU,price_marketization,Price / marketization,996,105,0.10542168674698796
+v3,reform,KJU,incentives_distribution,Incentives / distribution,996,188,0.18875502008032127
+v3,reform,KJU,finance_banking,Finance / banking,996,38,0.03815261044176707
+v3,reform,KJU,trade_decentralization,Trade decentralization,996,2,0.002008032128514056
+v3,reform,KJU,other,Other reform,996,2,0.002008032128514056
+v3,reform,KJU,any_anchor,any anchor,996,508,0.5100401606425703
+v3,reform,KJU,no_anchor,no anchor,996,488,0.4899598393574297
+v3,comparison,all,enterprise_autonomy,Enterprise autonomy,46551,143,0.0030718996369573158
+v3,comparison,all,price_marketization,Price / marketization,46551,921,0.01978475220725656
+v3,comparison,all,incentives_distribution,Incentives / distribution,46551,2051,0.04405920388391227
+v3,comparison,all,finance_banking,Finance / banking,46551,326,0.007003071899636957
+v3,comparison,all,trade_decentralization,Trade decentralization,46551,72,0.001546690726300187
+v3,comparison,all,other,Other reform,46551,68,0.0014607634637279544
+v3,comparison,all,any_anchor,any anchor,46551,3437,0.07383300036519086
+v3,comparison,all,no_anchor,no anchor,46551,43114,0.9261669996348091
+v3,comparison,KIS,enterprise_autonomy,Enterprise autonomy,9020,4,0.0004434589800443459
+v3,comparison,KIS,price_marketization,Price / marketization,9020,166,0.018403547671840353
+v3,comparison,KIS,incentives_distribution,Incentives / distribution,9020,138,0.015299334811529933
+v3,comparison,KIS,finance_banking,Finance / banking,9020,31,0.003436807095343681
+v3,comparison,KIS,trade_decentralization,Trade decentralization,9020,3,0.0003325942350332594
+v3,comparison,KIS,other,Other reform,9020,27,0.002993348115299335
+v3,comparison,KIS,any_anchor,any anchor,9020,363,0.04024390243902439
+v3,comparison,KIS,no_anchor,no anchor,9020,8657,0.9597560975609756
+v3,comparison,KJI,enterprise_autonomy,Enterprise autonomy,23377,39,0.0016683064550626684
+v3,comparison,KJI,price_marketization,Price / marketization,23377,537,0.022971296573555205
+v3,comparison,KJI,incentives_distribution,Incentives / distribution,23377,1172,0.050134747829062756
+v3,comparison,KJI,finance_banking,Finance / banking,23377,162,0.006929888351798776
+v3,comparison,KJI,trade_decentralization,Trade decentralization,23377,45,0.0019249689866107714
+v3,comparison,KJI,other,Other reform,23377,34,0.001454421012105916
+v3,comparison,KJI,any_anchor,any anchor,23377,1906,0.081533130855114
+v3,comparison,KJI,no_anchor,no anchor,23377,21471,0.918466869144886
+v3,comparison,KJU,enterprise_autonomy,Enterprise autonomy,14154,100,0.007065140596297866
+v3,comparison,KJU,price_marketization,Price / marketization,14154,218,0.015402006499929349
+v3,comparison,KJU,incentives_distribution,Incentives / distribution,14154,741,0.052352691818567186
+v3,comparison,KJU,finance_banking,Finance / banking,14154,133,0.009396636993076163
+v3,comparison,KJU,trade_decentralization,Trade decentralization,14154,24,0.001695633743111488
+v3,comparison,KJU,other,Other reform,14154,7,0.0004945598417408506
+v3,comparison,KJU,any_anchor,any anchor,14154,1168,0.08252084216475908
+v3,comparison,KJU,no_anchor,no anchor,14154,12986,0.9174791578352409

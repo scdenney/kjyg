@@ -1,0 +1,4 @@
+measure,anchors,beta_h3,p_h3,reverse_min_p,kju_founding_ratio
+M0 canonical lexicon (net),40,0.298,0.0,0.195,2.13
+M1 reform-adjacent (net),67,0.247,0.0064,0.484,0.72
+M2 EXAONE-32B classifier (net),LLM,0.043,0.3504,0.178,8.26

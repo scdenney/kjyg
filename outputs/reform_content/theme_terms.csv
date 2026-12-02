@@ -1,0 +1,136 @@
+theme,rank,term,mr,gloss_en,gloss_source,note
+1,1,국가,kukka,the state,llm,
+1,2,리익,riik,interest/benefit,llm,"as in ""the interest of the state"" or ""benefit to the state"""
+1,3,기업소,kiŏpso,enterprise,llm,
+1,4,창발,ch'angbal,initiative,llm,from 창발성 (creative initiative); suffix 성 stripped by the normalizer
+1,5,통일적지도,t'ongiljŏk chido,unified guidance,llm,the state's unified (central) guidance of the economy
+1,6,매개,maegae,each,llm,"as in ""each unit"""
+1,7,경영상,kyŏngyŏngsang,in management,llm,"as in 경영상 상대적독자성 ""relative independence in management"""
+1,8,자체,chach'e,own (resources),llm,"as in ""its own income"""
+1,9,지출,chich'ul,expenditure,llm,
+1,10,수입,suip,income,llm,"enterprise income, as in ""income and expenditure"""
+1,11,계획,kyehoek,plan,llm,
+1,12,독자,tokcha,independence,llm,from 독자성; suffix 성 stripped by the normalizer
+1,13,상대적독자,sangdaejŏk tokcha,relative independence,llm,from 상대적독자성 (lexicon.tex: relative (enterprise) autonomy); suffix 성 stripped by the normalizer
+1,14,경영활동,kyŏngyŏng hwaldong,management activity,llm,an enterprise's business operations
+1,15,권한,kwŏnhan,authority,llm,powers held by the state or an enterprise
+2,1,로동,rodong,labor,llm,
+2,2,근로자들,kŭllojadŭl,working people,llm,
+2,3,량과,ryanggwa,quantity and,llm,"as in ""the quantity and quality of labor"""
+2,4,분배,punbae,distribution,llm,
+2,5,사회,sahoe,society,llm,
+2,6,정확히,chŏnghwak'i,accurately,llm,
+2,7,사회주의분배원칙,sahoejuŭi punbae wŏnch'ik,socialist distribution principle,lexicon.tex,
+2,8,집단,chiptan,the collective,llm,
+2,9,보수,posu,remuneration,llm,
+2,10,질에,chire,(according) to the quality,llm,of labor
+2,11,번것만큼,pŏn'gŏnmank'ŭm,as much as earned,llm,"from the formula 일한것만큼, 번것만큼 ""as much as one worked and earned"""
+2,12,일한것만큼,irhan'gŏnmank'ŭm,as much as worked,llm,"from the formula 일한것만큼, 번것만큼 ""as much as one worked and earned"""
+2,13,결과,kyŏlgwa,result(s),llm,results of labor or production
+2,14,사회주의적로동보수제,sahoejuŭijŏk rodong posuje,socialist labor-remuneration system,llm,
+2,15,사회주의사회,sahoejuŭi sahoe,socialist society,llm,
+3,1,생산,saengsan,production,llm,
+3,2,관리,kwalli,management,llm,
+3,3,책임,ch'aegim,responsibility,llm,
+3,4,역할,yŏk'al,role,llm,
+3,5,주인으로서,chuinŭrosŏ,as masters,llm,
+3,6,근로자들,kŭllojadŭl,working people,llm,
+3,7,생산자대중,saengsanja taejung,the producer masses,llm,
+3,8,주인,chuin,master,llm,
+3,9,경제관리,kyŏngje kwalli,economic management,llm,
+3,10,실제,silche,actual,llm,"as in ""actual management rights"""
+3,11,있게,itke,so as to,llm,"from ~할수 있게 ""so that (it) can"""
+3,12,높이,nop'i,highly,llm,"as in ""raise high"""
+3,13,책임성,ch'aegimsŏng,sense of responsibility,llm,
+3,14,자각,chagak,awareness,llm,"as in ""the awareness of being masters"""
+3,15,다해나가도록,tahae nagadorok,so that they fully carry out,llm,"as in ""fully carry out their responsibility and role"""
+4,1,위대한,widaehan,great,llm,honorific for Kim Il-sung and Kim Jong-il
+4,2,김정일동지께서,Kim Chŏngil tongjikkesŏ,Comrade Kim Jong-il,llm,honorific subject form
+4,3,령도자,ryŏngdoja,leader,llm,
+4,4,경제관리,kyŏngje kwalli,economic management,llm,
+4,5,사회주의경제관리,sahoejuŭi kyŏngje kwalli,socialist economic management,llm,
+4,6,맞게,matke,in line with,llm,"as in ""in line with the requirements of"""
+4,7,같이,kach'i,as (follows),llm,"from 다음과 같이 ""as follows"", which introduces a leader's quotation"
+4,8,중요한,chungyohan,important,llm,
+4,9,요구,yogu,requirement,llm,
+4,10,지적하시였다,chijŏk'asiyŏtta,pointed out (honorific),llm,introduces a leader's quotation
+4,11,문제,munje,problem/question,llm,
+4,12,실리,silli,practical profit / real benefit,lexicon.tex,
+4,13,경제관리방법,kyŏngje kwalli pangbŏp,economic management method,llm,
+4,14,나서,nasŏ,arising,llm,"from 나서는 ""that arise (in)"", as in ""problems arising in"""
+4,15,수령,suryŏng,the Leader,llm,Kim Il-sung
+5,1,가격,kagyŏk,price,llm,
+5,2,제품,chep'um,product,llm,
+5,3,원가,wŏn'ga,cost,llm,production cost
+5,4,생산물,saengsanmul,product,llm,
+5,5,질을,chirŭl,quality,llm,object form; as in raising the quality of products
+5,6,수요,suyo,demand,llm,
+5,7,상품,sangp'um,commodity,llm,
+5,8,가격공간,kagyŏk konggan,price space/lever,lexicon.tex,
+5,9,가치,kach'i,value,llm,
+5,10,있게,itke,so as to,llm,"from ~할수 있게 ""so that (it) can"""
+5,11,부동산,pudongsan,real estate,llm,
+5,12,합리,hamni,rational,llm,from 합리적 / 합리적으로; suffix stripped by the normalizer
+5,13,정확히,chŏnghwak'i,accurately,llm,
+5,14,경제적공간,kyŏngjejŏk konggan,economic space,lexicon.tex,"value-based levers such as price, cost and profit"
+5,15,수익,suik,revenue,llm,
+6,1,련합기업소,ryŏnhap kiŏpso,combined/associated enterprise,lexicon.tex,
+6,2,아래,arae,under,llm,"as in ""the factories under a combined enterprise"" or ""under the state's guidance"""
+6,3,기업소들,kiŏpsodŭl,enterprises,llm,
+6,4,2중독립채산제,ijung tongnip ch'aesanje,two-tier independent accounting,lexicon.tex,
+6,5,공장,kongjang,factory,llm,
+6,6,농장,nongjang,farm,llm,
+6,7,농업련합기업소,nongŏp ryŏnhap kiŏpso,agricultural combined enterprise,llm,
+6,8,계획수행,kyehoek suhaeng,plan fulfillment,llm,
+6,9,계획수행정형,kyehoek suhaeng chŏnghyŏng,state of plan fulfillment,llm,
+6,10,독자,tokcha,independence,llm,from 독자성; suffix 성 stripped by the normalizer
+6,11,계획,kyehoek,plan,llm,
+6,12,권한,kwŏnhan,authority,llm,powers held by the state or an enterprise
+6,13,다같,tagat,all alike,llm,from 다같이; suffix 이 stripped by the normalizer
+6,14,망라된,mangnadoen,included in,llm,units included in a combined enterprise
+6,15,련합기업소2중독립채산제,ryŏnhap kiŏpso ijung tongnip ch'aesanje,two-tier accounting of combined enterprises,llm,
+7,1,독립채산제,tongnip ch'aesanje,independent (cost) accounting system,lexicon.tex,
+7,2,협동적소유,hyŏptongjŏk soyu,cooperative ownership,llm,
+7,3,전인민적소유,chŏninminjŏk soyu,ownership by the whole people,llm,state ownership
+7,4,군협동농장경영위원회단위,kun hyŏptong nongjang kyŏngyŏng wiwŏnhoe tanwi,county cooperative-farm management committee (as a unit),llm,"as in ""independent accounting at the level of the county committee"""
+7,5,군협동농장경영위원회,kun hyŏptong nongjang kyŏngyŏng wiwŏnhoe,county cooperative-farm management committee,llm,
+7,6,농업생산,nongŏp saengsan,agricultural production,llm,
+7,7,소유,soyu,ownership,llm,
+7,8,농촌경리,nongch'on kyŏngni,rural economy,llm,the management of agriculture in the countryside
+7,9,협동농장들,hyŏptong nongjangdŭl,cooperative farms,llm,
+7,10,농업련합기업소,nongŏp ryŏnhap kiŏpso,agricultural combined enterprise,llm,
+7,11,국영농장,kugyŏng nongjang,state farm,llm,
+7,12,특성,t'ŭksŏng,characteristics,llm,
+7,13,협동농장,hyŏptong nongjang,cooperative farm,llm,
+7,14,기초한,kich'ohan,based on,llm,
+7,15,농장,nongjang,farm,llm,
+8,1,기업소,kiŏpso,enterprise,llm,
+8,2,공장,kongjang,factory,llm,
+8,3,자금,chagŭm,funds,llm,
+8,4,자재,chajae,materials,llm,
+8,5,자체충당금,chach'e ch'ungdanggŭm,self-financed reserve/allocation,lexicon.tex,
+8,6,기업소들,kiŏpsodŭl,enterprises,llm,
+8,7,생산,saengsan,production,llm,
+8,8,필요한,p'iryohan,necessary,llm,
+8,9,원료,wŏllyo,raw materials,llm,
+8,10,경영활동,kyŏngyŏng hwaldong,management activity,llm,an enterprise's business operations
+8,11,기업소기금,kiŏpso kigŭm,enterprise fund,lexicon.tex,
+8,12,설비,sŏlbi,equipment,llm,
+8,13,류동자금,ryudong chagŭm,working capital,llm,
+8,14,자체,chach'e,own (resources),llm,"as in ""its own income"""
+8,15,합리,hamni,rational,llm,from 합리적 / 합리적으로; suffix stripped by the normalizer
+9,1,기업체들,kiŏpch'edŭl,enterprises (business units),llm,"the Kim Jong-un-era term covering factories, enterprises and cooperative organizations"
+9,2,사회주의기업책임관리제,sahoejuŭi kiŏp ch'aegim kwallije,socialist enterprise responsibility management system,lexicon.tex,
+9,3,주동,chudong,on one's own initiative,llm,from 주동적으로; suffix 적으로 stripped by the normalizer
+9,4,경영권,kyŏngyŏnggwŏn,management/operating rights,lexicon.tex,
+9,5,기업체,kiŏpch'e,enterprise (business unit),llm,"the Kim Jong-un-era term covering factories, enterprises and cooperative organizations"
+9,6,맞게,matke,in line with,llm,"as in ""in line with the requirements of"""
+9,7,창발,ch'angbal,initiative,llm,from 창발성 (creative initiative); suffix 성 stripped by the normalizer
+9,8,경영전략,kyŏngyŏng chŏllyak,management strategy,lexicon.tex,
+9,9,경애하,kyŏngaeha,respected,llm,"from 경애하는 ""respected"" (honorific for Kim Jong-un); suffix 는 stripped by the normalizer"
+9,10,국가,kukka,the state,llm,
+9,11,기업활동,kiŏp hwaldong,enterprise activity,llm,
+9,12,김정은동지께서,Kim Chŏngŭn tongjikkesŏ,Comrade Kim Jong-un,llm,honorific subject form
+9,13,요구,yogu,requirement,llm,
+9,14,적극,chŏkkŭk,actively,llm,
+9,15,협동단체들,hyŏptong tanch'edŭl,cooperative organizations,llm,

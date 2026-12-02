@@ -1,0 +1,14 @@
+{
+  "date": "2026-06-24T04:20:31",
+  "model_id": "exaone3.5:2.4b",
+  "model_label": "exaone3_5:2_4b",
+  "backend": "ollama",
+  "prompt_version": "v3-topic-heuristic",
+  "system_prompt_hash": "c99ae417f7d6",
+  "temperature": 0.0,
+  "seed": 42,
+  "corpus_path": "/zfsstore/user/denneysc/projects/kjyg/data/corpus/kjyg.parquet",
+  "n_corpus": 3035,
+  "n_new_this_run": 0,
+  "labels_path": "/zfsstore/user/denneysc/projects/kjyg/outputs/classification/labels.jsonl"
+}

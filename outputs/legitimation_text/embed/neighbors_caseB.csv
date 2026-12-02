@@ -1,0 +1,121 @@
+﻿scope,anchor_ko,mr,neighbor,cosine,nb_is_anchor,nb_in_framing
+caseB,실리,silli,실리가,0.7854,1,0
+caseB,실리,silli,실리는,0.7816,1,0
+caseB,실리,silli,실리보장의,0.7814,1,0
+caseB,실리,silli,실리보장을,0.7707,1,0
+caseB,실리,silli,실리의,0.7529,1,0
+caseB,실리,silli,실,0.752,1,0
+caseB,실리,silli,실리로,0.7483,1,0
+caseB,실리,silli,실리있게,0.7465,1,0
+caseB,실리,silli,실리보장에,0.7437,1,0
+caseB,실리,silli,실리를,0.7409,1,0
+caseB,실리,silli,실리보장정형을,0.7315,1,0
+caseB,실리,silli,실리에,0.7176,1,0
+caseB,실리,silli,실리있는,0.713,1,0
+caseB,실리,silli,경제적실리보장의,0.7117,1,0
+caseB,실리,silli,실현하면서도,0.7112,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적실리가,0.9643,1,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적실리는,0.9617,1,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적실리를,0.9375,1,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적실리보장의,0.93,1,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적성과를,0.9025,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적결과를,0.8909,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적의의는,0.8862,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적효과를,0.8619,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적효과와,0.8513,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적의의가,0.8491,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적리득을,0.848,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적효과가,0.8476,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적효과성의,0.8431,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적타산은,0.8395,0,0
+caseB,경제적실리,kyŏngjejŏk silli,경제적진보의,0.8365,0,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간은,0.9771,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간의,0.9737,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간이,0.9676,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간들이,0.9609,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간들은,0.9597,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간들의,0.9585,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간을,0.956,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간들을,0.9529,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간으로,0.9293,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간이다,0.9242,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적공간으로서의,0.9016,1,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제법칙을,0.8388,0,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제법칙,0.8214,0,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제원리와,0.8213,0,0
+caseB,경제적공간,kyŏngjejŏk konggan,경제적기능을,0.8052,0,0
+caseB,생활비,saenghwalbi,생활비와,0.9235,1,0
+caseB,생활비,saenghwalbi,생활비는,0.9212,1,0
+caseB,생활비,saenghwalbi,생활비로,0.9015,1,0
+caseB,생활비,saenghwalbi,생활비가,0.8957,1,0
+caseB,생활비,saenghwalbi,생활비기준은,0.8869,1,0
+caseB,생활비,saenghwalbi,생활비를,0.8708,1,0
+caseB,생활비,saenghwalbi,생활비등급을,0.8545,1,0
+caseB,생활비,saenghwalbi,생활용품,0.8301,0,0
+caseB,생활비,saenghwalbi,생활비기준을,0.8235,1,0
+caseB,생활비,saenghwalbi,생활상,0.7858,0,0
+caseB,생활비,saenghwalbi,로동보수는,0.7747,0,0
+caseB,생활비,saenghwalbi,로동보수규모와,0.7604,0,0
+caseB,생활비,saenghwalbi,료금,0.7541,0,0
+caseB,생활비,saenghwalbi,로동보수의,0.7492,0,0
+caseB,생활비,saenghwalbi,로동보수와,0.7475,0,0
+caseB,통화조절,t'onghwa chojŏl,통화조절을,0.9495,1,0
+caseB,통화조절,t'onghwa chojŏl,통화조절의,0.9441,1,0
+caseB,통화조절,t'onghwa chojŏl,화페류통실태에,0.8642,0,0
+caseB,통화조절,t'onghwa chojŏl,통화안정을,0.8605,0,0
+caseB,통화조절,t'onghwa chojŏl,통화안정에,0.8522,0,0
+caseB,통화조절,t'onghwa chojŏl,화페류통실태를,0.8483,0,0
+caseB,통화조절,t'onghwa chojŏl,통화조절사업을,0.8471,1,0
+caseB,통화조절,t'onghwa chojŏl,통화조절수단들을,0.8398,1,0
+caseB,통화조절,t'onghwa chojŏl,화페류통에,0.8227,0,0
+caseB,통화조절,t'onghwa chojŏl,환률제정과,0.8151,0,0
+caseB,통화조절,t'onghwa chojŏl,리자률공간을,0.8073,0,0
+caseB,통화조절,t'onghwa chojŏl,화페공간을,0.8044,0,0
+caseB,통화조절,t'onghwa chojŏl,회계분석을,0.8011,0,0
+caseB,통화조절,t'onghwa chojŏl,필요화페류통량간의,0.7998,0,0
+caseB,통화조절,t'onghwa chojŏl,화페류통을,0.7981,0,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자체충당금의,0.8896,1,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자체자금으로,0.8583,0,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자금원천,0.8534,1,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자금원천이,0.835,1,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자재비,0.8269,0,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자체수입으로,0.8253,0,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자금원천에,0.8235,1,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자금원천으로,0.8183,1,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자금지출은,0.8137,0,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자체자금을,0.8131,0,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자금에는,0.8117,0,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자금원천은,0.8084,1,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,물자구입,0.8046,0,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자금원천과,0.8003,1,0
+caseB,자체충당금,chach'e ch'ungdanggŭm,자금원천의,0.7938,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금원천은,0.9458,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금원천과,0.9385,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금원천의,0.9354,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금원천이,0.9338,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금원천에,0.9206,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금원천을,0.9066,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금원천으로,0.8936,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금원천이다,0.8681,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금,0.862,1,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금이며,0.8566,0,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금지출은,0.8557,0,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금은,0.8513,0,0
+caseB,자금원천,chagŭm wŏnch'ŏn,외화자금은,0.8357,0,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금으로서,0.8328,0,0
+caseB,자금원천,chagŭm wŏnch'ŏn,자금순환의,0.8286,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가기업리익금납부공간을,0.9588,1,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가기관,0.8849,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가납부금을,0.8847,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가예산납부의무를,0.8667,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,합영기업경영수입은,0.8639,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가로부터,0.8634,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가기능수행에,0.8595,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가예산자금을,0.8568,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가예산자금과,0.8489,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가납부률을,0.8488,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가예산자금으로,0.8448,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가예산수입을,0.8441,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가축적을,0.8427,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가예산수입과,0.8311,0,0
+caseB,국가기업리익금,kukka kiŏp riikkŭm,국가적리익,0.8305,0,0

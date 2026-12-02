@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-24T13:37:39",
+  "model_id": "exaone3.5:7.8b",
+  "model_label": "exaone3_5:7_8b",
+  "backend": "ollama",
+  "prompt_version": "v5-review-13fs",
+  "prompt_lang": "en",
+  "format_json": true,
+  "num_ctx": 32768,
+  "system_prompt_hash": "75aa3c12b79f",
+  "fewshot_n": 13,
+  "fewshot_hash": "abecca525b84",
+  "temperature": 0.0,
+  "seed": 42,
+  "corpus_path": "/zfsstore/user/denneysc/projects/kjyg/data/corpus/kjyg.parquet",
+  "n_corpus": 3035,
+  "n_new_this_run": 2441,
+  "labels_path": "outputs/classification/labels_exaone_7.8b.jsonl"
+}

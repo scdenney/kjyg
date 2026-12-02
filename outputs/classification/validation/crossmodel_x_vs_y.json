@@ -1,0 +1,43 @@
+{
+  "n": 2,
+  "model_a": "x",
+  "model_b": "y",
+  "family_a": "exaone",
+  "family_b": "qwen",
+  "same_family": false,
+  "coverage": {
+    "n_a": 3,
+    "n_b": 3,
+    "n_merged": 3,
+    "n_empty_excluded": 1,
+    "n_scored_both": 2,
+    "dropped_blank": 0,
+    "ids_only_in_a": 0,
+    "ids_only_in_b": 0
+  },
+  "prompt_version_a": null,
+  "prompt_version_b": null,
+  "agreement": 0.5,
+  "kappa": 0.0,
+  "by_decade": {
+    "2010s": {
+      "n": 2,
+      "agreement": 0.5,
+      "kappa": 0.0
+    }
+  },
+  "confusion": {
+    "reform": {
+      "neither": 1,
+      "reform": 1
+    }
+  },
+  "dist_a": {
+    "reform": 1,
+    "neither": 1
+  },
+  "dist_b": {
+    "reform": 2
+  },
+  "warnings": []
+}

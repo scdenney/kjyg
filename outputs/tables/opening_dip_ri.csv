@@ -1,0 +1,13 @@
+statistic,observed,scheme,draws,test,p
+"largest fall t, h=0-8",-3.2785369100511463,random placement,1000,one-sided (fall),0.15684315684315683
+"largest |t|, h=0-8",3.2785369100511463,random placement,1000,two-sided,0.1888111888111888
+beta_3 (|beta|),0.1652500227938571,random placement,1000,two-sided,0.14385614385614387
+mean beta h=1-8,0.03908903443139023,random placement,1000,two-sided,0.3596403596403596
+"largest pre-measure rise t, k=1-4",-0.00801130638510863,random placement,1000,one-sided (rise),0.9120879120879121
+"largest pre-measure |t|, k=1-4",2.3943140172605677,random placement,1000,two-sided,0.2957042957042957
+"largest fall t, h=0-8",-3.2785369100511463,circular shift,135,one-sided (fall),0.25735294117647056
+"largest |t|, h=0-8",3.2785369100511463,circular shift,135,two-sided,0.3235294117647059
+beta_3 (|beta|),0.1652500227938571,circular shift,135,two-sided,0.20588235294117646
+mean beta h=1-8,0.03908903443139023,circular shift,135,two-sided,0.47794117647058826
+"largest pre-measure rise t, k=1-4",-0.00801130638510863,circular shift,135,one-sided (rise),0.8382352941176471
+"largest pre-measure |t|, k=1-4",2.3943140172605677,circular shift,135,two-sided,0.3382352941176471

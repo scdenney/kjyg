@@ -1,0 +1,14 @@
+coder,metric,value,n
+jev,r_quarter_levels,0.2512686867269157,136
+jev,r_quarter_within_era,0.2875458709206997,136
+jev,rho_article,0.381515489728421,3134
+jev,rho_article_KIS,0.2504672099731795,424
+jev,rho_article_KJI,0.36936104386120205,1332
+jev,rho_article_KJU,0.4392865845669647,1378
+jev,rho_article_partial_len_era,0.3839762549586982,3134
+jev,r_loglen_KIS,-0.030912254699877968,424
+jev,r_loglen_KJI,-0.030071458111350258,1332
+jev,r_loglen_KJU,0.02781216625217705,1378
+lexicon,r_loglen_KIS,0.016217097352993072,424
+lexicon,r_loglen_KJI,0.000823143603979632,1332
+lexicon,r_loglen_KJU,0.09563837807840796,1378

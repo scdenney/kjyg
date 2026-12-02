@@ -1,0 +1,5 @@
+﻿scope,label,n_pool,mean_breadth,mean_intensity,dominant_mechanism,dominant_share,top_framing,top_anchors,exemplar_anchor,exemplar_mr
+caseA,7·1 Measures (2002),23,3.74,7.16,Incentives / distribution,0.709,사회적로동 | 원료 | 정치적평가 | 결합 | 보장해 | 가져,실리 | 경제적실리 | 물질적자극 | 실리주의 | 사회주의분배원칙 | 번수입,실리,silli
+caseB,5·30 / SERMS (2014),36,2.61,3.48,Incentives / distribution,0.617,제품 | 적용하는데서 | 놀고있 | 대원수님들 | 대대 | 사회주의강성국가건설,실리 | 경제적실리 | 경제적공간 | 생활비 | 통화조절 | 자체충당금,실리,silli
+caseC,Market legalization (2003),22,3.36,5.77,Incentives / distribution,0.635,자본가들 | 사회주의경제관리 | 연료 | 원료 | 완성하는데서 | 혁신적안목,실리 | 생활비 | 실리주의 | 번수입 | 사회주의분배원칙 | 가치법칙,실리,silli
+aggregate,All 9 events (pooled),135,2.81,3.57,Incentives / distribution,0.616,국민소득 | 사회적로동 | 사람 | 자본가들 | 콤퓨터 | 사회주의강성국가건설,실리 | 경제적실리 | 생활비 | 경제적공간 | 물질적자극 | 사회주의분배원칙,실리,silli

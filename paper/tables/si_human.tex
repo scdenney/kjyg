@@ -1,0 +1,22 @@
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & & \multicolumn{3}{c}{All 179 answers} & \multicolumn{3}{c}{The 126 marked sure} & First year \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+ & Share (\%) & Precision & Recall & $\kappa$ & Precision & Recall & $\kappa$ & minus other \\
+\midrule
+Human coder & 2.8 & & & & & & & $-1.3$ \\
+\quad 95\% interval & 2.0 to 3.7 & & & & & & & $-2.7$ to $+0.1$ \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{First version of the question}} \\
+\quad Jev & 4.2 & 0.40 & 0.59 & 0.45 & 0.42 & 0.94 & 0.57 & $-2.2$ \\
+\quad Qwen3.6 & 8.4 & 0.31 & 0.93 & 0.44 & 0.23 & 1.00 & 0.35 & $-2.7$ \\
+\quad Gemma 4 & 4.3 & 0.44 & 0.67 & 0.52 & 0.37 & 0.78 & 0.48 & $-1.7$ \\
+\quad Mean of the three & 5.1 & 0.37 & 0.67 & 0.46 & 0.34 & 0.91 & 0.48 & $-2.5$ \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Second version of the question}} \\
+\quad Qwen3.6 & 1.4 & 0.50 & 0.24 & 0.32 & 0.58 & 0.50 & 0.53 & $-0.4$ \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{First version with the human coder's worked examples, out of fold}} \\
+\quad Qwen3.6 & 5.7 & 0.42 & 0.84 & 0.54 & 0.37 & 1.00 & 0.53 & $-1.8$ \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,77 @@
+{
+  "n": 392,
+  "model_a": "val_exaone7.8b_ko",
+  "model_b": "qwen3_30b",
+  "family_a": "exaone",
+  "family_b": "qwen",
+  "same_family": false,
+  "coverage": {
+    "n_a": 400,
+    "n_b": 400,
+    "n_merged": 400,
+    "n_empty_excluded": 8,
+    "n_scored_both": 392,
+    "dropped_blank": 0,
+    "ids_only_in_a": 0,
+    "ids_only_in_b": 0
+  },
+  "prompt_version_a": "v5-review-13fs",
+  "prompt_version_b": "v5-review-13fs",
+  "agreement": 0.5944,
+  "kappa": 0.1733,
+  "by_decade": {
+    "1980s": {
+      "n": 15,
+      "agreement": 0.2667,
+      "kappa": -0.1
+    },
+    "1990s": {
+      "n": 90,
+      "agreement": 0.6111,
+      "kappa": 0.2384
+    },
+    "2000s": {
+      "n": 95,
+      "agreement": 0.6,
+      "kappa": 0.0435
+    },
+    "2010s": {
+      "n": 178,
+      "agreement": 0.6292,
+      "kappa": 0.2189
+    },
+    "2020s": {
+      "n": 14,
+      "agreement": 0.3571,
+      "kappa": -0.0588
+    }
+  },
+  "confusion": {
+    "neither": {
+      "neither": 191,
+      "reform": 85,
+      "retrench": 38
+    },
+    "reform": {
+      "neither": 25,
+      "reform": 34,
+      "retrench": 4
+    },
+    "retrench": {
+      "neither": 7,
+      "reform": 0,
+      "retrench": 8
+    }
+  },
+  "dist_a": {
+    "neither": 223,
+    "reform": 119,
+    "retrench": 50
+  },
+  "dist_b": {
+    "neither": 314,
+    "reform": 63,
+    "retrench": 15
+  },
+  "warnings": []
+}

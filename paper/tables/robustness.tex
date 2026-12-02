@@ -1,0 +1,40 @@
+{\small
+\begin{tabular}{lccc}
+\toprule
+Variant (forward projection, $h=3$) & $\beta_3$ & SE & $p$ \\
+\midrule
+\multicolumn{4}{l}{\emph{Headline}}\\
+\quad headline (scope-weighted, Newey--West) & $+0.30$ & 0.072 & $<$0.001 \\
+\multicolumn{4}{l}{\emph{Policy coding}}\\
+\quad policy coded as event count & $+0.45$ & 0.208 & 0.030 \\
+\quad policy coded binary (any event) & $+0.43$ & 0.278 & 0.121 \\
+\quad same-quarter events collapsed to max scope & $+0.35$ & 0.107 & 0.001 \\
+\multicolumn{4}{l}{\emph{Controls}}\\
+\quad no linear trend & $+0.26$ & 0.073 & $<$0.001 \\
+\quad no era fixed effects & $+0.30$ & 0.079 & $<$0.001 \\
+\quad no lagged discourse & $+0.28$ & 0.070 & $<$0.001 \\
+\quad two lags of discourse & $+0.29$ & 0.072 & $<$0.001 \\
+\multicolumn{4}{l}{\emph{Standard errors}}\\
+\quad Newey--West with 0 lags & $+0.30$ & 0.092 & 0.001 \\
+\quad Newey--West with 6 lags & $+0.30$ & 0.058 & $<$0.001 \\
+\quad OLS (classical) standard errors & $+0.30$ & 0.116 & 0.011 \\
+\quad HC3 standard errors & $+0.30$ & 0.111 & 0.007 \\
+\multicolumn{4}{l}{\emph{Lexicon}}\\
+\quad drop the practical-benefit family (\ko{실리}, \ko{경제적실리}, \ko{실리주의}) & $+0.06$ & 0.061 & 0.302 \\
+\quad drop practical benefit (\ko{실리}) only & $+0.17$ & 0.063 & 0.007 \\
+\quad de-nested anchors (drop \ko{경제적실리}, \ko{실리주의}, \ko{번수입지표}) & $+0.24$ & 0.068 & 0.001 \\
+\quad drop the party-leadership marker (\ko{당의} \ko{령도}) & $+0.30$ & 0.070 & $<$0.001 \\
+\multicolumn{4}{l}{\emph{Corpus composition}}\\
+\quad exclude OCR rows (97) & $+0.31$ & 0.070 & $<$0.001 \\
+\quad exclude all 2026 supplement rows (181) & $+0.31$ & 0.070 & $<$0.001 \\
+\multicolumn{4}{l}{\emph{Randomization inference (headline $\hat\beta_3$; 2000 random placements, 135 circular shifts)}}\\
+\quad random placement: $\beta_3$, two-sided & & & 0.011 \\
+\quad random placement: $\beta_3$, one-sided (positive) & & & 0.003 \\
+\quad random placement: window max $|t|$ $(h=1$--$4)$, two-sided & & & 0.051 \\
+\quad random placement: window max $t$ $(h=1$--$4)$, one-sided & & & 0.030 \\
+\quad circular shift: $\beta_3$, two-sided & & & 0.007 \\
+\quad circular shift: $\beta_3$, one-sided (positive) & & & 0.007 \\
+\quad circular shift: window max $|t|$ $(h=1$--$4)$, two-sided & & & 0.051 \\
+\quad circular shift: window max $t$ $(h=1$--$4)$, one-sided & & & 0.051 \\
+\bottomrule
+\end{tabular}}

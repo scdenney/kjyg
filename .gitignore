@@ -1,0 +1,97 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# large / derived artifacts — regenerate from code + corpus (keep lightweight audit/sample inputs)
+data/processed/*
+!data/processed/function/
+data/processed/function/*
+!data/processed/function/third_sample.csv
+!data/processed/ocr/
+data/processed/ocr/*
+!data/processed/ocr/review/
+data/processed/ocr/review/*
+!data/processed/ocr/review/fixes.jsonl
+!data/processed/ocr/groundtruth/
+data/processed/ocr/groundtruth/*
+!data/processed/ocr/groundtruth/*.gt.txt
+!data/processed/ocr/groundtruth/README.md
+outputs/**/*.parquet
+outputs/**/*.bin
+outputs/**/*.vec
+*.model
+*.ckpt
+
+# ALICE / HPC
+logs/
+*.out
+slurm-*.out
+
+# secrets
+.env
+*.token
+
+# keep the analysis-ready corpus and the lightweight outputs (figures/tables) tracked:
+!outputs/figures/
+!outputs/tables/
+
+# stage 2 embeddings (large, regenerable)
+outputs/embeddings/*.npy
+outputs/embeddings/*.kv
+outputs/embeddings/*.model
+# latex build
+paper/out/
+paper/out-anon/
+paper/submission/
+paper/.anon
+
+# LLM labels (regenerable; final version added after the production run)
+outputs/classification/labels_v1.jsonl.bak
+# Large per-model label/score/candidate blobs (regenerable; carry raw_output). Keep the
+# canonical labels.jsonl, the small validation/*.json kappa reports, council_labels.jsonl,
+# and the lexicon-expansion expanded_lexicon.csv/accepted_terms.csv (the auditable trace).
+outputs/classification/labels_exaone_*.jsonl
+outputs/classification/val_*.jsonl
+outputs/classification/pilot_*.jsonl
+outputs/classification/reform_scores*.jsonl
+outputs/classification/*.bak
+outputs/lexicon_expansion/candidates_*.jsonl
+outputs/lexicon_expansion/*.bak
+
+# NEVER publish: private collaboration archive, raw source files, third-party copyrighted PDFs
+archive/
+data/raw/
+sources/*.pdf
+sources/**/*.pdf
+sources/unprocessed/
+docs/*.pdf
+# Domain-expert private compilations that SEED the codebook (the seeded artifacts —
+# reform_definition.md, codebook.md, labeled_examples.jsonl, seed_terms.csv — are what
+# Stage 1 actually reads; the raw .docx sources are private collaboration materials).
+codebook/sources/
+
+# Claude Code session/tooling state (lock files, local settings) — not research artifacts.
+.claude/
+
+# stray latexmk root outputs (builds go to paper/out/)
+paper/main.pdf
+paper/main.log
+paper/si.pdf
+paper/si.log
+
+# Source library (research-repo, 2026-07-01)
+sources/og/
+security.txt
+talk/figures/_svg/
+paper/ssrn/

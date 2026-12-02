@@ -1,0 +1,4 @@
+policy_arm,discourse,n_events,beta_h3,p_h3,lo,hi
+Domestic marketization reform,reform-anchor vocabulary,9,0.396,0.0,0.177,0.615
+External opening,opening vocabulary,10,-0.165,0.001,-0.264,-0.066
+Retrenchment,retrench-marker vocabulary,5,-0.052,0.554,-0.223,0.12
